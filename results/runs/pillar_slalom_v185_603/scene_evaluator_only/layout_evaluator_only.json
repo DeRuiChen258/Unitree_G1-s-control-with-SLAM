@@ -1,0 +1,175 @@
+{
+  "task": "task02",
+  "seed": 603,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/pillar_slalom_v185_603/scene_evaluator_only/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "Pillar0",
+      "center": [
+        1.7797334555785822,
+        0.060259515612462844,
+        0.5924876280781647
+      ],
+      "size": [
+        0.33807487637197337,
+        0.33807487637197337,
+        1.1829752561563294
+      ],
+      "shape": "cylinder",
+      "radius_m": 0.16903743818598668,
+      "height_m": 1.1829752561563294,
+      "mesh_segments": 64,
+      "maximum_radial_mesh_error_m": 0.0002036129972604834,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "Pillar1",
+      "center": [
+        3.779733455578582,
+        -0.7355845440445168,
+        0.6548214723812014
+      ],
+      "size": [
+        0.37487516481822436,
+        0.37487516481822436,
+        1.3076429447624027
+      ],
+      "shape": "cylinder",
+      "radius_m": 0.18743758240911218,
+      "height_m": 1.3076429447624027,
+      "mesh_segments": 64,
+      "maximum_radial_mesh_error_m": 0.00022577677680838204,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "Pillar2",
+      "center": [
+        5.779733455578582,
+        0.7187672719220125,
+        0.6047365034960226
+      ],
+      "size": [
+        0.3495378360307818,
+        0.3495378360307818,
+        1.2074730069920452
+      ],
+      "shape": "cylinder",
+      "radius_m": 0.1747689180153909,
+      "height_m": 1.2074730069920452,
+      "mesh_segments": 64,
+      "maximum_radial_mesh_error_m": 0.0002105168157241718,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "BarrierLaneLeft",
+      "center": [
+        3.779733455578582,
+        1.7,
+        0.801
+      ],
+      "size": [
+        5.4,
+        0.3,
+        1.6
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "BarrierLaneRight",
+      "center": [
+        3.779733455578582,
+        -1.7,
+        0.801
+      ],
+      "size": [
+        5.4,
+        0.3,
+        1.6
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGuide0",
+      "center": [
+        1.9297334555785821,
+        -0.65,
+        0.003
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.004
+      ],
+      "shape": "visual_guide",
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGuide1",
+      "center": [
+        3.929733455578582,
+        0.3,
+        0.003
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.004
+      ],
+      "shape": "visual_guide",
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGuide2",
+      "center": [
+        5.979733455578582,
+        -0.12,
+        0.003
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.004
+      ],
+      "shape": "visual_guide",
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        8.079733455578582,
+        0.061995123869312774,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 11.0,
+  "terrain_profile": null,
+  "target_initial_position": null,
+  "goal_marker_position": [
+    8.079733455578582,
+    0.061995123869312774,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

@@ -116,7 +116,7 @@ class VisualActionFusion(HikingWbc):
             route_ready=self.navigation_valid and straight_route(
                 getattr(self,'route_points',None),state.com,forward,2.6)
             self.flat_diagnostic['straight_route_through_horizon']=bool(route_ready)
-            flat=flat and route_ready
+            flat=flat and route_ready and getattr(self,'guide_memory',None) is None
         if flat and self.goal_distance is None and not getattr(self,'prefer_map_route',False):
             # A fully observed straight corridor is itself an exploration
             # subgoal. Grid-path quantization must not invent a required turn.
@@ -130,11 +130,12 @@ class VisualActionFusion(HikingWbc):
             body_top=max(b[2]+np.abs(b[3:12].reshape(3,3)[2])@b[12:15] for b in self.model.self_geometry_boxes())+.04
             levels=np.full(len(np.arange(-width,width+.02,.04)),self.last_ground_height)
             edge_checks=[]
+            max_age=1.5 if getattr(self,'prefer_map_route',False) else .5
             for distance in np.arange(.3,lookahead+.02,.04):
                 if self.goal_distance is not None and distance>max(.35,self.goal_distance-.45):break
                 for i,side in enumerate(np.arange(-width,width+.02,.04)):
                     xy=state.com[:2]+distance*forward+side*lateral;s=self.navigation_map.surface(*map(float,xy),now)
-                    if not s.valid or s.age>.5 or s.roughness>.24 or abs(s.height-levels[i])>.23:
+                    if not s.valid or s.age>max_age or s.roughness>.24 or abs(s.height-levels[i])>.23:
                         edge=observed_edge_clearance(self.navigation_map,self.free_space,xy,forward,body_top,now) if self.observe_terrain and not s.valid else None
                         if edge is not None and edge['pass']:
                             edge_checks.append({'position':xy.tolist(),**edge});continue
@@ -378,7 +379,7 @@ class VisualActionFusion(HikingWbc):
             fast_target=self.selection.fast_target
             hike_target=self.selection.hiking_target*goal_speed_scale(self.goal_distance,self.target_speed)
             if (getattr(self,'prefer_map_route',False) and not self.cautious_terrain
-                    and self.selection.hiking_target>0 and self.goal_distance is not None and self.goal_distance>.68):
+                    and self.selection.hiking_target>0 and self.goal_distance is not None and self.goal_distance>.72):
                 hike_target=max(hike_target,min(self.selection.hiking_target,.21))
             if self.terrain_reference.waiting:hike_target=min(hike_target,.1)
             # A full-speed actor needs several contact cycles to decelerate.
@@ -399,11 +400,12 @@ class VisualActionFusion(HikingWbc):
         torso_gyro=torso_rotation.T@(self.model.jacobian(body,self.model.body_position(body),True)@self.model.generalized_velocity())
         yaw=self.yaw_command if self.tracking_valid and now-self.vision_timestamp<=.3 and not self.observation_pose.active else 0.
         if getattr(self,'prefer_map_route',False):
-            yaw_target=float(np.clip(yaw,-.42,.42))
+            yaw_lim=.32 if (getattr(self,'guide_memory',None) is not None or now-getattr(self,'last_guide_time',-1e9)<=8.) else .42
+            yaw_target=float(np.clip(yaw,-yaw_lim,yaw_lim))
             if (self.selection.state=='HOLD' and self.navigation_valid
                     and not getattr(self,'marker_hold',False) and abs(yaw_target)>.10):
-                yaw_target=float(np.copysign(min(.35,max(abs(yaw_target),.26)),yaw_target))
-            slew=(2.0 if abs(yaw_target)<1e-6 else 1.2)*self.dt
+                yaw_target=float(np.copysign(min(.32,max(abs(yaw_target),.24)),yaw_target))
+            slew=(1.8 if abs(yaw_target)<1e-6 else .85)*self.dt
             self.smoothed_yaw=float(self.smoothed_yaw+np.clip(yaw_target-self.smoothed_yaw,-slew,slew))
             yaw=self.smoothed_yaw
         hike=self.hiking_engine.sample(now,q,dq,torso_rotation,torso_gyro,[self.hiking_command,0.,yaw])

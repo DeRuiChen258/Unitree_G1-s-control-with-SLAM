@@ -27,12 +27,12 @@ def stop_for_marker(delta, velocity, holding):
     requesting HOLD. Use closing speed only. Arrival is verified separately.
     """
     distance=float(np.linalg.norm(delta))
-    if distance<=.68:
+    if distance<=.72:
         return True
     closing=max(0.,float(np.dot(velocity,delta))/distance)
     if holding and np.linalg.norm(velocity)>.08:
         return True
-    return distance<=.68+min(1.45,closing*(.90/.45))
+    return distance<=.72+min(.75,closing*(.60/.45))
 
 
 def step_tangent(forward, desired):

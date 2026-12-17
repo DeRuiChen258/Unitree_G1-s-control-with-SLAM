@@ -1,0 +1,126 @@
+{
+  "scope": "Independent pillar navigation development; online full 3D planning, multi-seed mission release and integrated MPC/WBC remain separate.",
+  "checks": {
+    "correct_task": true,
+    "finished_without_error": true,
+    "controller_arrived": true,
+    "all_three_real_cylinders": true,
+    "goal_reached": true,
+    "all_pillars_passed": true,
+    "stopped_at_goal": true,
+    "joint_limits": true,
+    "no_fall": true,
+    "no_forbidden_contact": true,
+    "penetration": true,
+    "sampled_sweep": true,
+    "sweep_geometry": true,
+    "capacity": true,
+    "source_raw_video_integrity": true
+  },
+  "development_pass": true,
+  "seed": 603,
+  "duration_s": 24.1825,
+  "goal_distance_m": 0.6304449475117855,
+  "passed_pillars": 3,
+  "final_mean_speed_mps": 0.02397189794203414,
+  "maximum_lateral_route_excursion_m": 0.6852854352479696,
+  "maximum_penetration_m": 0.001868789317086339,
+  "forbidden_contact_steps": 0,
+  "launch_criteria": {
+    "scope": "Task02 development acceptance frozen before v2; not full seven-task release",
+    "goal_marker_horizontal_distance_m": 0.8,
+    "final_mean_speed_window_s": 0.5,
+    "final_mean_speed_limit_mps": 0.1,
+    "minimum_passed_pillars": 3,
+    "complete_controller_required": true,
+    "seed_suite_minimum": 5,
+    "full_3d_planner_acceptance": "PENDING: current path guard is an observed full-width ground corridor; independent collision audit is not an online 3D planner."
+  },
+  "launch_physics_thresholds": {
+    "status": "NOT_TESTED",
+    "penetration_m": 0.004,
+    "penetration_duration_s": 0.0,
+    "fall_tilt_rad": 0.7,
+    "joint_position_tolerance_rad": 0.001,
+    "grasp_lift_m": null,
+    "grasp_hold_s": null,
+    "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+  },
+  "integrity": {
+    "sensors": {
+      "pass_integrity": true,
+      "scope": "Raw recording integrity and camera acquisition pairing only",
+      "policy_depth_required": false,
+      "streams": {
+        "head_rgb": {
+          "frames": 303,
+          "first_timestamp": 0.0,
+          "last_timestamp": 24.16,
+          "sha256": "d1cbda3836b57a12d4e68a20c0a4dba7890ae18885a7fcde280860f853269ce6"
+        },
+        "head_depth": {
+          "frames": 303,
+          "first_timestamp": 0.0,
+          "last_timestamp": 24.16,
+          "sha256": "14f002c24bce3392c5e2de8126a14c8d2c3f025b84d27e4ad721ab9268f988ba"
+        },
+        "terrain_depth": {
+          "frames": 303,
+          "first_timestamp": 0.0,
+          "last_timestamp": 24.16,
+          "sha256": "6a8c49976fb998074c61198629d6e664c698a57f33cf26e5b7beadc7a0a53baf"
+        },
+        "policy_depth": {
+          "frames": 1210,
+          "first_timestamp": 0.0,
+          "last_timestamp": 24.18,
+          "sha256": "b4336356b35f0e921b18cb46f14872f4af9359653678bb7432545aac4d1babaa"
+        }
+      }
+    },
+    "source_archive": {
+      "pass_integrity": true,
+      "source_tree_sha256": "9ec1a8eb72f47b51aa1b05a18490eca9f0277384b0b14ed126c5abf7c537b819",
+      "archive_sha256": "0cc9fd094062211f01bfce7900c8f891bcbd0642a8295e44ae850b4c12433f31",
+      "members": 421
+    },
+    "ego_video": {
+      "pass_integrity": true,
+      "sha256": "c42ab37fb91f857eb18e91dfcecef4ac75d5593f67fe45c41209a01a645593d4",
+      "stream": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "25/1",
+        "duration": "24.200000",
+        "nb_read_frames": "605"
+      },
+      "simulated_seconds": 24.1825,
+      "frame_period_s": 0.04,
+      "raw_camera_alignment": {
+        "status": "EXACT_25HZ_HOLD_REENCODE_SHA256",
+        "raw_camera_frames": 303,
+        "mp4_frames": 605,
+        "held_frames": 302
+      },
+      "scope": "Complete file decoded; integrity is separate from motion success"
+    },
+    "body_video": {
+      "pass_integrity": true,
+      "sha256": "80f2d447a3769a61aff1daa4d844031f2cd52b884e335543fbc5beb8fae128c7",
+      "stream": {
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "25/1",
+        "duration": "24.200000",
+        "nb_read_frames": "605"
+      },
+      "simulated_seconds": 24.1825,
+      "frame_period_s": 0.04,
+      "raw_camera_alignment": null,
+      "scope": "Complete file decoded; integrity is separate from motion success"
+    }
+  },
+  "full_task02_acceptance": false,
+  "full_tasks_01_07_acceptance": false,
+  "body_video_visibility": "Separate original frame review required"
+}

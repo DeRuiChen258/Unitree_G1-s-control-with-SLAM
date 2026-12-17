@@ -64,6 +64,16 @@ class HikingBaseline(FastPolicyBaseline):
         R=self.model.rotation(self.model.torso());forward=R[:2,0].copy();forward/=np.linalg.norm(forward)
         if self.vision and self.vision.get("goal_visible"):
             self.goal_memory=(self.vision_timestamp,np.array(self.vision["goal_position"]))
+        if self.vision and self.vision.get("guide_visible"):
+            self.last_guide_time=self.vision_timestamp
+            gpos=np.array(self.vision["guide_position"])
+            gdelta=gpos[:2]-state.com[:2]
+            if float(np.linalg.norm(gdelta))>.95 and float(gdelta@forward)>.45:
+                self.guide_memory=(self.vision_timestamp,gpos)
+        if getattr(self,'guide_memory',None) is not None:
+            gdelta=self.guide_memory[1][:2]-state.com[:2]
+            if now-self.guide_memory[0]>2.5 or float(np.linalg.norm(gdelta))<.80 or float(gdelta@forward)<.25:
+                self.guide_memory=None
         self.goal_distance=float(np.linalg.norm(self.goal_memory[1][:2]-state.com[:2])) if self.goal_memory and now-self.goal_memory[0]<getattr(self,'goal_memory_max_age',2.) else None
         if self.navigation_map is None or not self.tracking_valid or now-self.vision_timestamp>.3:
             self.yaw_command=0.;self.navigation_valid=False;return
@@ -86,9 +96,16 @@ class HikingBaseline(FastPolicyBaseline):
             self.last_navigation=now;start=state.com.copy();start[2]=state.feet[:,2].mean()
             self.navigation_map.contact_support(state.feet,self.measured_support,now)
             heading=np.r_[forward,0.];path=None;waypoint=None;kind="observed_frontier"
-            if self.goal_distance is not None and self.goal_distance>.01:
+            if getattr(self,'prefer_map_route',False) and getattr(self,'guide_memory',None) is not None:
+                guide=self.guide_memory[1].copy()
+                sample=self.navigation_map.surface(float(guide[0]),float(guide[1]),now);guide[2]=sample.height if sample.valid else start[2]
+                radius=getattr(self,'navigation_radius',.27)
+                path=self.navigation_map.plan(start,guide,now,radius=radius);kind="observed_guide_path"
+                if not path.valid and hasattr(self,'navigation_fallback_radius'):
+                    path=self.navigation_map.plan(start,guide,now,radius=self.navigation_fallback_radius)
+            elif self.goal_distance is not None and self.goal_distance>.01:
                 goal=self.goal_memory[1].copy();direction=(goal[:2]-state.com[:2])/self.goal_distance
-                self.last_goal_heading=direction.copy();heading[:2]=direction;goal[:2]-=(.52 if getattr(self,'prefer_map_route',False) else .65)*direction
+                self.last_goal_heading=direction.copy();heading[:2]=direction;goal[:2]-=(.68 if getattr(self,'prefer_map_route',False) else .65)*direction
                 # A straight receding-horizon segment is usable only when the
                 # measured corridor satisfies the same step/unknown guards.
                 # This avoids steering around an observed stair merely because

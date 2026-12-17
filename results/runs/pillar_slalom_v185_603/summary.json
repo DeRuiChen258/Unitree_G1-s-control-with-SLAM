@@ -1,0 +1,140 @@
+{
+  "scope": "visual_action_fusion_centroidal_mpc_wbc_closed_loop",
+  "started_utc": "2026-12-17T09:21:10.238946+00:00",
+  "ended_utc": "2026-12-17T09:22:29.368744+00:00",
+  "seed": 603,
+  "run_id": "pillar_slalom_v185_603",
+  "observation_probe": false,
+  "control_steps": 4837,
+  "failure": null,
+  "evaluation": {
+    "samples": 9673,
+    "max_tilt_rad": 0.1380397379398346,
+    "minimum_base_height": 0.7352288365364075,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 9673,
+      "pass_limits": true,
+      "peak_excess": {
+        "position_rad": 0.0,
+        "velocity_radps": 0.0,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 0,
+        "velocity": 0,
+        "torque": 0
+      },
+      "first_violation": null
+    }
+  },
+  "vision_frames": 303,
+  "vision_updates": 302,
+  "completed_steps": 123,
+  "mission": "task02",
+  "controller_declared_complete": true,
+  "launch_provenance_sha256": "f27d623cdb74003b3787f97676b8bcfd2fb021cb6c6c85313389d32af7ac6018",
+  "performance": {
+    "scope": "Observed wall time in the instrumented simulation loop; no hard realtime claim. Includes audit/recording overhead; excludes startup and teardown.",
+    "completed_physics_steps": 9673,
+    "simulated_seconds": 24.1825,
+    "loop_wall_seconds": 70.27551731499989,
+    "real_time_factor": 0.34410988241616813,
+    "configured_physics_hz": 400.0,
+    "configured_control_hz": 200.0,
+    "sample_capacity_per_stage": 20000,
+    "stages": {
+      "control_sensor_input": {
+        "samples": 4837,
+        "p50_ms": 0.2258160002384102,
+        "p95_ms": 1.2511312004789943,
+        "p99_ms": 1.7672122798103376,
+        "maximum_ms": 479.6985799985123,
+        "total_ms": 2602.390460036986,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "control_work": {
+        "samples": 4837,
+        "p50_ms": 4.640811001081602,
+        "p95_ms": 16.98227560045779,
+        "p99_ms": 28.48819976003167,
+        "maximum_ms": 165.40785200049868,
+        "total_ms": 31745.117813932666,
+        "deadline_ms": 5.0,
+        "deadline_exceedances": 2211
+      },
+      "vision_capture_submit": {
+        "samples": 605,
+        "p50_ms": 2.3860340006649494,
+        "p95_ms": 3.7568380008451636,
+        "p99_ms": 4.136870640577399,
+        "maximum_ms": 482.7094640004361,
+        "total_ms": 1705.0732810166664,
+        "deadline_ms": 80.0,
+        "deadline_exceedances": 1
+      },
+      "actuator_bridge": {
+        "samples": 9673,
+        "p50_ms": 0.1852690002124291,
+        "p95_ms": 0.8832996009004992,
+        "p99_ms": 1.2446996801008938,
+        "maximum_ms": 1.9239309986005537,
+        "total_ms": 2747.7994119471987,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "physics_and_render": {
+        "samples": 9673,
+        "p50_ms": 0.2317079997737892,
+        "p95_ms": 0.3717953990417299,
+        "p99_ms": 0.742446920121438,
+        "maximum_ms": 837.7860939999664,
+        "total_ms": 3339.2158660408313,
+        "deadline_ms": 2.5,
+        "deadline_exceedances": 1
+      },
+      "independent_evaluation": {
+        "samples": 9673,
+        "p50_ms": 2.4142069996742066,
+        "p95_ms": 3.6830259992711945,
+        "p99_ms": 4.324587520386562,
+        "maximum_ms": 5.716661999031203,
+        "total_ms": 24822.61522195222,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "video_acquisition_encode": {
+        "samples": 605,
+        "p50_ms": 3.6012580003443873,
+        "p95_ms": 4.829700799746206,
+        "p99_ms": 5.25698791992909,
+        "maximum_ms": 772.600323000006,
+        "total_ms": 2986.4153689941304,
+        "deadline_ms": 40.0,
+        "deadline_exceedances": 1
+      },
+      "physics_loop_total": {
+        "samples": 9673,
+        "p50_ms": 5.297169000186841,
+        "p95_ms": 18.80783499982499,
+        "p99_ms": 29.589808359087353,
+        "maximum_ms": 2584.5629469986307,
+        "total_ms": 70186.6605451487,
+        "deadline_ms": 2.5,
+        "deadline_exceedances": 8750
+      },
+      "control_start_interval": {
+        "samples": 4836,
+        "p50_ms": 11.63566949981032,
+        "p95_ms": 25.661676999334304,
+        "p99_ms": 37.22937644961347,
+        "maximum_ms": 2591.873225999734,
+        "total_ms": 70266.34503499918,
+        "deadline_ms": 5.0,
+        "deadline_exceedances": 4836
+      }
+    }
+  },
+  "mission_tasks_01_07_pass": false
+}

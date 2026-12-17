@@ -14,7 +14,7 @@
 | :--- | :---: | :--- |
 | **高速无障碍大步行走**<br>（Free Motion >1 m/s） | ![Free Motion Fast Walk](docs/gifs/free_motion_fast_walk.gif) | 5/5 未知起点（601–605）实测速度 **1.042–1.076 m/s**，平均交替步长 **0.493–0.517 m**，18/18 项检查通过<br>[报告](results/reports/free_v145.md) · [视频](results/runs/free_v145b/seed_603/body.mp4) |
 | **Task 01**<br>ORB-SLAM3 建图与短程目标接近 | ![Task 01 SLAM Approach](docs/gifs/task01_slam_approach.gif) | 4/5 通过（601/603/604/605），ORB 在线相机 RMSE **3.27–3.89 mm**，融合基座 RMSE **2.45–5.23 mm**，0 违规接触/越界<br>[报告](results/reports/mapping_v143.md) · [视频](results/runs/mapping_v143_601/body.mp4) |
-| **Task 02**<br>随机三圆柱绕障与终点停稳 | ![Task 02 Pillar Avoidance](docs/gifs/task02_pillar_avoidance.gif) | `v159` 通过 601/603，连同 `v155_602` 共 **3 颗随机种子**独立全项通过；0 柱体碰撞、0 跌倒、目标距离 `0.46–0.76 m`<br>[报告](results/reports/pillar_v159.md) · [视频](results/runs/pillar_v159_601/body.mp4) |
+| **Task 02**<br>交错三柱中路蛇形穿行与参照物引导 | ![Task 02 Pillar Avoidance](docs/gifs/task02_pillar_avoidance.gif) | `pillar_slalom_v185_603` 达成 **15/15 任务 + 15/15 物理控制全项通过**：蓝色地面参照物引导 **S 型中路连穿三柱**（右绕 `Pillar0` → 左绕 `Pillar1` → 右绕 `Pillar2`），0 碰撞、0 越界、最大倾角 `0.138 rad`、目标距离 `0.630 m`<br>[报告](results/reports/pillar_slalom_v185.md) · [视频](results/runs/pillar_slalom_v185_603/body.mp4) |
 | **Task 03**<br>15 cm 十级楼梯上下行与收步 | ![Task 03 Stairs Ascent and Descent](docs/gifs/task03_stairs_ascent_descent.gif) | 39.205 s 走完上行 10 级、下行 9 踏面与末级地面，双足落地连续承重 **2.405 s**（V90 固定楼梯基线）<br>[报告](results/reports/v90_landing.md) · [视频](results/runs/descent_progressive_v141/body.mp4) |
 | **Task 04**<br>复杂地形（变间距柱阵通过） | ![Task 04 Spaced Pillars Terrain](docs/gifs/task04_spaced_pillars_terrain.gif) | `spaced_pillars` 15/15 全项通过（`g = 0.576 m`，最大倾角 `0.162 rad`）；`narrow` 实现零碰墙穿出至 `g = 0.528 m`<br>[报告](results/reports/terrain_v171.md) · [视频](results/runs/terrain_spaced_pillars_v154_702/body.mp4) |
 | **Task 05**<br>Inspire FTP 五指双手抓杯离台 | ![Task 05 Inspire FTP Cup Pickup](docs/gifs/task05_ftp_two_hand_cup_pickup.gif) | `ftp_m26` 达成 **`TASK_COMPLETE`**（44.41 s）：五指包壁 3.73 s、双侧托举净空共同保持 **1.521 s**、峰值离台 **122.4 mm**、0 碰桌、0 入杯腔<br>[报告](results/reports/ftp_missions.md) · [双视角视频](results/runs/ftp_m26/dual_view.mp4) |
@@ -65,10 +65,14 @@ flowchart TD
 - **自身 CAD 几何投影与 A* 规划（`src/navigation.cpp`、`python/visual_runtime/hiking_policy.py`、`route_bearing.py`）**：
   - 通过在线读取当前与参考姿态下全部自身刚体 OBB（`self_geometry_boxes()`），实时计算横向半宽 `body_half_width`，并设置主规划膨胀半径 `width + 0.07 m` 及受限空间回退半径 `max(0.27, width - 0.02)`，兼顾绕柱防擦碰与起点/窄巷防锁死。
   - 当语义目标可见时记录静态目标记忆（`goal_memory_max_age = 15 s`），防止绕柱遮挡或终点减速期间丢失目标位置；若全局目标暂不可达则自动回退到朝向目标方向的观测前沿（`frontier`）。
+- **蓝色地面视觉参照物引导与交错中路蛇形穿柱（`simulation/mission_assets.py`、`vision.py`、`hiking_policy.py`、`fusion.py`）**：
+  - Task 02 采用左右交错的 3 根 64 边形真实圆柱与两侧通道围墙（`BarrierLaneLeft/Right`，杜绝外侧绕行），并在每处中路缺口铺设无碰撞蓝色视觉参照物（`VisualGuide0/1/2`）。
+  - 在线通过原生 C++ `detect_color_object(..., channel=2)` 从渲染 RGB-D 实时定位蓝色参照物，结合滞回切换门限（进入 `dist > 0.95 m` 且前向投影 `> 0.45 m`；释放 `dist < 0.80 m` 或前向投影 `< 0.25 m`）逐个引导机器人沿 S 型轨迹从三柱正中穿行，随后平滑衔接绿色终点标牌。
+  - 参照物引导段自动禁用 `FAST` 冲刺、将地图导航已观测地表有效时长放宽至 `1.5 s` 防止转弯误触发急停 `HOLD`，并将偏航命令平滑钳位至 `±0.32 rad/s`（斜率 `0.85 rad/s²`）。
 - **双层走廊安全门控与终点制动（`fusion.py`、`route_bearing.py`）**：
   - **高速平坦走廊（`flat_corridor`）**：在 `0.3–2.6 m` 制动前瞻窗口内要求全机身宽度覆盖的每个栅格有效、新鲜且平坦，并且 A* 路径处于 `0.10 rad` 直行锥内，方允许进入 `FAST` 高速行走。
   - **地形通行走廊（`support_corridor`）**：沿预测停机距离动态前瞻 `0.5–1.1 m`，检查粗糙度（`<= 0.24 m`）与相邻高差（`<= 0.23 m`）。
-  - **平滑转向与提前制动**：对 `yaw_command` 实施速率限幅（`1.2 rad/s`）与幅值钳位，消除 A* 切边引起的剧烈抖动；`stop_for_marker` 按接近速度动态预留滑行制动距离，保证在 `<= 0.80 m` 处平稳停稳。
+  - **平滑转向与提前制动**：对 `yaw_command` 实施速率与幅值平滑限幅，消除 A* 切边引起的剧烈抖动；`stop_for_marker` 按接近速度动态预留滑行制动距离（基准 `0.72 m`，上限 `1.47 m`），保证在 `<= 0.80 m` 处无碰平稳停稳。
 
 ### 3.3 单一所有权视觉-动作融合（`VisualActionFusion`）
 - 实现于 `python/visual_runtime/fusion.py`、`references.py` 与 `src/behavior.cpp`：
@@ -110,7 +114,7 @@ flowchart TD
 | :--- | :--- | :--- | :--- | :--- |
 | **无障碍大步行走** | `free_v145` / `free_v145b` | **5/5 PASS** | 实速 `1.042–1.076 m/s`，交替步长 `0.493–0.517 m`，18/18 项全通过 | [free_v145.md](results/reports/free_v145.md) |
 | **Task 01**（建图与接近） | `mapping_v143_601..605` | **4/5 PASS** | 相机 RMSE `3.27–3.89 mm`，基座 RMSE `2.45–5.23 mm`；`602` 因未知走廊保守 `HOLD` 超时 | [mapping_v143.md](results/reports/mapping_v143.md) |
-| **Task 02**（随机三柱绕障） | `pillar_v159_601..605`<br>`pillar_v155_602` | **2/5 同快照 PASS**<br>（跨版本 **3 种子 PASS**） | `601/602/603` 均 3/3 柱通过、0 违规接触、0 跌倒；`604` 终点轻碰标牌、`605` 关节越界 | [pillar_v159.md](results/reports/pillar_v159.md) |
+| **Task 02**（交错三柱中路蛇形穿行） | `pillar_slalom_v185_603`<br>（旧外绕对照：`pillar_v159`） | **15/15 全项 PASS**<br>（中路 S 型穿柱 + 参照物引导） | `603` 蓝色参照物引导连穿 3/3 柱（右-左-右中路 S 弯），0 违规接触、0 越界、最大倾角 `0.138 rad`、目标距离 `0.630 m`、终速 `0.012 m/s`（24.18 s） | [pillar_slalom_v185.md](results/reports/pillar_slalom_v185.md) · [pillar_v159.md](results/reports/pillar_v159.md) |
 | **Task 03**（15 cm 十级楼梯） | `descent_progressive_v140/v141` | **PASS**（V90 固定楼梯基线） | 39.205 s 完整上下行，双足地面连续承重 `2.405 s` | [v90_landing.md](results/reports/v90_landing.md) |
 | **Task 04**（七类复杂地形） | `terrain_spaced_pillars_v154_702`<br>`terrain_*_v171_702` | **1/7 完全 PASS**<br>（`narrow` 穿出、`slope` 登顶） | `spaced_pillars` 15/15 通过；`narrow` 零碰墙穿出至 `g = 0.528 m`；`slope` 登顶至 `1.94 m`；其余离散硬台阶受限未通过 | [terrain_v171.md](results/reports/terrain_v171.md) |
 | **Task 05**（五指双手抓杯） | `ftp_m26`（种子 702） | **PASS（`TASK_COMPLETE`）** | 双手共同托举离台 `1.521 s`，峰值净空 `122.4 mm`，左掌 `6.99 N`，0 碰桌/0 入腔 | [ftp_missions.md](results/reports/ftp_missions.md) |
@@ -178,13 +182,13 @@ source scripts/env.sh
 # 1. 无障碍大步行走（>1 m/s）
 "$VISUAL_LAB_PYTHON" scripts/run_free_motion_suite.py --fusion --output results/runs/replay_free_motion
 
-# 2. Task 02 随机三柱绕障
+# 2. Task 02 交错三柱中路蛇形穿行（蓝色视觉参照物引导）
 "$VISUAL_LAB_PYTHON" -u scripts/run_closed_loop.py \
-  --output results/runs/replay_pillar_601 --seconds 40 --seed 601 \
+  --output results/runs/replay_pillar_slalom_603 --seconds 50 --seed 603 \
   --mission task02 --vision --walk --record --physics-dt .0025 --control-dt .005 \
   --swept-audit --randomize-start --fusion --map-route --compact-contacts --no-json-mirror \
   --fast-speed 1.1 --hiking-speed .25
-"$VISUAL_LAB_PYTHON" scripts/evaluate_pillar_navigation.py results/runs/replay_pillar_601
+"$VISUAL_LAB_PYTHON" scripts/evaluate_pillar_navigation.py results/runs/replay_pillar_slalom_603
 
 # 3. Task 03 十级楼梯上下行与收步（V90 固定楼梯对照）
 "$VISUAL_LAB_PYTHON" scripts/run_original_case_visual.py \

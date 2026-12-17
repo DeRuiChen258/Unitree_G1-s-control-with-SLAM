@@ -144,14 +144,43 @@ def author(task,seed,directory,terrain_profile='uneven'):
             "shape":"cylinder","radius_m":radius,"height_m":height,"mesh_segments":segments,
             "maximum_radial_mesh_error_m":radius*(1-float(np.cos(np.pi/segments))),"dynamic":False,"mass_kg":None})
 
+    def floor_guide(name,center,size=(.46,.46,.004),color=(.03,.12,.92)):
+        node=UsdGeom.Xform.Define(stage,"/Mission/"+name)
+        node.AddTranslateOp().Set(Gf.Vec3d(*map(float,center)))
+        mesh=UsdGeom.Mesh.Define(stage,str(node.GetPath())+"/Visual")
+        x,y,z=np.asarray(size,dtype=float)/2
+        mesh.CreatePointsAttr([(-x,-y,-z),(x,-y,-z),(x,y,-z),(-x,y,-z),(-x,-y,z),(x,-y,z),(x,y,z),(-x,y,z)])
+        mesh.CreateFaceVertexCountsAttr([4]*6)
+        mesh.CreateFaceVertexIndicesAttr([3,2,1,0,4,5,6,7,0,1,5,4,1,2,6,5,2,3,7,6,3,0,4,7])
+        mesh.CreateSubdivisionSchemeAttr("none")
+        UsdPhysics.CollisionAPI.Apply(mesh.GetPrim()).CreateCollisionEnabledAttr(False)
+        material=UsdShade.Material.Define(stage,str(node.GetPath())+"/Material")
+        shader=UsdShade.Shader.Define(stage,str(node.GetPath())+"/Material/Surface")
+        shader.CreateIdAttr("UsdPreviewSurface");shader.CreateInput("diffuseColor",Sdf.ValueTypeNames.Color3f).Set(Gf.Vec3f(*color))
+        shader.CreateInput("roughness",Sdf.ValueTypeNames.Float).Set(.6)
+        material.CreateSurfaceOutput().ConnectToSource(shader.ConnectableAPI(),"surface")
+        UsdShade.MaterialBindingAPI.Apply(mesh.GetPrim()).Bind(material)
+        objects.append({"name":name,"center":list(map(float,center)),"size":list(map(float,size)),
+                        "shape":"visual_guide","dynamic":False,"mass_kg":None})
+
     start=float(rng.uniform(.7,.85));width=float(rng.uniform(1.3,1.6));yaw=float(rng.uniform(-.04,.04))
     cursor=start
     if task=="task02":
+        side=float(rng.choice([-1.,1.]))
+        p_xs=[cursor+1.05,cursor+3.05,cursor+5.05]
+        p_ys=[side*float(rng.uniform(.06,.12)),-side*float(rng.uniform(.66,.74)),side*float(rng.uniform(.66,.74))]
         for i in range(3):
-            radius=float(rng.uniform(.16,.25));height=float(rng.uniform(1.1,1.5))
-            lateral=float(rng.uniform(-.12,.12)) if i==0 else float(rng.choice([-1.,1.])*rng.uniform(.35,.65))
-            cylinder(f"Pillar{i}",(cursor+.75+i*1.15,lateral,height/2+.001),radius,height)
-        cursor+=4.1
+            radius=float(rng.uniform(.16,.22));height=float(rng.uniform(1.1,1.5))
+            cylinder(f"Pillar{i}",(p_xs[i],p_ys[i],height/2+.001),radius,height)
+        # Side corridor walls prevent bypassing outside the alternating pillar slalom lane.
+        lane_lo,lane_hi,lane_half=cursor+.35,cursor+5.75,1.55
+        for lname,lsign in (("Left",1),("Right",-1)):
+            box(f"BarrierLane{lname}",((lane_lo+lane_hi)/2,lsign*(lane_half+.15),.801),(lane_hi-lane_lo,.30,1.6))
+        # Blue visual floor landmarks guide the robot through the middle gaps between pillars.
+        floor_guide("VisualGuide0",(p_xs[0]+.15,-side*.65,.003))
+        floor_guide("VisualGuide1",(p_xs[1]+.15,side*.30,.003))
+        floor_guide("VisualGuide2",(p_xs[2]+.20,-side*.12,.003))
+        cursor+=6.90
     elif task=="task06":
         # Keep the three columns on the same physical route as the stairs.
         for i in range(3):

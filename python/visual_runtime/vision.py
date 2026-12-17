@@ -127,6 +127,7 @@ class VisionWorker:
                     view["depth_contract"]=self.depth_contract
                     view["zero_miss_ray_range_m"]=(15. if view["camera_id"]==0 else 6.) if self.zero_miss else 0.
                 goal=navigation.detect_color_object(packet["rgb"],packet["depth"],self.intrinsic,predicted,1)
+                guide=navigation.detect_color_object(packet["rgb"],packet["depth"],self.intrinsic,predicted,2)
                 output={"timestamp":ts,"sequence":packet["sequence"],"valid":valid,
                     "tracking_state":result["tracking_state"],"features":result["features"],
                     "tracked_map_points":result["tracked_map_points"],"map_id":result["map_id"],
@@ -138,6 +139,7 @@ class VisionWorker:
                     "cup_diameter":None if rim is None else rim[1],
                     "target_extent":detected.extent.copy() if detected.valid else None,"target_confidence":detected.confidence,
                     "goal_visible":bool(goal.valid),"goal_position":goal.position.copy() if goal.valid else None,
+                    "guide_visible":bool(guide.valid),"guide_position":guide.position.copy() if guide.valid else None,
                     "wall_ms":(time.perf_counter()-start)*1000,
                     "wall_queue_wait_ms":(start_ns-packet["wall_submitted_ns"])/1e6,
                     "wall_result_ready_ns":time.perf_counter_ns()}
