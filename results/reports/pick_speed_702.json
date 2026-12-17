@@ -1,0 +1,43 @@
+[
+  {
+    "run": "pick_v177_702",
+    "completed_steps": 6,
+    "arm_start_s": 37.34,
+    "each_hand_has_touched_s": 41.964999999999996,
+    "reach_duration_s": 4.624999999999993,
+    "bilateral_samples": 9,
+    "lift": false,
+    "phases": {
+      "OPEN": 37.34,
+      "ALIGN": 39.84,
+      "CLOSE": 40.84,
+      "REACH_LIMIT": 42.34
+    },
+    "net_xy_m": 0.7132591733807528,
+    "net_xy_mps": 0.019101745403876613,
+    "both_loaded_s": 41.9675,
+    "limits": true
+  },
+  {
+    "run": "pick_v179_702",
+    "completed_steps": 5,
+    "arm_start_s": 31.195,
+    "each_hand_has_touched_s": 34.747499999999995,
+    "reach_duration_s": 3.552499999999995,
+    "bilateral_samples": 335,
+    "lift": false,
+    "phases": {
+      "OPEN": 31.195,
+      "ALIGN": 33.12,
+      "CLOSE": 33.89,
+      "REACH_LIMIT": 35.045,
+      "LIFT": 35.25,
+      "LOST_ALIGNMENT": 37.585,
+      "RETRACT": 37.59
+    },
+    "net_xy_m": 0.7081572917247635,
+    "net_xy_mps": 0.022700987072439924,
+    "both_loaded_s": 34.747499999999995,
+    "limits": true
+  }
+]

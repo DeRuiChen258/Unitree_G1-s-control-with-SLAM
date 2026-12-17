@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "original_source_functions_and_config_preserved": true,
+  "joint_limit_constraint_enabled": false,
+  "withdrawn_support_preview_experiment": true,
+  "sequence_restored_byte_exact_to_v35": true,
+  "camera_prior_from_encoders_and_own_CAD_only": true
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Separate initial preload from continuing contact during support transfer",
+  "finding": "v75 safely paused and hit its5s deadline with new-foot load10.6N; requiring>5%mg throughout prevented moving the CoM to increase that load",
+  "change": "LOAD_SUPPORT still requires>5%mg sustained120ms. SETTLE progress uses the original current measured raw contact (>5N), pauses on its loss, and keeps the feedback-frozen preview and5s deadline. No physical threshold changed.",
+  "sha256": {
+    "src/gait.cpp": "7cb1bbb844db84cfb63c42cdd6f0aa803e4ad8c969c6e823aecd284ec30b3547",
+    "tests/test_gait_feedback.cpp": "052f819f996de4a9130219810f3adbf6839803950ec0bc50e9ac3bcc855adad7"
+  },
+  "validation": {
+    "native_feedback": "PASS logs/test_settle_contact_native_v76.log; actual contact loss0.5N pauses preview",
+    "full_tests": "138 PASS logs/test_settle_contact_all_v76.log",
+    "sanitizer": "Native feedback and16 related ASan/UBSan PASS logs/test_sanitize_settle_contact_v76.log",
+    "privilege": "Qualified PASS raw21 retained/unreviewed0",
+    "physical": "Pending v76"
+  }
+}

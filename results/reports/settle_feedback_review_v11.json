@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "reviewer": "Codex source inspection",
+  "scope": "Feedback-clocked support transfer and current positive-force contact evidence",
+  "findings": [
+    "v74 new foot carried45N at SETTLE entry, then0.48N during the anticipatory transfer; 5N contact flag removed an actual still-touching support and WBC could not reload it",
+    "The SETTLE clock continued moving the CoM despite loss of sufficient measured support"
+  ],
+  "changes": [
+    "SETTLE curve advances only while both measured foot loads exceed5%mg; weak-load feedback pauses both position progress and preview velocity, without resetting the5s deadline",
+    "In confirmed stance phases only, actual positive normal force>0.1N with a flat CAD material patch can support current-force modeling. No zero-force support, no kinematic-only prior, and LIFT/ADVANCE/LAND release masks remain effective. The simulation foot_force signal is used directly; this is not hardware noise calibration."
+  ],
+  "checks": {
+    "preview_pauses_without_predicting_reacquisition": true,
+    "steady_load_threshold_for_phase_progress_not_lowered": true,
+    "wall_timeout_independent_of_progress": true,
+    "no_future_or_unmeasured_force_contact": true,
+    "raw_sensor_flag_unchanged": true,
+    "no_physics_acceptance_threshold_change": true,
+    "Eigen_views_do_not_escape": true
+  },
+  "sha256": {
+    "src/gait.cpp": "63b8cd50e35e9e1de897b3c75cfc59d5e9b46f0b0ff1d7de1040a8a8ed464a4d",
+    "include/visual/gait.hpp": "d4b370b89573b2377762806c251131ef75a2f96aadef74c43100cc3df6db9d2d",
+    "python/visual_runtime/terrain_task.py": "6f7d3afba4732b76a399d571e09ab631407c603472725141deb12cc4b0aa40b8",
+    "tests/test_gait_feedback.cpp": "cd2051d13ee1630ad3fb878c48d8b8316c73da70b2cc403dbf47345d0dd8d391"
+  },
+  "validation": {
+    "native_feedback": "PASS logs/test_settle_feedback_native_v75.log; weak6N feedback holds entire preview, then resumes after measured load",
+    "full_tests": "138 PASS logs/test_settle_feedback_all_v75.log",
+    "sanitizer": "Native gait feedback and16 Fusion/Terrain/Observation ASan-UBSan PASS logs/test_sanitize_settle_feedback_native_v75.log/logs/test_sanitize_settle_feedback_v75.log",
+    "physical": "Pending v75",
+    "privilege": "Qualified PASS, raw21 retained/unreviewed0"
+  }
+}

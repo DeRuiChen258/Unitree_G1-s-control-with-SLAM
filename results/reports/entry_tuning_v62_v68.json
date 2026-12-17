@@ -1,0 +1,452 @@
+{
+  "title": "Down-stair entrance center calibration trials v62-v68",
+  "scope": "One MuJoCo source-course seed 702; sensor-derived position input and post-exit physical scoring. Not full-system acceptance.",
+  "coordinate_order": "[fore-aft mm, lateral mm]; positive lateral points left.",
+  "best_two_step_max_radial_error_mm": 6.814,
+  "best_repeatable_trial": "62",
+  "best_trial_exactly_rerun_by": "65",
+  "default_config": "configs/stair_entry_default.json (v62 values)",
+  "zero_residual_achieved": false,
+  "all_trials_strict_motion_pass": false,
+  "full_descent_completed": false,
+  "trials": [
+    {
+      "version": "62",
+      "run": "entry_pair_source_course_seed702_v62",
+      "config": "configs/entry_v62.json",
+      "config_sha256": "e4beaf4508eec9f858fb3931c75191e7a1fd754054585719085cc8278e7fbbdd",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.010088420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.010619435975220744,
+        0.005827048126307167
+      ],
+      "trial": null,
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            -0.456,
+            2.98
+          ],
+          "radial_error_mm": 3.015,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            0.567,
+            -6.79
+          ],
+          "radial_error_mm": 6.814,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 24.095,
+      "failure": "Original case estimated tilt stop",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 12.576,
+      "max_tilt_rad": 0.70878,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "repeated_event_count": 4,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v62/body.mp4",
+      "video_sha256": "51ce956c4a125c70b2931bcaceecfc1a6ce6042003d6096f1c3e5558fa3761d1",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v62_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v62_frames/terminal_frames.png",
+      "video_full_decode": true
+    },
+    {
+      "version": "63",
+      "run": "entry_pair_source_course_seed702_v63",
+      "config": "configs/entry_v63.json",
+      "config_sha256": "b365a4651b2e377352250d0228a0c9a78dec5ae6b749dc444e1c666c34177e00",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.010088420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.011678756935563236,
+        0.008320399377283806
+      ],
+      "trial": null,
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            -0.456,
+            2.98
+          ],
+          "radial_error_mm": 3.015,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            -5.881,
+            -5.216
+          ],
+          "radial_error_mm": 7.861,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 25.64,
+      "failure": "Original case estimated tilt stop",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 22.845,
+      "max_tilt_rad": 0.711225,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "repeated_event_count": 5,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v63/body.mp4",
+      "video_sha256": "de9588eeb26600b0e3b6398339407e73fbe9ce4c22b5a1415afc53a6d5903d8d",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v63_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v63_frames/terminal_frames.png",
+      "video_full_decode": true
+    },
+    {
+      "version": "64",
+      "run": "entry_pair_source_course_seed702_v64",
+      "config": "configs/entry_v64.json",
+      "config_sha256": "5dccd277ae293f479e4341bc120eef94db9ffafe15b6d904a4f7c2c8d37858af",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.010088420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.011343865568037986,
+        0.008047152541636918
+      ],
+      "trial": null,
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            -0.456,
+            2.98
+          ],
+          "radial_error_mm": 3.015,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            -14.363,
+            10.825
+          ],
+          "radial_error_mm": 17.986,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 25.625,
+      "failure": "Original case estimated tilt stop",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 24.518,
+      "max_tilt_rad": 0.719865,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "repeated_event_count": 4,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v64/body.mp4",
+      "video_sha256": "424b13c070f6b98d919df7161cfaeba54dbbcae13367aed96374944be9acbcf1",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v64_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v64_frames/terminal_frames.png",
+      "video_full_decode": true
+    },
+    {
+      "version": "65",
+      "run": "entry_pair_repeat_v65",
+      "config": "configs/stair_entry_default.json",
+      "config_sha256": "e4beaf4508eec9f858fb3931c75191e7a1fd754054585719085cc8278e7fbbdd",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.010088420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.010619435975220744,
+        0.005827048126307167
+      ],
+      "trial": null,
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            -0.456,
+            2.98
+          ],
+          "radial_error_mm": 3.015,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            0.567,
+            -6.79
+          ],
+          "radial_error_mm": 6.814,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 24.095,
+      "failure": "Original case estimated tilt stop",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 12.576,
+      "max_tilt_rad": 0.70878,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "repeated_event_count": 4,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_repeat_v65/body.mp4",
+      "video_sha256": "026c3a915b94a3080ab34179ce86f1a0631c7660a021e4d79d4c50d78330c20a",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_repeat_v65_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_repeat_v65_frames/terminal_frames.png",
+      "video_full_decode": true
+    },
+    {
+      "version": "66",
+      "run": "entry_pair_refine_v66",
+      "config": "configs/entry_v66.json",
+      "config_sha256": "3431e9d108b3920f70d2a7cb67d3a68777b792ba6f3bd0532d4b008db1d2ce41",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.013068420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.010619435975220744,
+        0.005827048126307167
+      ],
+      "trial": {
+        "id": "v66",
+        "parent": "stair_entry_default.json (v62 calibration)",
+        "only_change": "side 1 visual lateral reference offset",
+        "delta_m": -0.00298,
+        "basis": "v62/v65 measured first descending tread lateral sole-center error +2.98mm",
+        "second_trim_unchanged": true
+      },
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            3.591,
+            -11.584
+          ],
+          "radial_error_mm": 12.127,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            3.692,
+            7.295
+          ],
+          "radial_error_mm": 8.176,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 23.995,
+      "failure": "Original case estimated tilt stop",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 13.143,
+      "max_tilt_rad": 0.703875,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "repeated_event_count": 4,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_refine_v66/body.mp4",
+      "video_sha256": "434b968f43ec4bdfced2184864505e48b934eb6350568a93153c1c54a4ee16db",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_refine_v66_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_refine_v66_frames/terminal_frames.png",
+      "video_full_decode": true
+    },
+    {
+      "version": "67",
+      "run": "entry_pair_refine_v67",
+      "config": "configs/entry_v67.json",
+      "config_sha256": "9eff225452cf314530554d64550b29c867319b77727c66c51e975572a5e7e5d4",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.010698420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.010619435975220744,
+        0.005827048126307167
+      ],
+      "trial": {
+        "id": "v67",
+        "parent": "stair_entry_default.json (v62 calibration)",
+        "only_change": "side 1 visual lateral reference offset",
+        "delta_m": -0.00061,
+        "basis": "Measured zero-crossing interpolation between v62 and v66; second-step XY trim held fixed",
+        "second_trim_unchanged": true
+      },
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            1.882,
+            -10.478
+          ],
+          "radial_error_mm": 10.646,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            -31.844,
+            10.322
+          ],
+          "radial_error_mm": 33.475,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 24.095,
+      "failure": "Original case estimated tilt stop",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 25.225,
+      "max_tilt_rad": 0.704231,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "repeated_event_count": 5,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_refine_v67/body.mp4",
+      "video_sha256": "c4a64d11729a08f2ce6d7d503e21a3e1394e7a31f3417b748e2b7febba9dd278",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_refine_v67_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_refine_v67_frames/terminal_frames.png",
+      "video_full_decode": true
+    },
+    {
+      "version": "68",
+      "run": "entry_pair_refine_v68",
+      "config": "configs/entry_v68.json",
+      "config_sha256": "67d80f56e59e508b653a2f69cb67f1cbaac7cf35cd1dec3e34d3feb98f4ababa",
+      "lateral_offsets_by_side_m": [
+        0.025220156909390765,
+        -0.010223420631692263
+      ],
+      "second_trim_xy_m": [
+        -0.010619435975220744,
+        0.005827048126307167
+      ],
+      "trial": {
+        "id": "v68",
+        "parent": "stair_entry_default.json (v62 calibration)",
+        "only_change": "side 1 visual lateral reference offset",
+        "delta_m": -0.000135,
+        "basis": "Midpoint/secant trial between measured v62 and v67 first-step lateral errors",
+        "second_trim_unchanged": true
+      },
+      "landings": [
+        {
+          "event": 13,
+          "side": 1,
+          "surface": "stairs_11",
+          "error_mm": [
+            5.948,
+            -8.388
+          ],
+          "radial_error_mm": 10.283,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "surface": "stairs_12",
+          "error_mm": [
+            -8.277,
+            7.612
+          ],
+          "radial_error_mm": 11.246,
+          "status": "FLAT_LOADED_SOLE_MEASURED"
+        }
+      ],
+      "simulated_seconds": 25.68,
+      "failure": "Original case QP failed; its cached torque is not executed",
+      "strict_motion_pass": false,
+      "recorded_sources_still_frozen": true,
+      "max_penetration_mm": 22.404,
+      "max_tilt_rad": 0.561506,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "repeated_events": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "repeated_event_count": 5,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_refine_v68/body.mp4",
+      "video_sha256": "f46c95abae643dff0a1d7d2463823d61fa1fbeb5192a717ad5c46c74173f46f4",
+      "process_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_refine_v68_frames/process_frames.png",
+      "terminal_frames": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_refine_v68_frames/terminal_frames.png",
+      "video_full_decode": true
+    }
+  ],
+  "interpretation": "v62 and exact rerun v65 produced the lowest and repeatable first-two XY residuals in this set. Small lateral-reference perturbations in v66-v68 caused large, non-smooth landing changes and did not improve both treads; those experimental configs remain archived and are not default. v62/v65 first two targets are centered within 0.46/0.57mm fore-aft and 2.98/6.79mm lateral, but are not exactly centered. Later target references were audited as original repeated 300mm stride, alternating +/-85mm lanes, measured height drop, and 1.6s cadence; physical full descent remains failed."
+}

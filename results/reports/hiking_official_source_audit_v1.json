@@ -1,0 +1,232 @@
+{
+  "scope": "Official release provenance/ABI audit, not physical performance or MoE reproduction",
+  "repositories": {
+    "InstinctLab": {
+      "commit": "de6b92f01eb155d51f30e8ed1ea7aecd2eb1f057",
+      "origin": "https://github.com/project-instinct/InstinctLab.git"
+    },
+    "instinct_rl": {
+      "commit": "574c8d50cdd16618cf8f4e0df553f84759c1d837",
+      "origin": "https://github.com/project-instinct/instinct_rl.git"
+    },
+    "instinct_onboard": {
+      "commit": "b6965a4202d8dceaf163dd95edb7742ed5d65e38",
+      "origin": "https://github.com/project-instinct/instinct_onboard.git"
+    }
+  },
+  "archive": {
+    "source": "https://drive.usercontent.google.com/download?id=10tQylYHdKLVDVnmVHrygLB70neHnPdoF&export=download",
+    "archive_sha256": "bbba90bdb77bbab19e74cbe9f556ea0b9330ea9d125ad8271d431aa0e37a6609",
+    "archive_bytes": 11905690,
+    "members": [
+      {
+        "path": "data&model/",
+        "size": 0
+      },
+      {
+        "path": "data&model/checkpoints/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/._checkpoints",
+        "size": 163
+      },
+      {
+        "path": "data&model/README.md",
+        "size": 2276
+      },
+      {
+        "path": "__MACOSX/data&model/._README.md",
+        "size": 163
+      },
+      {
+        "path": "data&model/parkour_motion_reference/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/._parkour_motion_reference",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/._stand_onboard",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/._parkour_onboard_preview_stair",
+        "size": 163
+      },
+      {
+        "path": "data&model/parkour_motion_reference/parkour_motion_without_run_retargetted.npz",
+        "size": 2737714
+      },
+      {
+        "path": "__MACOSX/data&model/parkour_motion_reference/._parkour_motion_without_run_retargetted.npz",
+        "size": 163
+      },
+      {
+        "path": "data&model/parkour_motion_reference/parkour_motion_without_run.yaml",
+        "size": 61
+      },
+      {
+        "path": "__MACOSX/data&model/parkour_motion_reference/._parkour_motion_without_run.yaml",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/exported/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/stand_onboard/._exported",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/params/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/stand_onboard/._params",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/exported/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/parkour_onboard_preview_stair/._exported",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/params/",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/parkour_onboard_preview_stair/._params",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/exported/0-depth_encoder.onnx",
+        "size": 2774502
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/stand_onboard/exported/._0-depth_encoder.onnx",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/exported/actor.onnx",
+        "size": 2509847
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/stand_onboard/exported/._actor.onnx",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/params/agent.yaml",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/stand_onboard/params/._agent.yaml",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/stand_onboard/params/env.yaml",
+        "size": 23649
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/stand_onboard/params/._env.yaml",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/exported/0-depth_encoder.onnx",
+        "size": 2774502
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/parkour_onboard_preview_stair/exported/._0-depth_encoder.onnx",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/exported/actor.onnx",
+        "size": 2509847
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/parkour_onboard_preview_stair/exported/._actor.onnx",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/params/agent.yaml",
+        "size": 0
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/parkour_onboard_preview_stair/params/._agent.yaml",
+        "size": 163
+      },
+      {
+        "path": "data&model/checkpoints/parkour_onboard_preview_stair/params/env.yaml",
+        "size": 23649
+      },
+      {
+        "path": "__MACOSX/data&model/checkpoints/parkour_onboard_preview_stair/params/._env.yaml",
+        "size": 163
+      }
+    ]
+  },
+  "models": {
+    "stand_onboard": {
+      "exported/actor.onnx": {
+        "path": ".deps/hiking_official_release/data&model/checkpoints/stand_onboard/exported/actor.onnx",
+        "sha256": "270b1333583acbd8d8009b162d09c17db29dfa7fc8fc91bae9aa076ca5c9f14d"
+      },
+      "exported/0-depth_encoder.onnx": {
+        "path": ".deps/hiking_official_release/data&model/checkpoints/stand_onboard/exported/0-depth_encoder.onnx",
+        "sha256": "d0ff357afe47065d9c64e5f465e51ac704a5dccd729890b1eb49fc10887c01d2"
+      },
+      "params/env.yaml": {
+        "path": ".deps/hiking_official_release/data&model/checkpoints/stand_onboard/params/env.yaml",
+        "sha256": "a024428440bbb4d5324e18fb0b24fbcca743e08210f960657d8f82055103c69e"
+      }
+    },
+    "parkour_onboard_preview_stair": {
+      "exported/actor.onnx": {
+        "path": ".deps/hiking_official_release/data&model/checkpoints/parkour_onboard_preview_stair/exported/actor.onnx",
+        "sha256": "81b1af17d36ac1191e2654c35fb902d89c1efd96eea612c0a27d77c1edb5b61a"
+      },
+      "exported/0-depth_encoder.onnx": {
+        "path": ".deps/hiking_official_release/data&model/checkpoints/parkour_onboard_preview_stair/exported/0-depth_encoder.onnx",
+        "sha256": "6da9f70e7f1cb3b37f02cac73fa16f6698afd427d9e44d833d345277a33b5b69"
+      },
+      "params/env.yaml": {
+        "path": ".deps/hiking_official_release/data&model/checkpoints/parkour_onboard_preview_stair/params/env.yaml",
+        "sha256": "a024428440bbb4d5324e18fb0b24fbcca743e08210f960657d8f82055103c69e"
+      }
+    }
+  },
+  "config_sha256": "6911351a853ea6cc59e366ffbca35d2b6b9a43369f2ae90e370ec14baf91525f",
+  "existing_stair_actor_matches_release": true,
+  "existing_depth_encoder_matches_release": true,
+  "corrected_depth_history_indices": [
+    -36,
+    -31,
+    -26,
+    -21,
+    -16,
+    -11,
+    -6,
+    -1
+  ],
+  "restored_camera_x_m": 0.0487988662332928,
+  "differences": [
+    "Official training stack uses Isaac Sim 5.1 / Lab 2.3.2; installed stack is Lab3/Newton.",
+    "Public release is MLP stand/stair preview, later paper/source uses MoE; no MoE claim.",
+    "Simulator IMU has gyro/acceleration only: attitude reconstructed from local gyro and stationary reset prior.",
+    "Physical G1 pelvis-root USD requires named waist sign reversal from official TorsoBase config.",
+    "Initial pelvis height is computed from own CAD, replacing the torso-root 0.9m reset.",
+    "Benchmark commands are explicit operator commands, not autonomous navigation or predefined joint motion."
+  ]
+}

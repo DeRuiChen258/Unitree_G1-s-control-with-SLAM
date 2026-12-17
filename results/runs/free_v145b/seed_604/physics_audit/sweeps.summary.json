@@ -1,0 +1,12 @@
+{
+  "steps": 2800,
+  "intermediate_samples": 5946,
+  "coverage_gap_steps": 0,
+  "forbidden_intermediate_overlap_steps": 0,
+  "maximum_intermediate_penetration_m": 0.0009122700455265476,
+  "sample_spacing_bound_m": 0.0025,
+  "maximum_subdivisions": 64,
+  "total_wall_ms": 1985.8616349997646,
+  "contact_policy_version": 3,
+  "scope": "Sampled geodesic joint-state swept collision check between actual integrator states; not a mathematical continuous-collision proof. Coverage gaps prevent acceptance."
+}

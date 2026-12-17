@@ -1,0 +1,31 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Reference-only constrained MPC error dynamics; no full runtime privilege or mission proof",
+  "issue": {
+    "severity": "Major",
+    "location": "src/centroidal.cpp state-reference objective",
+    "reason": "Velocity tracking penalizes corrective motion after the reference stops, leaving measured position residual beyond SETTLE deadline",
+    "patch": "Cost is quadratic norm of v-v_ref+1.5*(p-p_ref), retaining position and momentum costs and all feasibility constraints. Default empty-reference objective remains byte-equivalent in operations."
+  },
+  "checks": {
+    "positive_semidefinite_outer_product": true,
+    "owning_Eigen_vector_no_dangling_views": true,
+    "finite_reference_schema_retained": true,
+    "force_friction_speed_height_momentum_capture_bounds_unchanged": true,
+    "one_MPC_WBC_estimator_gate_actuator": true,
+    "new_test_model_only_not_physical_claim": true
+  },
+  "validation": {
+    "full_tests": "132 PASS logs/test_reference_error_all.log",
+    "sanitizer": "69 PASS logs/test_sanitize_reference_error.log",
+    "compatibility": "24 valid solves; maximum absolute error 1.9394208461420703e-15; native_material_wrench_default_compatibility_v3.json",
+    "qualified_privilege": "PASS with raw21 retained, unreviewed0; privilege_reference_error_v5.json",
+    "physical": "Pending v65"
+  },
+  "sha256": {
+    "src/centroidal.cpp": "3d24c94d52abea6c210b46b42d9ea5c5d1204f860bae44b89c18d6fd7d93d475",
+    "python/visual_runtime/fusion.py": "500c80c0bde5527e75b33f0433044b955f3ea40ca5dbfb5b8cb09089cab3347b",
+    "tests/test_material_wrench.py": "d0d7ede081c8eec4f36c6ef7ef433559ccda648433dfab2fee96e049e3ef2b23"
+  }
+}

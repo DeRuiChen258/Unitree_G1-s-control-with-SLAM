@@ -1,0 +1,102 @@
+{
+  "scope": "Observed wall time in the instrumented simulation loop; no hard realtime claim. Includes audit/recording overhead; excludes startup and teardown.",
+  "completed_physics_steps": 1238,
+  "simulated_seconds": 3.095,
+  "loop_wall_seconds": 12.534600750000209,
+  "real_time_factor": 0.24691652025693347,
+  "configured_physics_hz": 400.0,
+  "configured_control_hz": 200.0,
+  "sample_capacity_per_stage": 16000,
+  "stages": {
+    "control_sensor_input": {
+      "samples": 620,
+      "p50_ms": 0.2702925000903633,
+      "p95_ms": 1.3309320001781078,
+      "p99_ms": 1.8592468002452716,
+      "maximum_ms": 507.0706110000174,
+      "total_ms": 806.2302390076184,
+      "deadline_ms": null,
+      "deadline_exceedances": null
+    },
+    "control_work": {
+      "samples": 620,
+      "p50_ms": 5.280713500042111,
+      "p95_ms": 18.60823960034849,
+      "p99_ms": 38.93524034005145,
+      "maximum_ms": 45.05645500012179,
+      "total_ms": 4477.239993009334,
+      "deadline_ms": 5.0,
+      "deadline_exceedances": 327
+    },
+    "vision_capture_submit": {
+      "samples": 78,
+      "p50_ms": 2.2382990000551217,
+      "p95_ms": 4.332451400023274,
+      "p99_ms": 123.76019362988903,
+      "maximum_ms": 517.4696489998496,
+      "total_ms": 692.3376130007455,
+      "deadline_ms": 80.0,
+      "deadline_exceedances": 1
+    },
+    "actuator_bridge": {
+      "samples": 1238,
+      "p50_ms": 0.2263794999635138,
+      "p95_ms": 1.0102652499199392,
+      "p99_ms": 1.3469463900992193,
+      "maximum_ms": 1.8812570001500717,
+      "total_ms": 412.13367699219816,
+      "deadline_ms": null,
+      "deadline_exceedances": null
+    },
+    "physics_and_render": {
+      "samples": 1238,
+      "p50_ms": 0.26242750004712434,
+      "p95_ms": 0.46724650010219193,
+      "p99_ms": 0.8430371897702569,
+      "maximum_ms": 884.8968120000791,
+      "total_ms": 1253.4818829958567,
+      "deadline_ms": 2.5,
+      "deadline_exceedances": 1
+    },
+    "independent_evaluation": {
+      "samples": 1238,
+      "p50_ms": 2.899572999922384,
+      "p95_ms": 4.233801800205582,
+      "p99_ms": 4.923630659764058,
+      "maximum_ms": 6.614751999677537,
+      "total_ms": 3764.5739890040204,
+      "deadline_ms": null,
+      "deadline_exceedances": null
+    },
+    "video_acquisition_encode": {
+      "samples": 78,
+      "p50_ms": 3.834350000261111,
+      "p95_ms": 4.949894499827678,
+      "p99_ms": 184.0031533700343,
+      "maximum_ms": 781.9877090000773,
+      "total_ms": 1081.3981109999986,
+      "deadline_ms": 40.0,
+      "deadline_exceedances": 1
+    },
+    "physics_loop_total": {
+      "samples": 1238,
+      "p50_ms": 5.961553999895841,
+      "p95_ms": 21.0037810496714,
+      "p99_ms": 36.31853218014361,
+      "maximum_ms": 2701.497720000134,
+      "total_ms": 12513.76129701157,
+      "deadline_ms": 2.5,
+      "deadline_exceedances": 1238
+    },
+    "control_start_interval": {
+      "samples": 619,
+      "p50_ms": 13.460573999964254,
+      "p95_ms": 30.797006399780003,
+      "p99_ms": 49.068905820058816,
+      "maximum_ms": 2706.5374459998566,
+      "total_ms": 12526.082790000146,
+      "deadline_ms": 5.0,
+      "deadline_exceedances": 619
+    }
+  }
+}

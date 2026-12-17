@@ -1,0 +1,37 @@
+{
+  "run": "results/runs/descent_progressive_v134",
+  "event": 20,
+  "foot": [
+    6.39823482308032,
+    0.086549222230835,
+    0.29374195069862163
+  ],
+  "up": 0.9936518545382442,
+  "load": 291.3702564395322,
+  "forward": {
+    "timestamp_s": 32.07999999999796,
+    "foot_case_x_m": 6.39823482308032,
+    "centre_case_x_m": 6.4750727300671045,
+    "far_edge_case_x_m": 6.6234576085922585,
+    "previously_observed_width_m": 0.29676975705030895,
+    "centre_minus_foot_m": 0.07683790698678461,
+    "edge_bracket_m": 0.011445708828204617,
+    "camera_id": 1
+  },
+  "rejected_cross_tread": {
+    "timestamp_s": 32.07999999999796,
+    "reference_case_x_m": 6.649471114417559,
+    "measured_x_interval_m": [
+      6.649471114417559,
+      6.898742404726456
+    ],
+    "height_case_m": 0.15074978768825534,
+    "left_case_y_m": 0.9177851041550478,
+    "right_case_y_m": -0.884757187380827,
+    "centre_case_y_m": 0.016513958387110395,
+    "width_m": 1.8025422915358749,
+    "uncertainty_m": 0.008925184798638592,
+    "camera_id": 1,
+    "support_pixels": 67
+  }
+}

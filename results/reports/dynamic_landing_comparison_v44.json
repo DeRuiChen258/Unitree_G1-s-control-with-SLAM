@@ -1,0 +1,491 @@
+{
+  "scope": "Offline actual physical sole-centre comparison for development runs; no complete-course success",
+  "rows": [
+    {
+      "version": 40,
+      "descent_number": 1,
+      "event": 13,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": 5.809403395081958,
+      "visual_geometry_error_mm": -1.1237877031149424,
+      "applied_reference_bias_mm": 52.593743022232296
+    },
+    {
+      "version": 40,
+      "descent_number": 2,
+      "event": 14,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -46.63305236878301,
+      "visual_geometry_error_mm": -5.553131606516715,
+      "applied_reference_bias_mm": 52.593743022232296
+    },
+    {
+      "version": 40,
+      "descent_number": 3,
+      "event": 15,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -63.22414723358172,
+      "visual_geometry_error_mm": -7.987533035008099,
+      "applied_reference_bias_mm": 47.75524105278905
+    },
+    {
+      "version": 40,
+      "descent_number": 4,
+      "event": 16,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": -16.66664781821492,
+      "applied_reference_bias_mm": 99.0977720063937
+    },
+    {
+      "version": 40,
+      "descent_number": 5,
+      "event": 17,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 40,
+      "descent_number": 6,
+      "event": 18,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 40,
+      "descent_number": 7,
+      "event": 19,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 41,
+      "descent_number": 1,
+      "event": 13,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": 7.885131462310291,
+      "visual_geometry_error_mm": -1.4682923541391446,
+      "applied_reference_bias_mm": 55.47810521464069
+    },
+    {
+      "version": 41,
+      "descent_number": 2,
+      "event": 14,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -46.15803358275983,
+      "visual_geometry_error_mm": 2.0530079430622905,
+      "applied_reference_bias_mm": 43.1400335780594
+    },
+    {
+      "version": 41,
+      "descent_number": 3,
+      "event": 15,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -15.76550251535025,
+      "visual_geometry_error_mm": 3.1756815273862316,
+      "applied_reference_bias_mm": 94.0104881704118
+    },
+    {
+      "version": 41,
+      "descent_number": 4,
+      "event": 16,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": 12.463739595617973,
+      "applied_reference_bias_mm": 104.04724856088498
+    },
+    {
+      "version": 41,
+      "descent_number": 5,
+      "event": 17,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 41,
+      "descent_number": 6,
+      "event": 18,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 41,
+      "descent_number": 7,
+      "event": 19,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 42,
+      "descent_number": 1,
+      "event": 13,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -1.6605504619349176,
+      "visual_geometry_error_mm": -1.130946335498706,
+      "applied_reference_bias_mm": 47.31839385941572
+    },
+    {
+      "version": 42,
+      "descent_number": 2,
+      "event": 14,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -5.236806939849181,
+      "visual_geometry_error_mm": -7.953984834662364,
+      "applied_reference_bias_mm": 88.60965369739814
+    },
+    {
+      "version": 42,
+      "descent_number": 3,
+      "event": 15,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": 0.7541737997032172,
+      "applied_reference_bias_mm": 47.31839385941572
+    },
+    {
+      "version": 42,
+      "descent_number": 4,
+      "event": 16,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": -10.704262681744403,
+      "applied_reference_bias_mm": 88.60965369739814
+    },
+    {
+      "version": 42,
+      "descent_number": 5,
+      "event": 17,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 42,
+      "descent_number": 6,
+      "event": 18,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 43,
+      "descent_number": 1,
+      "event": 13,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -1.6596765821583759,
+      "visual_geometry_error_mm": -1.1309504581760166,
+      "applied_reference_bias_mm": 47.31839385941572
+    },
+    {
+      "version": 43,
+      "descent_number": 2,
+      "event": 14,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -9.779295862307968,
+      "visual_geometry_error_mm": -7.9475155419750365,
+      "applied_reference_bias_mm": 99.03325659429485
+    },
+    {
+      "version": 43,
+      "descent_number": 3,
+      "event": 15,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": 38.99369092038274,
+      "visual_geometry_error_mm": 2.467818326409521,
+      "applied_reference_bias_mm": 108.7160311745381
+    },
+    {
+      "version": 43,
+      "descent_number": 4,
+      "event": 16,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": -9.229972321501911,
+      "applied_reference_bias_mm": 68.6402715114467
+    },
+    {
+      "version": 43,
+      "descent_number": 5,
+      "event": 17,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 43,
+      "descent_number": 6,
+      "event": 18,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 44,
+      "descent_number": 1,
+      "event": 13,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": 5.630901699437807,
+      "visual_geometry_error_mm": 0.10619680864110137,
+      "applied_reference_bias_mm": 47.31839385941572
+    },
+    {
+      "version": 44,
+      "descent_number": 2,
+      "event": 14,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -8.223856755432024,
+      "visual_geometry_error_mm": -6.360342727826485,
+      "applied_reference_bias_mm": 99.03325659429485
+    },
+    {
+      "version": 44,
+      "descent_number": 3,
+      "event": 15,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "sole_error_mm": -9.548559810458102,
+      "visual_geometry_error_mm": -6.923396032066265,
+      "applied_reference_bias_mm": 99.03325659429485
+    },
+    {
+      "version": 44,
+      "descent_number": 4,
+      "event": 16,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": 14.643705103249971,
+      "applied_reference_bias_mm": 107.22872168335917
+    },
+    {
+      "version": 44,
+      "descent_number": 5,
+      "event": 17,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    },
+    {
+      "version": 44,
+      "descent_number": 6,
+      "event": 18,
+      "status": "EVENT_NOT_EXECUTED",
+      "sole_error_mm": null,
+      "visual_geometry_error_mm": null,
+      "applied_reference_bias_mm": null
+    }
+  ],
+  "runs": [
+    {
+      "version": 40,
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/measured_reference_bias_source_course_seed702_v40",
+      "simulated_seconds": 25.264999999999258,
+      "body_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/measured_reference_bias_source_course_seed702_v40/body.mp4",
+      "ego_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/measured_reference_bias_source_course_seed702_v40/ego.mp4",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/measured_reference_bias_source_course_seed702_v40_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/measured_reference_bias_source_course_seed702_v40_frames/terminal_frames.png",
+      "video_integrity": {
+        "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+        "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/measured_reference_bias_source_course_seed702_v40/body.mp4",
+        "sha256": "7d9b3ef0e510992cc963d3279682e9fc0762a02ba1319de2955b10d3b6a9f186",
+        "video_stream": {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "25/1",
+          "duration": "25.280000",
+          "nb_read_frames": "632"
+        },
+        "full_decode_pass": true,
+        "frame_timestamps_s": [
+          1.2640000000000002,
+          5.8144,
+          10.3648,
+          14.915200000000002,
+          19.465600000000002,
+          24.016000000000002
+        ],
+        "process_image": "process_frames.png",
+        "body_visibility_review": "REVIEWED: six process and three terminal original frames; G1 head, hands, separated legs, feet and terrain visible; terminal instability retained.",
+        "physics_or_task_acceptance": false,
+        "terminal_image": "terminal_frames.png"
+      },
+      "source_freeze_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/measured_reference_bias_source_course_seed702_v40_independent_evidence.json",
+      "sources_frozen_at_postexit_evaluation": true,
+      "motion_pass": false,
+      "centre_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/descent_tread_centres_v40.json",
+      "failure": "Original case estimated tilt stop"
+    },
+    {
+      "version": 41,
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/calibrated_common_landing_source_course_seed702_v41",
+      "simulated_seconds": 25.069999999999297,
+      "body_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/calibrated_common_landing_source_course_seed702_v41/body.mp4",
+      "ego_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/calibrated_common_landing_source_course_seed702_v41/ego.mp4",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/calibrated_common_landing_source_course_seed702_v41_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/calibrated_common_landing_source_course_seed702_v41_frames/terminal_frames.png",
+      "video_integrity": {
+        "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+        "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/calibrated_common_landing_source_course_seed702_v41/body.mp4",
+        "sha256": "2f2450411116edb4f9cff9eef63a674f689e2e7220c81849bcb73b0f8fba0120",
+        "video_stream": {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "25/1",
+          "duration": "25.080000",
+          "nb_read_frames": "627"
+        },
+        "full_decode_pass": true,
+        "frame_timestamps_s": [
+          1.254,
+          5.768399999999999,
+          10.282799999999998,
+          14.7972,
+          19.3116,
+          23.826
+        ],
+        "process_image": "process_frames.png",
+        "body_visibility_review": "REVIEWED: six process and three terminal original frames; G1 head, hands, separated legs, feet and terrain visible; terminal instability retained.",
+        "physics_or_task_acceptance": false,
+        "terminal_image": "terminal_frames.png"
+      },
+      "source_freeze_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/calibrated_common_landing_source_course_seed702_v41_independent_evidence.json",
+      "sources_frozen_at_postexit_evaluation": true,
+      "motion_pass": false,
+      "centre_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/descent_tread_centres_v41.json",
+      "failure": "Original case estimated tilt stop"
+    },
+    {
+      "version": 42,
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/first_landing_calibration_source_course_seed702_v42",
+      "simulated_seconds": 25.194999999999272,
+      "body_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/first_landing_calibration_source_course_seed702_v42/body.mp4",
+      "ego_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/first_landing_calibration_source_course_seed702_v42/ego.mp4",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/first_landing_calibration_source_course_seed702_v42_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/first_landing_calibration_source_course_seed702_v42_frames/terminal_frames.png",
+      "video_integrity": {
+        "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+        "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/first_landing_calibration_source_course_seed702_v42/body.mp4",
+        "sha256": "b1cb9e3755b20c0c4ec95013d9b0d492317aa95d20eb6f899f99f8f24822a59f",
+        "video_stream": {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "25/1",
+          "duration": "25.200000",
+          "nb_read_frames": "630"
+        },
+        "full_decode_pass": true,
+        "frame_timestamps_s": [
+          1.26,
+          5.795999999999999,
+          10.331999999999999,
+          14.868000000000002,
+          19.404,
+          23.94
+        ],
+        "process_image": "process_frames.png",
+        "body_visibility_review": "REVIEWED: six process and three terminal original frames; G1 head, hands, separated legs, feet and terrain visible; terminal instability retained.",
+        "physics_or_task_acceptance": false,
+        "terminal_image": "terminal_frames.png"
+      },
+      "source_freeze_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/first_landing_calibration_source_course_seed702_v42_independent_evidence.json",
+      "sources_frozen_at_postexit_evaluation": true,
+      "motion_pass": false,
+      "centre_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/descent_tread_centres_v42.json",
+      "failure": "Original case estimated tilt stop"
+    },
+    {
+      "version": 43,
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/terrain_transition_landing_source_course_seed702_v43",
+      "simulated_seconds": 24.89999999999933,
+      "body_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/terrain_transition_landing_source_course_seed702_v43/body.mp4",
+      "ego_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/terrain_transition_landing_source_course_seed702_v43/ego.mp4",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/terrain_transition_landing_source_course_seed702_v43_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/terrain_transition_landing_source_course_seed702_v43_frames/terminal_frames.png",
+      "video_integrity": {
+        "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+        "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/terrain_transition_landing_source_course_seed702_v43/body.mp4",
+        "sha256": "ee7b37a0434855bb5a7856bacae1446fd9f277dfa417bc7d339fab6bda0c5a84",
+        "video_stream": {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "25/1",
+          "duration": "24.920000",
+          "nb_read_frames": "623"
+        },
+        "full_decode_pass": true,
+        "frame_timestamps_s": [
+          1.2460000000000002,
+          5.7316,
+          10.2172,
+          14.702800000000003,
+          19.1884,
+          23.674000000000003
+        ],
+        "process_image": "process_frames.png",
+        "body_visibility_review": "REVIEWED: six process and three terminal original frames; G1 head, hands, separated legs, feet and terrain visible; terminal instability retained.",
+        "physics_or_task_acceptance": false,
+        "terminal_image": "terminal_frames.png"
+      },
+      "source_freeze_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/terrain_transition_landing_source_course_seed702_v43_independent_evidence.json",
+      "sources_frozen_at_postexit_evaluation": true,
+      "motion_pass": false,
+      "centre_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/descent_tread_centres_v43.json",
+      "failure": "Original case estimated tilt stop"
+    },
+    {
+      "version": 44,
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/bilateral_terrain_landing_source_course_seed702_v44",
+      "simulated_seconds": 24.89499999999933,
+      "body_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/bilateral_terrain_landing_source_course_seed702_v44/body.mp4",
+      "ego_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/bilateral_terrain_landing_source_course_seed702_v44/ego.mp4",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/bilateral_terrain_landing_source_course_seed702_v44_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/bilateral_terrain_landing_source_course_seed702_v44_frames/terminal_frames.png",
+      "video_integrity": {
+        "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+        "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/bilateral_terrain_landing_source_course_seed702_v44/body.mp4",
+        "sha256": "6b9e8badec1fefe5a96e659b463d0f84a7cf1008a9f3abc160c38dae5cba3d03",
+        "video_stream": {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "25/1",
+          "duration": "24.920000",
+          "nb_read_frames": "623"
+        },
+        "full_decode_pass": true,
+        "frame_timestamps_s": [
+          1.2460000000000002,
+          5.7316,
+          10.2172,
+          14.702800000000003,
+          19.1884,
+          23.674000000000003
+        ],
+        "process_image": "process_frames.png",
+        "body_visibility_review": "REVIEWED: six process and three terminal original frames; G1 head, hands, separated legs, feet and terrain visible; terminal instability retained.",
+        "physics_or_task_acceptance": false,
+        "terminal_image": "terminal_frames.png"
+      },
+      "source_freeze_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/bilateral_terrain_landing_source_course_seed702_v44_independent_evidence.json",
+      "sources_frozen_at_postexit_evaluation": true,
+      "motion_pass": false,
+      "centre_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/descent_tread_centres_v44.json",
+      "failure": "Original case estimated tilt stop"
+    }
+  ],
+  "full_system_acceptance": false
+}

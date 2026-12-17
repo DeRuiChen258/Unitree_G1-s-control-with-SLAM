@@ -1,0 +1,20 @@
+{
+  "five_digit_hold_s": 3.73,
+  "simultaneous_steps": 6632,
+  "samples": 44411,
+  "longest_load_and_clearance_s": 1.5210000000000001,
+  "peak_inward_N": {
+    "thumb": 17.41846411155224,
+    "index": 6.364436300657981,
+    "middle": 6.754685539613803,
+    "ring": 6.607548326520481,
+    "little": 7.86573624024292
+  },
+  "peak_palm_N": 6.991978168487549,
+  "peak_gap_m": 0.12242256198327707,
+  "final_gap_m": 0.11320951096176032,
+  "robot_table_samples": 0,
+  "peak_table_depth_m": 0.0,
+  "peak_cup_depth_m": 0.00016342985327355564,
+  "scope": "Contact and load diagnostic only. Separate bore, pose and full physics checks required."
+}

@@ -1,0 +1,34 @@
+{
+  "run": "descent_progressive_v78",
+  "records": [
+    {
+      "event": 18,
+      "side": 0,
+      "prior_m": [
+        0.0913141503426873,
+        0.020521287299352667
+      ],
+      "residual_m": [
+        0.02155502550440236,
+        -0.0021905866622844022
+      ],
+      "samples": [
+        [
+          28.87999999999854,
+          0.02155502550440236,
+          -0.0021905866622844022
+        ]
+      ],
+      "required_m": [
+        0.11286917584708966,
+        0.018330700637068265
+      ]
+    }
+  ],
+  "sha256": {
+    "planning.json": "65a6ef7258f2b165119f7f04552ee8512f2927a5ad1c77cf49c8c9f5dacb45cb",
+    "control.json": "c25f3b7babca31e6ed34bd24563640a389837b60c2a036fedde7f095f39c475e",
+    "vision/trace.json": "7fae5387530c63304f66c270e306212d96a5722261436d565a14ccb4da470269",
+    "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+  }
+}

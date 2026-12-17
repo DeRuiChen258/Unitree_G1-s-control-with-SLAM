@@ -1,0 +1,426 @@
+{
+  "scope": "Independent offline scoring; online section estimator uses camera/encoder geometry only. Source course physical centre y=0 used here solely as evaluator truth. Not new motion.",
+  "records": [
+    {
+      "timestamp_s": 18.240000000000656,
+      "measured_section": {
+        "timestamp_s": 18.240000000000656,
+        "reference_case_x_m": 4.1294731108825955,
+        "measured_x_interval_m": [
+          4.1294731108825955,
+          4.324286008569747
+        ],
+        "height_case_m": 1.3454199135303497,
+        "left_case_y_m": 0.9028774808644461,
+        "right_case_y_m": -0.8991230016364249,
+        "centre_case_y_m": 0.0018772396140105951,
+        "width_m": 1.8020004825008709,
+        "uncertainty_m": 0.007918874241298977,
+        "camera_id": 1,
+        "support_pixels": 41
+      },
+      "evaluator_midline_world_y_error_m": -0.0021016788256931727
+    },
+    {
+      "timestamp_s": 18.560000000000592,
+      "measured_section": {
+        "timestamp_s": 18.560000000000592,
+        "reference_case_x_m": 4.137652024349466,
+        "measured_x_interval_m": [
+          4.137652024349466,
+          4.333453655366978
+        ],
+        "height_case_m": 1.3465915322303772,
+        "left_case_y_m": 0.8989005259289841,
+        "right_case_y_m": -0.9043827848232262,
+        "centre_case_y_m": -0.002741129447121071,
+        "width_m": 1.8032833107522102,
+        "uncertainty_m": 0.008775912126065682,
+        "camera_id": 1,
+        "support_pixels": 47
+      },
+      "evaluator_midline_world_y_error_m": -0.0015951119649278006
+    },
+    {
+      "timestamp_s": 18.88000000000053,
+      "measured_section": {
+        "timestamp_s": 18.88000000000053,
+        "reference_case_x_m": 4.122932051221381,
+        "measured_x_interval_m": [
+          4.108036906059067,
+          4.33742707240044
+        ],
+        "height_case_m": 1.3467715978622437,
+        "left_case_y_m": 0.9003663951984129,
+        "right_case_y_m": -0.9062035450551533,
+        "centre_case_y_m": -0.002918574928370221,
+        "width_m": 1.8065699402535662,
+        "uncertainty_m": 0.009455626286146233,
+        "camera_id": 1,
+        "support_pixels": 54
+      },
+      "evaluator_midline_world_y_error_m": -0.0005440207562804888
+    },
+    {
+      "timestamp_s": 19.200000000000465,
+      "measured_section": {
+        "timestamp_s": 19.200000000000465,
+        "reference_case_x_m": 4.1868804985603605,
+        "measured_x_interval_m": [
+          4.098517829257386,
+          4.336893555974594
+        ],
+        "height_case_m": 1.3467320799827576,
+        "left_case_y_m": 0.8995400361995007,
+        "right_case_y_m": -0.9053143056742129,
+        "centre_case_y_m": -0.0028871347373560785,
+        "width_m": 1.8048543418737135,
+        "uncertainty_m": 0.009014655184421844,
+        "camera_id": 1,
+        "support_pixels": 61
+      },
+      "evaluator_midline_world_y_error_m": 0.0006247124688191288
+    },
+    {
+      "timestamp_s": 19.5200000000004,
+      "measured_section": {
+        "timestamp_s": 19.5200000000004,
+        "reference_case_x_m": 4.188229435301684,
+        "measured_x_interval_m": [
+          4.079548596972144,
+          4.334891390727127
+        ],
+        "height_case_m": 1.3468428552150726,
+        "left_case_y_m": 0.8984818858064786,
+        "right_case_y_m": -0.9062270574164419,
+        "centre_case_y_m": -0.0038725858049816764,
+        "width_m": 1.8047089432229204,
+        "uncertainty_m": 0.00802821338115688,
+        "camera_id": 1,
+        "support_pixels": 62
+      },
+      "evaluator_midline_world_y_error_m": -0.0008050965311681302
+    },
+    {
+      "timestamp_s": 19.840000000000337,
+      "measured_section": {
+        "timestamp_s": 19.840000000000337,
+        "reference_case_x_m": 4.188599050375705,
+        "measured_x_interval_m": [
+          4.063717280991278,
+          4.336899011349182
+        ],
+        "height_case_m": 1.345851331949234,
+        "left_case_y_m": 0.8981042194990472,
+        "right_case_y_m": -0.9068733205159023,
+        "centre_case_y_m": -0.004384550508427565,
+        "width_m": 1.8049775400149495,
+        "uncertainty_m": 0.007828075522840188,
+        "camera_id": 1,
+        "support_pixels": 71
+      },
+      "evaluator_midline_world_y_error_m": 0.00034321785046433073
+    },
+    {
+      "timestamp_s": 20.160000000000274,
+      "measured_section": {
+        "timestamp_s": 20.160000000000274,
+        "reference_case_x_m": 4.1950703601795425,
+        "measured_x_interval_m": [
+          4.062710826285953,
+          4.3323062145482
+        ],
+        "height_case_m": 1.3462167084217072,
+        "left_case_y_m": 0.897393074798615,
+        "right_case_y_m": -0.906061660538113,
+        "centre_case_y_m": -0.004334292869749012,
+        "width_m": 1.8034547353367278,
+        "uncertainty_m": 0.008238122198780166,
+        "camera_id": 1,
+        "support_pixels": 71
+      },
+      "evaluator_midline_world_y_error_m": 0.00034298843995397843
+    },
+    {
+      "timestamp_s": 20.48000000000021,
+      "measured_section": {
+        "timestamp_s": 20.48000000000021,
+        "reference_case_x_m": 4.505602781656664,
+        "measured_x_interval_m": [
+          4.410561853962262,
+          4.641553594518508
+        ],
+        "height_case_m": 1.195985734462738,
+        "left_case_y_m": 0.8919908494421419,
+        "right_case_y_m": -0.9124031844561712,
+        "centre_case_y_m": -0.01020616750701464,
+        "width_m": 1.804394033898313,
+        "uncertainty_m": 0.009167627894435412,
+        "camera_id": 1,
+        "support_pixels": 52
+      },
+      "evaluator_midline_world_y_error_m": 0.0006003848231307812
+    },
+    {
+      "timestamp_s": 20.800000000000146,
+      "measured_section": {
+        "timestamp_s": 20.800000000000146,
+        "reference_case_x_m": 4.515959487167261,
+        "measured_x_interval_m": [
+          4.403545420050372,
+          4.641575967534358
+        ],
+        "height_case_m": 1.1987879276275635,
+        "left_case_y_m": 0.8924761557752844,
+        "right_case_y_m": -0.9127587627448672,
+        "centre_case_y_m": -0.01014130348479142,
+        "width_m": 1.8052349185201515,
+        "uncertainty_m": 0.009157707647040159,
+        "camera_id": 1,
+        "support_pixels": 60
+      },
+      "evaluator_midline_world_y_error_m": 0.00033880851858892475
+    },
+    {
+      "timestamp_s": 21.120000000000083,
+      "measured_section": {
+        "timestamp_s": 21.120000000000083,
+        "reference_case_x_m": 4.517721654837438,
+        "measured_x_interval_m": [
+          4.384382422909827,
+          4.64810056385711
+        ],
+        "height_case_m": 1.1956207156181335,
+        "left_case_y_m": 0.8929910069012604,
+        "right_case_y_m": -0.9090598885903862,
+        "centre_case_y_m": -0.008034440844562896,
+        "width_m": 1.8020508954916465,
+        "uncertainty_m": 0.00897736424634346,
+        "camera_id": 1,
+        "support_pixels": 79
+      },
+      "evaluator_midline_world_y_error_m": -0.0004819319443873163
+    },
+    {
+      "timestamp_s": 21.44000000000002,
+      "measured_section": {
+        "timestamp_s": 21.44000000000002,
+        "reference_case_x_m": 4.51755935769422,
+        "measured_x_interval_m": [
+          4.378911896192743,
+          4.648933209328698
+        ],
+        "height_case_m": 1.1930124461650848,
+        "left_case_y_m": 0.8942518322873411,
+        "right_case_y_m": -0.9088418516604752,
+        "centre_case_y_m": -0.007295009686567044,
+        "width_m": 1.8030936839478162,
+        "uncertainty_m": 0.008816304634031767,
+        "camera_id": 1,
+        "support_pixels": 83
+      },
+      "evaluator_midline_world_y_error_m": 0.00011144100152622044
+    },
+    {
+      "timestamp_s": 21.759999999999955,
+      "measured_section": {
+        "timestamp_s": 21.759999999999955,
+        "reference_case_x_m": 4.528800824403249,
+        "measured_x_interval_m": [
+          4.371470007628247,
+          4.651429983035421
+        ],
+        "height_case_m": 1.1899545788764954,
+        "left_case_y_m": 0.8942202286895514,
+        "right_case_y_m": -0.9089777930773582,
+        "centre_case_y_m": -0.007378782193903366,
+        "width_m": 1.8031980217669097,
+        "uncertainty_m": 0.008617392608013133,
+        "camera_id": 1,
+        "support_pixels": 77
+      },
+      "evaluator_midline_world_y_error_m": -0.00039963570345782906
+    },
+    {
+      "timestamp_s": 22.07999999999989,
+      "measured_section": {
+        "timestamp_s": 22.07999999999989,
+        "reference_case_x_m": 4.642284504655505,
+        "measured_x_interval_m": [
+          4.373985571069616,
+          4.642284504655505
+        ],
+        "height_case_m": 1.1876847743988037,
+        "left_case_y_m": 0.8920109854561012,
+        "right_case_y_m": -0.9077539177177363,
+        "centre_case_y_m": -0.007871466130817517,
+        "width_m": 1.7997649031738376,
+        "uncertainty_m": 0.007430883443467492,
+        "camera_id": 1,
+        "support_pixels": 73
+      },
+      "evaluator_midline_world_y_error_m": -0.0028275658917562563
+    },
+    {
+      "timestamp_s": 22.399999999999828,
+      "measured_section": {
+        "timestamp_s": 22.399999999999828,
+        "reference_case_x_m": 4.830443850448145,
+        "measured_x_interval_m": [
+          4.727024671417749,
+          4.975295208385918
+        ],
+        "height_case_m": 1.0405543148517609,
+        "left_case_y_m": 0.9172983824868616,
+        "right_case_y_m": -0.8857335832687949,
+        "centre_case_y_m": 0.015782399609033326,
+        "width_m": 1.8030319657556566,
+        "uncertainty_m": 0.008446361428031172,
+        "camera_id": 1,
+        "support_pixels": 64
+      },
+      "evaluator_midline_world_y_error_m": 0.00040050111142707345
+    },
+    {
+      "timestamp_s": 22.719999999999764,
+      "measured_section": {
+        "timestamp_s": 22.719999999999764,
+        "reference_case_x_m": 4.83809623379285,
+        "measured_x_interval_m": [
+          4.707190137966086,
+          4.974553340085897
+        ],
+        "height_case_m": 1.0365754961967468,
+        "left_case_y_m": 0.9180357385908874,
+        "right_case_y_m": -0.8856372086597899,
+        "centre_case_y_m": 0.016199264965548743,
+        "width_m": 1.8036729472506772,
+        "uncertainty_m": 0.008662637123485329,
+        "camera_id": 1,
+        "support_pixels": 74
+      },
+      "evaluator_midline_world_y_error_m": 0.0002304179769481926
+    },
+    {
+      "timestamp_s": 23.0399999999997,
+      "measured_section": {
+        "timestamp_s": 23.0399999999997,
+        "reference_case_x_m": 4.845431691896054,
+        "measured_x_interval_m": [
+          4.691561977400774,
+          4.970385679959656
+        ],
+        "height_case_m": 1.0351130962371826,
+        "left_case_y_m": 0.9135737615095653,
+        "right_case_y_m": -0.8890968847083989,
+        "centre_case_y_m": 0.012238438400583196,
+        "width_m": 1.802670646217964,
+        "uncertainty_m": 0.007374787044114747,
+        "camera_id": 1,
+        "support_pixels": 71
+      },
+      "evaluator_midline_world_y_error_m": 0.0012164753528024416
+    },
+    {
+      "timestamp_s": 23.359999999999637,
+      "measured_section": {
+        "timestamp_s": 23.359999999999637,
+        "reference_case_x_m": 4.865281581423696,
+        "measured_x_interval_m": [
+          4.722150096096117,
+          4.975113821065681
+        ],
+        "height_case_m": 1.0338127613067627,
+        "left_case_y_m": 0.9083813286576122,
+        "right_case_y_m": -0.8949285172591439,
+        "centre_case_y_m": 0.006726405699234161,
+        "width_m": 1.8033098459167562,
+        "uncertainty_m": 0.006338646842816809,
+        "camera_id": 1,
+        "support_pixels": 59
+      },
+      "evaluator_midline_world_y_error_m": 0.0002856793007977726
+    },
+    {
+      "timestamp_s": 23.679999999999573,
+      "measured_section": {
+        "timestamp_s": 23.679999999999573,
+        "reference_case_x_m": 4.973296016822457,
+        "measured_x_interval_m": [
+          4.695014148250668,
+          4.973296016822457
+        ],
+        "height_case_m": 1.0312207639217377,
+        "left_case_y_m": 0.9095161192218165,
+        "right_case_y_m": -0.8901296668398891,
+        "centre_case_y_m": 0.009693226190963689,
+        "width_m": 1.7996457860617057,
+        "uncertainty_m": 0.008407679481621782,
+        "camera_id": 1,
+        "support_pixels": 88
+      },
+      "evaluator_midline_world_y_error_m": 0.000996741661556562
+    },
+    {
+      "timestamp_s": 23.99999999999951,
+      "measured_section": {
+        "timestamp_s": 23.99999999999951,
+        "reference_case_x_m": 5.141947299722616,
+        "measured_x_interval_m": [
+          5.027115639162867,
+          5.2894286444507275
+        ],
+        "height_case_m": 0.8858673274517059,
+        "left_case_y_m": 0.8682432964130309,
+        "right_case_y_m": -0.9348934755802513,
+        "centre_case_y_m": -0.03332508958361019,
+        "width_m": 1.803136771993282,
+        "uncertainty_m": 0.007902789240020192,
+        "camera_id": 1,
+        "support_pixels": 61
+      },
+      "evaluator_midline_world_y_error_m": 0.0008679684670875425
+    },
+    {
+      "timestamp_s": 24.319999999999446,
+      "measured_section": {
+        "timestamp_s": 24.319999999999446,
+        "reference_case_x_m": 5.126308529279616,
+        "measured_x_interval_m": [
+          5.001286518997171,
+          5.271489885164064
+        ],
+        "height_case_m": 0.8778617084026337,
+        "left_case_y_m": 0.8810974166724195,
+        "right_case_y_m": -0.921797436697907,
+        "centre_case_y_m": -0.02035001001274378,
+        "width_m": 1.8028948533703266,
+        "uncertainty_m": 0.0075106605465761105,
+        "camera_id": 1,
+        "support_pixels": 71
+      },
+      "evaluator_midline_world_y_error_m": -0.00106034647278469
+    },
+    {
+      "timestamp_s": 24.639999999999382,
+      "measured_section": {
+        "timestamp_s": 24.639999999999382,
+        "reference_case_x_m": 5.344545800010138,
+        "measured_x_interval_m": [
+          5.344545800010138,
+          5.580568984936566
+        ],
+        "height_case_m": 0.7246802747249603,
+        "left_case_y_m": 0.8832500907747715,
+        "right_case_y_m": -0.922686068085363,
+        "centre_case_y_m": -0.01971798865529578,
+        "width_m": 1.8059361588601344,
+        "uncertainty_m": 0.009239563205600137,
+        "camera_id": 1,
+        "support_pixels": 55
+      },
+      "evaluator_midline_world_y_error_m": 0.0021784616853308125
+    }
+  ],
+  "motion_acceptance": false
+}

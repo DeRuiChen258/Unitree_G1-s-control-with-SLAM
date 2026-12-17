@@ -1,0 +1,204 @@
+{
+  "scope": "Acquisition-time replay of recorded visual/encoder landing measurements.\n\nNo evaluator/scene/physical truth is read. This validates geometry and bias\nupdates on an existing trajectory; it does not simulate a changed trajectory\nor claim that the changed references would land successfully.\n",
+  "source_run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/measured_reference_bias_source_course_seed702_v40",
+  "paired_camera_encoder_frames": 316,
+  "unpaired_frames": 0,
+  "initial_offset_m": 0.0525937430222323,
+  "final_offset_m": 0.1107676085036362,
+  "revisions": 3,
+  "final_offsets_by_side_m": [
+    0.10536677403062256,
+    0.1107676085036362
+  ],
+  "measurements": [
+    {
+      "timestamp": 20.800000000000146,
+      "observation_timestamp_s": 20.800000000000146,
+      "source_event_index": 13,
+      "component": "visual_dynamic_landing_bias",
+      "side": 1,
+      "measurement": {
+        "timestamp_s": 20.800000000000146,
+        "foot_case_x_m": 4.216533673295157,
+        "centre_case_x_m": 4.211695171325713,
+        "far_edge_case_x_m": 4.36159456239394,
+        "previously_observed_width_m": 0.2997987821364516,
+        "centre_minus_foot_m": -0.004838501969443243,
+        "edge_bracket_m": 0.005940977419997485,
+        "camera_id": 1
+      },
+      "samples": 1,
+      "previous_forward_offset_m": 0.055478105214640694,
+      "proposed_forward_offset_m": 0.047755241052789055,
+      "forward_offset_m": 0.047755241052789055,
+      "offset_updated": true,
+      "revision": 1,
+      "forward_offsets_by_side_m": [
+        0.042354406579775405,
+        0.047755241052789055
+      ],
+      "reference_offset_bound_m": 0.1498993910682258,
+      "offset_estimation": "CALIBRATED_PER_FOOT_PLUS_LATEST_COMMON_TRANSLATION",
+      "common_translation_offset_m": -0.007722864161851639,
+      "calibrated_priors_by_side_m": [
+        0.050077270741627045,
+        0.055478105214640694
+      ],
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 20.88000000000013,
+      "observation_timestamp_s": 20.88000000000013,
+      "source_event_index": 13,
+      "component": "visual_dynamic_landing_bias",
+      "side": 1,
+      "measurement": {
+        "timestamp_s": 20.88000000000013,
+        "foot_case_x_m": 4.215891952379151,
+        "centre_case_x_m": 4.209564431271808,
+        "far_edge_case_x_m": 4.359463822340033,
+        "previously_observed_width_m": 0.2997987821364516,
+        "centre_minus_foot_m": -0.006327521107342804,
+        "edge_bracket_m": 0.011199967100420441,
+        "camera_id": 1
+      },
+      "samples": 2,
+      "previous_forward_offset_m": 0.047755241052789055,
+      "proposed_forward_offset_m": 0.047010731483839274,
+      "forward_offset_m": 0.047755241052789055,
+      "offset_updated": false,
+      "revision": 1,
+      "forward_offsets_by_side_m": [
+        0.042354406579775405,
+        0.047755241052789055
+      ],
+      "reference_offset_bound_m": 0.1498993910682258,
+      "offset_estimation": "CALIBRATED_PER_FOOT_PLUS_LATEST_COMMON_TRANSLATION",
+      "common_translation_offset_m": -0.007722864161851639,
+      "calibrated_priors_by_side_m": [
+        0.050077270741627045,
+        0.055478105214640694
+      ],
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 22.399999999999828,
+      "observation_timestamp_s": 22.399999999999828,
+      "source_event_index": 14,
+      "component": "visual_dynamic_landing_bias",
+      "side": 0,
+      "measurement": {
+        "timestamp_s": 22.399999999999828,
+        "foot_case_x_m": 4.485875815692214,
+        "centre_case_x_m": 4.532379844676376,
+        "far_edge_case_x_m": 4.682436314789637,
+        "previously_observed_width_m": 0.3001129402265219,
+        "centre_minus_foot_m": 0.046504028984161394,
+        "edge_bracket_m": 0.01131839412592582,
+        "camera_id": 1
+      },
+      "samples": 1,
+      "previous_forward_offset_m": 0.042354406579775405,
+      "proposed_forward_offset_m": 0.09909777200639369,
+      "forward_offset_m": 0.09909777200639369,
+      "offset_updated": true,
+      "revision": 2,
+      "forward_offsets_by_side_m": [
+        0.09909777200639369,
+        0.10449860647940734
+      ],
+      "reference_offset_bound_m": 0.15,
+      "offset_estimation": "CALIBRATED_PER_FOOT_PLUS_LATEST_COMMON_TRANSLATION",
+      "common_translation_offset_m": 0.04902050126476665,
+      "calibrated_priors_by_side_m": [
+        0.050077270741627045,
+        0.055478105214640694
+      ],
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 22.479999999999812,
+      "observation_timestamp_s": 22.479999999999812,
+      "source_event_index": 14,
+      "component": "visual_dynamic_landing_bias",
+      "side": 0,
+      "measurement": {
+        "timestamp_s": 22.479999999999812,
+        "foot_case_x_m": 4.487198918070882,
+        "centre_case_x_m": 4.532896056474938,
+        "far_edge_case_x_m": 4.682952526588198,
+        "previously_observed_width_m": 0.3001129402265219,
+        "centre_minus_foot_m": 0.04569713840405587,
+        "edge_bracket_m": 0.01108160654251409,
+        "camera_id": 1
+      },
+      "samples": 2,
+      "previous_forward_offset_m": 0.09909777200639369,
+      "proposed_forward_offset_m": 0.09869432671634093,
+      "forward_offset_m": 0.09909777200639369,
+      "offset_updated": false,
+      "revision": 2,
+      "forward_offsets_by_side_m": [
+        0.09909777200639369,
+        0.10449860647940734
+      ],
+      "reference_offset_bound_m": 0.15,
+      "offset_estimation": "CALIBRATED_PER_FOOT_PLUS_LATEST_COMMON_TRANSLATION",
+      "common_translation_offset_m": 0.04902050126476665,
+      "calibrated_priors_by_side_m": [
+        0.050077270741627045,
+        0.055478105214640694
+      ],
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 24.079999999999494,
+      "observation_timestamp_s": 24.079999999999494,
+      "source_event_index": 15,
+      "component": "visual_dynamic_landing_bias",
+      "side": 1,
+      "measurement": {
+        "timestamp_s": 24.079999999999494,
+        "foot_case_x_m": 4.787917658839662,
+        "centre_case_x_m": 4.850930026290509,
+        "far_edge_case_x_m": 5.000713976070521,
+        "previously_observed_width_m": 0.2995678995600217,
+        "centre_minus_foot_m": 0.06301236745084715,
+        "edge_bracket_m": 0.011061312749417887,
+        "camera_id": 1
+      },
+      "samples": 1,
+      "previous_forward_offset_m": 0.10449860647940734,
+      "proposed_forward_offset_m": 0.1107676085036362,
+      "forward_offset_m": 0.1107676085036362,
+      "offset_updated": true,
+      "revision": 3,
+      "forward_offsets_by_side_m": [
+        0.10536677403062256,
+        0.1107676085036362
+      ],
+      "reference_offset_bound_m": 0.14978394978001086,
+      "offset_estimation": "CALIBRATED_PER_FOOT_PLUS_LATEST_COMMON_TRANSLATION",
+      "common_translation_offset_m": 0.05528950328899551,
+      "calibrated_priors_by_side_m": [
+        0.050077270741627045,
+        0.055478105214640694
+      ],
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    }
+  ],
+  "original_action_or_control_functions_modified": false,
+  "motion_acceptance": false,
+  "timing_scope": "Acquisition-time geometry replay; actual asynchronous runtime latency is validated separately",
+  "source_sha256": {
+    "control.json": "a7d0b6ff1784370de5b79182a2e370add8785e23dba865f1c2a0727c4f475531",
+    "planning.json": "07a1e507bea3cd39c94d3d99310cf4fad0f239557a98df1fd7ed1886ad43de52",
+    "vision/trace.json": "d449c55cd2e946ea7cc423c636501a76309bc70d43c1c1db585dba8550c9dc4f",
+    "source_case_profile.json": "27fdf775a299aa31ea65f65bcb14d8f0338b28a6ecdf27854b9bdcc74fcd528b"
+  }
+}

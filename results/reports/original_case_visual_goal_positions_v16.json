@@ -1,0 +1,85 @@
+{
+  "scope": "Evaluator-only coordinate audit after actual process exit; truth never available to online actor",
+  "records": [
+    {
+      "timestamp": 0.1,
+      "case_goal": [
+        0.27999999999999986,
+        0.08499999999999996,
+        -0.005141614219879159
+      ],
+      "world_goal_evaluator_only": [
+        0.2885316688256537,
+        0.1574849395934974,
+        -0.0034376285408165485
+      ],
+      "observed_ground_world_evaluator_only": [
+        0.29851598326137063,
+        0.15691609309844304,
+        0.0005644130517169885
+      ],
+      "observed_surface_height_error_m": -0.00043558694828301154,
+      "tread_centre_x_evaluator_only": null,
+      "tread_centre_error_x_m": null,
+      "observed_tread": null
+    },
+    {
+      "timestamp": 4.005,
+      "case_goal": [
+        0.4999999999999999,
+        -0.085,
+        -0.005619839961974873
+      ],
+      "world_goal_evaluator_only": [
+        0.4994501061912483,
+        -0.024769423667001994,
+        -0.0028317896693792876
+      ],
+      "observed_ground_world_evaluator_only": [
+        0.5094336225980575,
+        -0.025342054321605884,
+        0.0011668626154515286
+      ],
+      "observed_surface_height_error_m": 0.00016686261545152854,
+      "tread_centre_x_evaluator_only": null,
+      "tread_centre_error_x_m": null,
+      "observed_tread": null
+    },
+    {
+      "timestamp": 7.905,
+      "case_goal": [
+        0.9180780489887168,
+        0.085,
+        0.14491060259206928
+      ],
+      "world_goal_evaluator_only": [
+        0.9278845718326318,
+        0.12095766715358261,
+        0.14710172948827252
+      ],
+      "observed_ground_world_evaluator_only": [
+        0.9378676846221914,
+        0.12037965488660457,
+        0.15109896831955727
+      ],
+      "observed_surface_height_error_m": 9.896831955727436e-05,
+      "tread_centre_x_evaluator_only": 0.929720603731153,
+      "tread_centre_error_x_m": -0.0018360318985211066,
+      "observed_tread": {
+        "reason": "OBSERVED_TREAD_CENTRE",
+        "front_case_x_m": 0.6980780489887184,
+        "back_case_x_m": 1.1380780489887188,
+        "centre_case_x_m": 0.9180780489887186,
+        "case_lane_y_m": 0.085,
+        "observed_height_case_m": 0.14891179075230718,
+        "edge_bracket_width_m": [
+          0.050000000000000044,
+          0.050000000000000266
+        ],
+        "position_formula": "(front + back) / 2"
+      }
+    }
+  ],
+  "physical_motion_pass": false,
+  "source_surface_offset_m": -0.004
+}

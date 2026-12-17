@@ -1,0 +1,286 @@
+{
+  "geom_size": {
+    "max_template_difference": 9.000000000000039,
+    "shape": [
+      37,
+      3
+    ]
+  },
+  "geom_pos": {
+    "max_template_difference": 2.3346273891888814e-07,
+    "shape": [
+      37,
+      3
+    ]
+  },
+  "geom_quat": {
+    "max_template_difference": 4.750302773359749e-08,
+    "shape": [
+      37,
+      4
+    ]
+  },
+  "geom_margin": {
+    "max_template_difference": 0.0,
+    "shape": [
+      37
+    ]
+  },
+  "geom_gap": {
+    "max_template_difference": 0.0,
+    "shape": [
+      37
+    ]
+  },
+  "body_pos": {
+    "max_template_difference": 0.0,
+    "shape": [
+      31,
+      3
+    ]
+  },
+  "body_quat": {
+    "max_template_difference": 4.365364503211566e-08,
+    "shape": [
+      31,
+      4
+    ]
+  },
+  "jnt_pos": {
+    "max_template_difference": 0.0,
+    "shape": [
+      30,
+      3
+    ]
+  },
+  "jnt_axis": {
+    "max_template_difference": 0.0,
+    "shape": [
+      30,
+      3
+    ]
+  },
+  "jnt_solref": {
+    "max_template_difference": 0.0,
+    "shape": [
+      30,
+      2
+    ]
+  },
+  "jnt_solimp": {
+    "max_template_difference": 2.384185793236071e-08,
+    "shape": [
+      30,
+      5
+    ]
+  },
+  "jnt_range": {
+    "max_template_difference": 10000000000.0,
+    "shape": [
+      30,
+      2
+    ]
+  },
+  "dof_damping": {
+    "max_template_difference": 0.0,
+    "shape": [
+      35
+    ]
+  },
+  "dof_armature": {
+    "max_template_difference": 0.0,
+    "shape": [
+      35
+    ]
+  },
+  "dof_frictionloss": {
+    "max_template_difference": 0.0,
+    "shape": [
+      35
+    ]
+  },
+  "actual_planar_surface_replacements": [
+    {
+      "label": "/World/VisualArena/Floor",
+      "surface_half_extents_m": [
+        5.0,
+        10.0,
+        1e-06
+      ],
+      "maximum_surface_approximation_error_m": 1e-06,
+      "audit_local_center": [
+        6.0,
+        0.0,
+        0.0010000000474974513
+      ],
+      "newton_shape_transform": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "newton_source_vertices_scaled": [
+        [
+          -4.0,
+          -5.0,
+          0.0010000000474974513
+        ],
+        [
+          -4.0,
+          5.0,
+          0.0010000000474974513
+        ],
+        [
+          16.0,
+          -5.0,
+          0.0010000000474974513
+        ],
+        [
+          16.0,
+          5.0,
+          0.0010000000474974513
+        ]
+      ]
+    },
+    {
+      "label": "/World/VisualArena/BackWall",
+      "surface_half_extents_m": [
+        1.5,
+        5.0,
+        1e-06
+      ],
+      "maximum_surface_approximation_error_m": 1e-06,
+      "audit_local_center": [
+        10.0,
+        0.0,
+        1.5
+      ],
+      "newton_shape_transform": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "newton_source_vertices_scaled": [
+        [
+          10.0,
+          -5.0,
+          0.0
+        ],
+        [
+          10.0,
+          -5.0,
+          3.0
+        ],
+        [
+          10.0,
+          5.0,
+          0.0
+        ],
+        [
+          10.0,
+          5.0,
+          3.0
+        ]
+      ]
+    },
+    {
+      "label": "/World/VisualArena/LeftWall",
+      "surface_half_extents_m": [
+        1.5,
+        7.0,
+        1e-06
+      ],
+      "maximum_surface_approximation_error_m": 1e-06,
+      "audit_local_center": [
+        3.0,
+        5.0,
+        1.5
+      ],
+      "newton_shape_transform": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "newton_source_vertices_scaled": [
+        [
+          -4.0,
+          5.0,
+          0.0
+        ],
+        [
+          -4.0,
+          5.0,
+          3.0
+        ],
+        [
+          10.0,
+          5.0,
+          0.0
+        ],
+        [
+          10.0,
+          5.0,
+          3.0
+        ]
+      ]
+    },
+    {
+      "label": "/World/VisualArena/RightWall",
+      "surface_half_extents_m": [
+        1.5,
+        7.0,
+        1e-06
+      ],
+      "maximum_surface_approximation_error_m": 1e-06,
+      "audit_local_center": [
+        3.0,
+        -5.0,
+        1.5
+      ],
+      "newton_shape_transform": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "newton_source_vertices_scaled": [
+        [
+          -4.0,
+          -5.0,
+          0.0
+        ],
+        [
+          -4.0,
+          -5.0,
+          3.0
+        ],
+        [
+          10.0,
+          -5.0,
+          0.0
+        ],
+        [
+          10.0,
+          -5.0,
+          3.0
+        ]
+      ]
+    }
+  ],
+  "audit_geometry_version": 2,
+  "primitive_compiled_bounds_updated": true
+}

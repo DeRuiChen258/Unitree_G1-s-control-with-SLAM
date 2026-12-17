@@ -1,0 +1,34 @@
+{
+  "run": "entry_pair_refine_v68",
+  "records": [
+    {
+      "event": 15,
+      "side": 1,
+      "prior_m": [
+        0.0,
+        0.0
+      ],
+      "residual_m": [
+        0.049530008035344686,
+        -0.03568520232444708
+      ],
+      "samples": [
+        [
+          24.079999999999494,
+          0.049530008035344686,
+          -0.03568520232444708
+        ]
+      ],
+      "required_m": [
+        0.049530008035344686,
+        -0.03568520232444708
+      ]
+    }
+  ],
+  "sha256": {
+    "planning.json": "0fabe60986239c7c7ee66f24f6e5ab4f7cb649b453a1b8db2f9163b369355206",
+    "control.json": "6ba847a6f81c02272916249cd9288fe5694cf4f4528e79ea5194164466902648",
+    "vision/trace.json": "0722a86ca5de5bdfafc383c1ff745f4cdce8c612b9d5f20e54880f32ae488e83",
+    "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+  }
+}

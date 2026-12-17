@@ -1,0 +1,17 @@
+{
+  "task": "task01",
+  "seed": 602,
+  "run_id": "mapping_v143_602",
+  "started_utc": "2026-12-13T14:01:56.899412+00:00",
+  "ended_utc": "2026-12-13T14:04:30.188505+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": {
+    "type": "TimeoutError",
+    "message": "Mission task01 did not complete within 60.0 simulated seconds",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 441, in main\n    raise TimeoutError(f\"Mission {a.mission} did not complete within {a.seconds} simulated seconds\")\nTimeoutError: Mission task01 did not complete within 60.0 simulated seconds\n"
+  },
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

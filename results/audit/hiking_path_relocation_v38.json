@@ -1,0 +1,16 @@
+{
+  "file": "hiking_actor.json",
+  "changes": [
+    {
+      "old": "MPC/Low_Level_balance/models/hiking/parkour_onboard_preview_stair/exported/actor.onnx",
+      "new": "../Action_research/MPC/Low_Level_balance/models/hiking/parkour_onboard_preview_stair/exported/actor.onnx",
+      "checksum_preserved": true
+    },
+    {
+      "old": "MPC/Low_Level_balance/models/hiking/parkour_onboard_preview_stair/exported/0-depth_encoder.onnx",
+      "new": "../Action_research/MPC/Low_Level_balance/models/hiking/parkour_onboard_preview_stair/exported/0-depth_encoder.onnx",
+      "checksum_preserved": true
+    }
+  ],
+  "weights_and_parameters_changed": false
+}

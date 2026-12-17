@@ -1,0 +1,6 @@
+{
+  "old_path": "../Action/Unitree_rl/logs/rsl_rl/unitree_g1_fast_walk_10k/2026-11-21_14-34-27_fast_walk_10k/exported/policy.onnx",
+  "new_path": "../../Action_research/Action/Unitree_rl/logs/rsl_rl/unitree_g1_fast_walk_10k/2026-11-21_14-34-27_fast_walk_10k/exported/policy.onnx",
+  "weight_sha256_verified": "b81a0b3bdfa5bafd9905c2bab6b44438cebf06d20dc5b80922d9c138934bfcb0",
+  "weights_and_parameters_changed": false
+}

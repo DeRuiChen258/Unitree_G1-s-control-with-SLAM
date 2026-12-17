@@ -1,0 +1,189 @@
+--- v83/src/centroidal.cpp
++++ v84/src/centroidal.cpp
+@@ -12,7 +12,7 @@
+     if(n<4||n>40||dt<=0||dt>.1)throw std::invalid_argument("centroidal MPC horizon");
+ }
+ CentroidalResult CentroidalMpc::solve(const V3& pos,const V3& vel,const V3& angular,double mass,const V3& target,double ground,
+-                                   const Mat& feet,const Eigen::MatrixXi& contact,const Mat& ground_plan,const std::vector<Mat>& vertices,const Mat& state_reference){
++                                   const Mat& feet,const Eigen::MatrixXi& contact,const Mat& ground_plan,const std::vector<Mat>& vertices,const Mat& state_reference,const Mat& minimum_force){
+     // Condense the same exact linear state dynamics into contact variables.
+     // Default mode retains the original point-contact problem unchanged.
+     int n=horizon_;bool material=!vertices.empty();
+@@ -30,6 +30,9 @@
+        ||state_reference.rightCols(3).cwiseAbs().maxCoeff()>2.))throw std::invalid_argument("MPC position/velocity reference horizon");
+     if(ground_plan.size()&&(ground_plan.rows()!=n||(ground_plan.cols()!=1&&ground_plan.cols()!=2)||!ground_plan.allFinite()
+        ||(ground_plan.col(0).array()>ground_plan.col(ground_plan.cols()-1).array()).any()))throw std::invalid_argument("centroidal MPC ground plan schema");
++    if(minimum_force.size()&&(minimum_force.rows()!=n||minimum_force.cols()!=2||!minimum_force.allFinite()
++       ||(minimum_force.array()<0.).any()||(minimum_force.array()>600.).any()
++       ||((minimum_force.array()>0.)&&(contact.array()==0)).any()))throw std::invalid_argument("MPC minimum force requires an actual scheduled contact");
+     auto ground_lower=[&](int k){return ground_plan.size()?ground_plan(k,0):ground;};
+     auto ground_upper=[&](int k){return ground_plan.size()?ground_plan(k,ground_plan.cols()-1):ground;};
+     Mat capture_faces(0,3);double capture_time=0.,capture_reserve=0.;
+@@ -123,11 +126,11 @@
+     for(int k=0;k<n;++k){
+         for(int side=0;side<2;++side){int base=f(k,side);
+             if(!material){
+-                A(row,base+2)=1.;lo[row]=0.;hi[row]=contact(k,side)?600./(mass*g):0.;++row;
++                A(row,base+2)=1.;lo[row]=minimum_force.size()?minimum_force(k,side)/(mass*g):0.;hi[row]=contact(k,side)?600./(mass*g):0.;++row;
+                 for(int axis=0;axis<2;++axis)for(double sign:{-1.,1.}){A(row,base+axis)=sign;A(row,base+2)=-.5/std::sqrt(2.);hi[row]=0.;++row;}
+             }else{
+                 for(int corner=0;corner<4;++corner){A(row,base+2+corner)=1.;lo[row]=0.;hi[row]=contact(k,side)?600./(mass*g):0.;++row;}
+-                A.block<1,4>(row,base+2).setOnes();lo[row]=0.;hi[row]=contact(k,side)?600./(mass*g):0.;++row;
++                A.block<1,4>(row,base+2).setOnes();lo[row]=minimum_force.size()?minimum_force(k,side)/(mass*g):0.;hi[row]=contact(k,side)?600./(mass*g):0.;++row;
+                 for(int corner=0;corner<4;++corner)for(int axis=0;axis<2;++axis)for(double sign:{-1.,1.}){
+                     A(row,base+axis)=sign/4.;A(row,base+2+corner)=-.5/std::sqrt(2.);hi[row]=0.;++row;
+                 }
+--- v83/src/control.cpp
++++ v84/src/control.cpp
+@@ -360,13 +360,18 @@
+  const Eigen::Matrix<double,2,3>& feet,const Eigen::Matrix<double,2,3>& fv,const Eigen::Matrix<double,2,3>& fa,
+  const std::vector<M3>& rotation,const Eigen::Vector2i& contacts,const Eigen::Matrix<double,2,3>& normals,
+  double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference,double joint_reserve,double barrier_gain,bool material_kinematics,
+- const V3& momentum_rate,double moment_weight,bool moment_on_degenerate_only,double com_weight){
++ const V3& momentum_rate,double moment_weight,bool moment_on_degenerate_only,double com_weight,const Mat& force_reference,double force_weight){
+     require(mu>0&&mu<=2&&rotation.size()==2&&hands.rows()==int(hand_bodies.size())&&hands.cols()==3,"WBC contact/task input");
+     require(pelvis_reference.size()==0||(pelvis_reference.rows()==3&&pelvis_reference.cols()==3&&pelvis_reference.allFinite()),"WBC pelvis task");
+     require(std::isfinite(joint_reserve)&&joint_reserve>=0.&&joint_reserve<=.15
+         &&std::isfinite(barrier_gain)&&barrier_gain>=0.&&barrier_gain<=40.,"WBC joint reserve/barrier gain");
+     require(momentum_rate.allFinite()&&std::isfinite(moment_weight)&&moment_weight>=0.,"WBC centroidal moment reference/weight");
+     require(std::isfinite(com_weight)&&com_weight>0.,"WBC CoM task weight");
++    require(std::isfinite(force_weight)&&force_weight>=0.,"WBC contact force weight");
++    require(force_reference.size()==0||(force_reference.rows()==2&&force_reference.cols()==3&&force_reference.allFinite()),"WBC two-foot force reference");
++    require(force_weight==0.||force_reference.size()!=0,"WBC positive force weight requires reference");
++    if(force_reference.size())for(int side=0;side<2;++side)
++        require(contacts[side]||force_reference.row(side).norm()<1e-8,"WBC force reference on inactive contact");
+     // Contact mode changes alter the number of physical force variables;
+     // initialize a new working set rather than carrying a stale contact set.
+     if(contacts!=previous_contacts_){solver_.reset();previous_contacts_=contacts;}
+@@ -438,6 +443,14 @@
+                 Jf.block(force_offset[side]+3*corner,0,3,nv)=m.jacobian(body,points.row(corner).transpose());
+         }
+     }
++    if(force_weight>0.)for(int side=0;side<2;++side)if(contacts[side]){
++        // Track the MPC foot's resultant through the SAME four material forces
++        // used by floating dynamics. No force variable exists for an air foot.
++        Mat sum=Mat::Zero(3,nx);
++        for(int corner=0;corner<4;++corner)sum.block<3,3>(0,nv+force_offset[side]+3*corner)=M3::Identity();
++        P.noalias()+=force_weight*sum.transpose()*sum;
++        q.noalias()-=force_weight*sum.transpose()*force_reference.row(side).transpose();
++    }
+     // A full flat sole constrains all6 DoF and has validated posture feedback.
+     // A point/edge frees a pivot and can require centroidal braking that an
+     // upright posture target opposes. The opt-in gate uses CURRENT CAD rank,
+--- v83/include/visual/control.hpp
++++ v84/include/visual/control.hpp
+@@ -100,7 +100,8 @@
+     CentroidalMpc(int horizon=12,double dt=.06);
+     CentroidalResult solve(const V3& position,const V3& velocity,const V3& momentum_per_mass,double mass,
+                           const V3& velocity_reference,double ground_height,const Mat& foot_positions,const Eigen::MatrixXi& contacts,
+-                          const Mat& ground_height_plan=Mat(0,2),const std::vector<Mat>& support_vertices={},const Mat& state_reference=Mat(0,6));
++                          const Mat& ground_height_plan=Mat(0,2),const std::vector<Mat>& support_vertices={},const Mat& state_reference=Mat(0,6),
++                          const Mat& minimum_normal_force_plan=Mat(0,2));
+ };
+ class LipmMpc {
+     DenseQp solver_;int horizon_;double dt_;
+@@ -128,7 +129,7 @@
+         const Mat& hand_targets=Mat(0,3),const std::vector<std::string>& hand_bodies={},const Mat& pelvis_reference=Mat(0,0),
+         double joint_position_reserve=0.,double joint_barrier_gain=0.,bool material_contact_kinematics=false,
+         const V3& angular_momentum_rate_reference=V3::Zero(),double centroidal_moment_weight=0.,bool moment_on_degenerate_support_only=false,
+-        double com_task_weight=30.);
++        double com_task_weight=30.,const Mat& contact_force_reference=Mat(0,3),double contact_force_weight=0.);
+     WbcResult project_policy(const Vec& desired_torque,const V3& com_acceleration,
+                              const Eigen::Vector2i& contacts,const Eigen::Vector2d& measured_load,
+                              const Vec& implicit_acceleration_gain=Vec(),double joint_velocity_damper_gain=0.,double vertical_com_weight=25.,
+--- v83/bindings/control_module.cpp
++++ v84/bindings/control_module.cpp
+@@ -89,7 +89,7 @@
+       .def_readonly("next_acceleration",&CentroidalResult::next_acceleration).def_readonly("contact_moments",&CentroidalResult::contact_moments).def_readonly("contact_point_forces",&CentroidalResult::contact_point_forces);
+     py::class_<CentroidalMpc>(m,"CentroidalMpc").def(py::init<int,double>(),py::arg("horizon")=12,py::arg("dt")=.06)
+       .def("solve",&CentroidalMpc::solve,py::arg("position"),py::arg("velocity"),py::arg("momentum_per_mass"),py::arg("mass"),
+-        py::arg("velocity_reference"),py::arg("ground_height"),py::arg("foot_positions"),py::arg("contacts"),py::arg("ground_height_plan")=Mat(0,2),py::arg("support_vertices")=std::vector<Mat>{},py::arg("state_reference")=Mat(0,6));
++        py::arg("velocity_reference"),py::arg("ground_height"),py::arg("foot_positions"),py::arg("contacts"),py::arg("ground_height_plan")=Mat(0,2),py::arg("support_vertices")=std::vector<Mat>{},py::arg("state_reference")=Mat(0,6),py::arg("minimum_normal_force_plan")=Mat(0,2));
+     py::class_<WbcResult>(m,"WbcResult").def_readonly("qp",&WbcResult::qp).def_readonly("torque",&WbcResult::torque)
+       .def_readonly("force_positions",&WbcResult::force_positions)
+       .def_readonly("contact_kinematic_rank",&WbcResult::contact_kinematic_rank)
+@@ -114,7 +114,7 @@
+         py::arg("hand_targets")=Mat(0,3),py::arg("hand_bodies")=std::vector<std::string>{},py::arg("pelvis_reference")=Mat(0,0),
+         py::arg("joint_position_reserve")=0.,py::arg("joint_barrier_gain")=0.,py::arg("material_contact_kinematics")=false,
+         py::arg("angular_momentum_rate_reference")=V3::Zero(),py::arg("centroidal_moment_weight")=0.,py::arg("moment_on_degenerate_support_only")=false,
+-        py::arg("com_task_weight")=30.);
++        py::arg("com_task_weight")=30.,py::arg("contact_force_reference")=Mat(0,3),py::arg("contact_force_weight")=0.);
+     py::class_<GaitReference>(m,"GaitReference").def_readonly("phase",&GaitReference::phase)
+       .def_readonly("swing_peak",&GaitReference::swing_peak).def_readonly("swing_side",&GaitReference::swing_side)
+       .def_readonly("feet",&GaitReference::feet).def_readonly("foot_velocity",&GaitReference::foot_velocity)
+--- v83/python/visual_runtime/fusion.py
++++ v84/python/visual_runtime/fusion.py
+@@ -211,30 +211,38 @@
+         heights=self.support_points_world[contacts.astype(bool),2]
+         ground_plan=np.tile([float(heights.min()),float(heights.max())],(12,1)) if len(heights) else np.empty((0,2))
+         material=np.array([self.model.sole_force_points(side) for side in range(2)])
++        # A desired preload on a CURRENT measured support is a force-control
++        # target, not evidence of contact. An air foot always has zero floor.
++        minimum_force=schedule.astype(float)*(.08*state.mass*9.81)
++        if ref.phase=='SHIFT' and ref.swing_side in [0,1]:
++            minimum_force[:,ref.swing_side]=schedule[:,ref.swing_side]*(.02*state.mass*9.81)
+         support_faces=[native.support_polygon_from_points(material[side]-self.support_points_world[side]) for side in range(2)]
+         changed=self.centroidal is None or getattr(self,"centroidal_model",None)!="finite_material" or not np.array_equal(contacts,self.centroidal_contact)
++        changed=changed or not hasattr(self,'terrain_mpc_minimum_force') or not np.array_equal(minimum_force,self.terrain_mpc_minimum_force)
+         if hasattr(self,'terrain_mpc_material') and contacts.any():
+             changed=changed or np.max(np.linalg.norm(material[contacts.astype(bool)]-self.terrain_mpc_material[contacts.astype(bool)],axis=2))>.003
+         if changed or now-self.last_centroidal>=.04-1e-9:
+             momentum=self.model.angular_momentum()/state.mass
+             result,attempts=solve_centroidal_with_retry(self.dynamic_mpc,state.com,state.velocity,
+-                momentum,state.mass,velocity,ground,feet,schedule,ground_plan,[material[side]-self.support_points_world[side] for side in range(2)],state_reference)
++                momentum,state.mass,velocity,ground,feet,schedule,ground_plan,[material[side]-self.support_points_world[side] for side in range(2)],state_reference,minimum_force)
+             if not result.qp.valid:
+                 self.failure={'timestamp':now,'component':'terrain_task_mpc','status':result.qp.status,
+                     'com':state.com.tolist(),'velocity':state.velocity.tolist(),'contacts':contacts.tolist(),'phase':ref.phase,'solver_attempts':attempts,
+                     'mpc_input':{'position':state.com.tolist(),'velocity':state.velocity.tolist(),'momentum_per_mass':momentum.tolist(),
+                         'mass':state.mass,'velocity_reference':velocity.tolist(),'ground_height':ground,'foot_positions':feet.tolist(),
+                         'contacts':schedule.tolist(),'ground_height_plan':ground_plan.tolist(),
+-                        'support_vertices':[(material[side]-self.support_points_world[side]).tolist() for side in range(2)],'state_reference':state_reference.tolist()},
++                        'support_vertices':[(material[side]-self.support_points_world[side]).tolist() for side in range(2)],'state_reference':state_reference.tolist(),
++                        'minimum_normal_force_plan':minimum_force.tolist()},
+                     'sensor_context':{'estimate_position':estimate.position.tolist(),'estimate_quaternion_wxyz':estimate.quaternion_wxyz.tolist(),
+                         'joint_position':q.tolist(),'joint_velocity':dq.tolist(),'raw_contact':raw.tolist(),'loads_N':loads.tolist()}}
+                 raise RuntimeError('Terrain task MPC failed: '+result.qp.status)
+             self.centroidal=result;self.last_centroidal=now;self.centroidal_contact=contacts.copy();self.mpc_solver_attempts=attempts;self.terrain_mpc_material=material.copy();self.centroidal_model="finite_material"
+             self.terrain_mpc_position0=state.com.copy();self.terrain_mpc_velocity0=state.velocity.copy()
+             self.terrain_mpc_force_origins=self.support_points_world.copy()
++            self.terrain_mpc_minimum_force=minimum_force.copy()
+             self.plan_trace.append({'timestamp':now,'component':'centroidal_mpc','model':'finite_CAD_material_pressure',
+                 'phase':ref.phase,'state_reference':state_reference.tolist(),'contact_plan':schedule.tolist(),
+-                'foot_plan':feet.tolist(),'ground_height_plan':ground_plan.tolist(),
++                'foot_plan':feet.tolist(),'ground_height_plan':ground_plan.tolist(),'minimum_normal_force_plan_N':minimum_force.tolist(),
+                 'material_vertices_relative':[(material[side]-self.support_points_world[side]).tolist() for side in range(2)],
+                 'position':result.position.tolist(),'velocity':result.velocity.tolist(),'momentum_per_mass':result.momentum.tolist(),
+                 'forces_N':result.forces.tolist(),'material_point_forces_N':result.contact_point_forces.tolist(),'solver_attempts':attempts})
+@@ -250,10 +258,20 @@
+         out=self.policy_wbc.solve(mpc_com,mpc_velocity,acceleration,torso,
+             ref.feet,ref.foot_velocity,ref.foot_acceleration,ref.rotation,contacts,np.tile([0.,0.,1.],(2,1)),.5,pelvis_reference=torso,
+             joint_position_reserve=.04,joint_barrier_gain=12.,material_contact_kinematics=True,
+-            angular_momentum_rate_reference=momentum_rate,centroidal_moment_weight=1e6,com_task_weight=1000.)
++            contact_force_reference=self.centroidal.forces[0].reshape(2,3),contact_force_weight=10.)
+         if not out.qp.valid:
+             self.failure={'timestamp':now,'component':'terrain_task_wbc','status':out.qp.status,'violation':out.qp.violation,
+-                'q':q.tolist(),'dq':dq.tolist(),'contacts':contacts.tolist(),'phase':ref.phase,'com_reference':ref.com.tolist(),'foot_reference':ref.feet.tolist()}
++                'q':q.tolist(),'dq':dq.tolist(),'contacts':contacts.tolist(),'phase':ref.phase,'com_reference':ref.com.tolist(),'foot_reference':ref.feet.tolist(),
++                'model_input':{'position':estimate.position.tolist(),'quaternion_wxyz':estimate.quaternion_wxyz.tolist(),
++                    'velocity':estimate.velocity.tolist(),'angular_velocity_body':self.model.generalized_velocity()[3:6].tolist(),
++                    'joint_position':q.tolist(),'joint_velocity':dq.tolist(),'nominal':self.nominal.tolist(),'actuator_limits':self.limits.tolist()},
++                'wbc_input':{'com':mpc_com.tolist(),'com_velocity':mpc_velocity.tolist(),'com_acceleration':acceleration.tolist(),
++                    'torso':torso.tolist(),'pelvis_reference':torso.tolist(),'foot_position':ref.feet.tolist(),
++                    'foot_velocity':ref.foot_velocity.tolist(),'foot_acceleration':ref.foot_acceleration.tolist(),
++                    'foot_rotation':[r.tolist() for r in ref.rotation],'contacts':contacts.tolist(),
++                    'normals':np.tile([0.,0.,1.],(2,1)).tolist(),'friction':.5,
++                    'joint_position_reserve':.04,'joint_barrier_gain':12.,'material_contact_kinematics':True,
++                    'contact_force_reference':self.centroidal.forces[0].reshape(2,3).tolist(),'contact_force_weight':10.}}
+             raise RuntimeError('Terrain task WBC failed: '+out.qp.status)
+         excess=float(np.maximum(self.limits[:,0]-out.torque,out.torque-self.limits[:,1]).max())
+         if excess>1e-5:raise RuntimeError('Terrain task torque constraint exceeds roundoff')
+@@ -275,7 +293,7 @@
+             'mpc_segment_elapsed_s':elapsed,'mpc_contact_forces':self.centroidal.forces[0].tolist(),
+             'mpc_contact_moments_Nm':self.centroidal.contact_moments[0].tolist(),
+             'mpc_angular_momentum_rate_reference':momentum_rate.tolist(),'centroidal_moment_weight':out.centroidal_moment_weight_applied,
+-            'task_com_weight':1000.,
++            'task_com_weight':30.,'contact_force_weight':10.,'minimum_support_force_N':self.terrain_mpc_minimum_force[0].tolist(),
+             'wbc_achieved_com_acceleration':(out.forces.sum(0)/state.mass-np.array([0.,0.,9.81])).tolist(),
+             'wbc_achieved_momentum_rate_per_mass':(np.cross(out.force_positions-state.com,out.forces).sum(0)/state.mass).tolist(),
+             'mpc_material_support_faces':[face.tolist() for face in support_faces],

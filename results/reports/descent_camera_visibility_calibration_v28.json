@@ -1,0 +1,22 @@
+{
+  "scope": "Offline camera visibility calibration at recorded source robot state; evaluator world pose/target used only for scoring, never an actor input or motion acceptance",
+  "recorded_timestamp_s": 19.500000000000405,
+  "views": {
+    "diagnostic_old_terrain": {
+      "full_footprint_observed": true,
+      "support_fraction": 0.948051948051948,
+      "first_plane_visible_x_range": [
+        4.056826114654541,
+        4.29897403717041
+      ]
+    },
+    "visual_terrain": {
+      "full_footprint_observed": true,
+      "support_fraction": 1.0,
+      "first_plane_visible_x_range": [
+        4.03624963760376,
+        4.292685031890869
+      ]
+    }
+  }
+}

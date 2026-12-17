@@ -1,0 +1,101 @@
+{
+  "run": "mapping_v143_605",
+  "scope": "Offline diagnostic only. No inference of loop closure or relocalization from valid frames.",
+  "camera_alignment": "rigid least squares on matched head centres per map, no scale. Null for degenerate tracks.",
+  "head_samples": 326,
+  "indexed": 326,
+  "orb_valid": 326,
+  "frontend_valid": 326,
+  "missing_camera_packets": 0,
+  "tracking_state_counts": {
+    "2": 326
+  },
+  "worker_loss": [],
+  "frontend_loss": [],
+  "features": {
+    "count": 326,
+    "mean": 1575.3006134969326,
+    "rmse": 1583.3246162713435,
+    "p50": 1614.0,
+    "p95": 1654.75,
+    "p99": 1666.0,
+    "p100": 1667.0
+  },
+  "tracked_map_points": {
+    "count": 326,
+    "mean": 588.8067484662577,
+    "rmse": 600.0880789134106,
+    "p50": 566.0,
+    "p95": 786.5,
+    "p99": 931.75,
+    "p100": 1667.0
+  },
+  "map_changes": 0,
+  "camera_online": [
+    {
+      "map_id": 0,
+      "frames": 326,
+      "translation_m": {
+        "count": 326,
+        "mean": 0.003028246325980397,
+        "rmse": 0.0032677233311631756,
+        "p50": 0.0030106131173575773,
+        "p95": 0.005117932270933139,
+        "p99": 0.006171517549885926,
+        "p100": 0.007480020713182233
+      }
+    }
+  ],
+  "base_vision": {
+    "alignment": "initial matched base SE3 only",
+    "first_s": 0.08,
+    "last_s": 26.0,
+    "translation_m": {
+      "count": 325,
+      "mean": 0.003859972441021598,
+      "rmse": 0.004173889558167546,
+      "p50": 0.0037242084742055426,
+      "p95": 0.006432002439868064,
+      "p99": 0.007645517604703943,
+      "p100": 0.008099240919904094
+    },
+    "rotation_rad": {
+      "count": 325,
+      "mean": 0.0013461549150374735,
+      "rmse": 0.0014459276139171225,
+      "p50": 0.001313430107029847,
+      "p95": 0.0022183748062929503,
+      "p99": 0.002561045312061394,
+      "p100": 0.0026397594767489335
+    },
+    "true_net_displacement_m": 0.47524488150601524
+  },
+  "base_fused": {
+    "alignment": "initial matched base SE3 only",
+    "first_s": 0.005,
+    "last_s": 26.0,
+    "translation_m": {
+      "count": 5200,
+      "mean": 0.0027304816551461156,
+      "rmse": 0.0029506749148296577,
+      "p50": 0.0027336311873844762,
+      "p95": 0.004737195145592684,
+      "p99": 0.00508724453783058,
+      "p100": 0.005112827437731321
+    },
+    "rotation_rad": {
+      "count": 5200,
+      "mean": 0.0007340069760256706,
+      "rmse": 0.0007868762243826987,
+      "p50": 0.0007177345106967701,
+      "p95": 0.001151244409839703,
+      "p99": 0.0013586698734981896,
+      "p100": 0.0015160391917741186
+    },
+    "true_net_displacement_m": 0.4739095486286695
+  },
+  "local_observed_cells": 20958,
+  "atlas_bytes": 4377475,
+  "keyframes": 17,
+  "optimized_samples": 326
+}

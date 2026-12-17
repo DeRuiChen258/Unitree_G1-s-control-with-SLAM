@@ -1,0 +1,32 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Measured load acquisition before native CoM support transfer",
+  "issue": {
+    "severity": "Major",
+    "reason": "First5N touchdown was treated as sufficient support for the full SETTLE curve; v70 new sole unloaded while CoM moved outside the old support",
+    "patch": "Explicit LOAD_SUPPORT phase retains the old support, uses a constrained <=2cm CoM probe and bounded <=2mm reference descent, requires >5%mg on the new foot with a flat material patch and low speed sustained120ms before SETTLE; total stage deadline3s."
+  },
+  "checks": {
+    "no_fictitious_contact": true,
+    "fusion_force_contact_still_raw_and_load_above5N": true,
+    "no_map_or_GT_input_added": true,
+    "const_preview_matches_current_load_COM_curve": true,
+    "load_goal_transformed_with_shared_odom": true,
+    "timeout_not_reset_by_unloaded_feedback": true,
+    "no_integrator_or_threshold_changes": true,
+    "bounded_descent_is_reference_only_independent_physics_acceptance_required": true
+  },
+  "sha256": {
+    "src/gait.cpp": "b3598e8e0735a0b1f925eac3573fa6a72c8d500317fcb6c0ea0d488a51f3a58f",
+    "include/visual/gait.hpp": "1fe8a123f4463b60e54f655f98bbd2d63b606500817e2cb7720448dfa22189a1",
+    "tests/test_gait_feedback.cpp": "21d49e7d0f0f87ce891d142c4ef0bb3f41ef938b0dfbbd88fb3f2e180e7bf482"
+  },
+  "validation": {
+    "native_feedback": "PASS logs/test_load_support_native_v71.log",
+    "full_tests": "135 PASS logs/test_load_support_all_v71.log",
+    "sanitizer": "Native load-gate feedback PASS logs/test_sanitize_load_gate_regression_v71.log;10 Fusion/Terrain tests PASS logs/test_sanitize_load_support_v71.log",
+    "physical": "Pending v71",
+    "native_load_gate": "Elapsed .8s with only6N remains LOAD_SUPPORT; sustained real load and flat patch needed, PASS logs/test_load_gate_regression_v71.log"
+  }
+}

@@ -1,0 +1,280 @@
+#usda 1.0
+(
+    defaultPrim = "Mission"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Mission"
+{
+    def Xform "Arena" (
+        prepend references = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/textured_arena.usda@
+    )
+    {
+    }
+
+    def Xform "terrain_low_0"
+    {
+        float xformOp:rotateZ = 0
+        double3 xformOp:translate = (0.8875670165166801, 0, 0.042354416434733554)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Mesh "Collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/terrain_low_0/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.06374766, -0.65041524, -0.041354418), (0.06374766, -0.65041524, -0.041354418), (0.06374766, 0.65041524, -0.041354418), (-0.06374766, 0.65041524, -0.041354418), (-0.06374766, -0.65041524, 0.041354418), (0.06374766, -0.65041524, 0.041354418), (0.06374766, 0.65041524, 0.041354418), (-0.06374766, 0.65041524, 0.041354418)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/terrain_low_0/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.52, 0.57)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+
+        def Mesh "AlbedoTop" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/terrain_low_0/AlbedoTop/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.06374766, -0.65041524, 0.041364416), (0.06374766, -0.65041524, 0.041364416), (0.06374766, 0.65041524, 0.041364416), (-0.06374766, 0.65041524, 0.041364416)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/terrain_low_0/AlbedoTop/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/terrain_low_0/AlbedoTop/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/terrain_low_0/AlbedoTop/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+    }
+
+    def Xform "terrain_low_1"
+    {
+        float xformOp:rotateZ = 0
+        double3 xformOp:translate = (1.5911209839733875, 0, 0.04303652183984438)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Mesh "Collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/terrain_low_1/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.05763372, -0.65041524, -0.042036522), (0.05763372, -0.65041524, -0.042036522), (0.05763372, 0.65041524, -0.042036522), (-0.05763372, 0.65041524, -0.042036522), (-0.05763372, -0.65041524, 0.042036522), (0.05763372, -0.65041524, 0.042036522), (0.05763372, 0.65041524, 0.042036522), (-0.05763372, 0.65041524, 0.042036522)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/terrain_low_1/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.52, 0.57)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+
+        def Mesh "AlbedoTop" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/terrain_low_1/AlbedoTop/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.05763372, -0.65041524, 0.04204652), (0.05763372, -0.65041524, 0.04204652), (0.05763372, 0.65041524, 0.04204652), (-0.05763372, 0.65041524, 0.04204652)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/terrain_low_1/AlbedoTop/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/terrain_low_1/AlbedoTop/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/terrain_low_1/AlbedoTop/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+    }
+
+    def Xform "terrain_low_2"
+    {
+        float xformOp:rotateZ = 0
+        double3 xformOp:translate = (2.2512184174179937, 0, 0.03052696100780512)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Mesh "Collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/terrain_low_2/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.0695522, -0.65041524, -0.02952696), (0.0695522, -0.65041524, -0.02952696), (0.0695522, 0.65041524, -0.02952696), (-0.0695522, 0.65041524, -0.02952696), (-0.0695522, -0.65041524, 0.02952696), (0.0695522, -0.65041524, 0.02952696), (0.0695522, 0.65041524, 0.02952696), (-0.0695522, 0.65041524, 0.02952696)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/terrain_low_2/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.52, 0.57)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+
+        def Mesh "AlbedoTop" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/terrain_low_2/AlbedoTop/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.0695522, -0.65041524, 0.02953696), (0.0695522, -0.65041524, 0.02953696), (0.0695522, 0.65041524, 0.02953696), (-0.0695522, 0.65041524, 0.02953696)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/terrain_low_2/AlbedoTop/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/terrain_low_2/AlbedoTop/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/terrain_low_2/AlbedoTop/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+    }
+
+    def Xform "VisualGoalMarker"
+    {
+        float xformOp:rotateZ = 0
+        double3 xformOp:translate = (3.732589726610379, 0.11534722117338694, 0.8)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Mesh "Collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/VisualGoalMarker/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.0125, -0.19, -0.19), (0.0125, -0.19, -0.19), (0.0125, 0.19, -0.19), (-0.0125, 0.19, -0.19), (-0.0125, -0.19, 0.19), (0.0125, -0.19, 0.19), (0.0125, 0.19, 0.19), (-0.0125, 0.19, 0.19)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/VisualGoalMarker/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.035, 0.85, 0.025)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+    }
+}
+

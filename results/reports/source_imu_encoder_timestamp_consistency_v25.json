@@ -1,0 +1,79 @@
+{
+  "scope": "Simulator acquisition timing diagnostic, not robot motion acceptance or controller truth input",
+  "samples": [
+    {
+      "timestamp": 0.005,
+      "old_gyro_vs_current_encoder_radps": 0.41539795298447085,
+      "fresh_gyro_vs_current_encoder_radps": 1.1102230246251565e-16,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.01,
+      "old_gyro_vs_current_encoder_radps": 0.42386546539699926,
+      "fresh_gyro_vs_current_encoder_radps": 2.220446049250313e-16,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.015,
+      "old_gyro_vs_current_encoder_radps": 0.5068042630368929,
+      "fresh_gyro_vs_current_encoder_radps": 2.220446049250313e-16,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.02,
+      "old_gyro_vs_current_encoder_radps": 0.6036584008383723,
+      "fresh_gyro_vs_current_encoder_radps": 1.1102230246251565e-15,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.025,
+      "old_gyro_vs_current_encoder_radps": 0.7823758954959559,
+      "fresh_gyro_vs_current_encoder_radps": 2.220446049250313e-15,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.030000000000000002,
+      "old_gyro_vs_current_encoder_radps": 0.8441330904873237,
+      "fresh_gyro_vs_current_encoder_radps": 4.440892098500626e-15,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.035,
+      "old_gyro_vs_current_encoder_radps": 0.9520063523115443,
+      "fresh_gyro_vs_current_encoder_radps": 1.3322676295501878e-15,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.04,
+      "old_gyro_vs_current_encoder_radps": 0.9419146761710104,
+      "fresh_gyro_vs_current_encoder_radps": 8.881784197001252e-16,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.045,
+      "old_gyro_vs_current_encoder_radps": 0.948907962048084,
+      "fresh_gyro_vs_current_encoder_radps": 4.440892098500626e-16,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.049999999999999996,
+      "old_gyro_vs_current_encoder_radps": 0.9394307212687556,
+      "fresh_gyro_vs_current_encoder_radps": 6.217248937900877e-15,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.05499999999999999,
+      "old_gyro_vs_current_encoder_radps": 0.9083262639872869,
+      "fresh_gyro_vs_current_encoder_radps": 5.329070518200751e-15,
+      "physical_state_and_external_forces_unchanged": true
+    },
+    {
+      "timestamp": 0.05999999999999999,
+      "old_gyro_vs_current_encoder_radps": 0.9701333687246123,
+      "fresh_gyro_vs_current_encoder_radps": 1.2434497875801753e-14,
+      "physical_state_and_external_forces_unchanged": true
+    }
+  ],
+  "maximum_stale_error_radps": 0.9701333687246123,
+  "maximum_refreshed_error_radps": 1.2434497875801753e-14
+}

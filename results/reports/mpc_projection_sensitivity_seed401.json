@@ -1,0 +1,51 @@
+{
+  "scope": "Offline own-model sensitivity only, not an episode-level causal ablation. Same recorded proprioceptive state, constraints and implicit drive target; actual MPC acceleration versus zero acceleration task. No evaluator truth enters control.",
+  "source_run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/fast_mpc_wbc_seed401_vertical_support",
+  "records": [
+    {
+      "timestamp": 2.0,
+      "both_qps_valid": true,
+      "mpc_acceleration": [
+        -1.5385855127229195,
+        -2.0,
+        1.040732409232291
+      ],
+      "torque_difference_l2_Nm": 0.7119048175208003,
+      "com_acceleration_difference_mps2": [
+        -0.06749980013153317,
+        -0.39395122649446723,
+        -0.025214690585378608
+      ]
+    },
+    {
+      "timestamp": 3.0,
+      "both_qps_valid": true,
+      "mpc_acceleration": [
+        0.06739981053975753,
+        -0.6735044818943267,
+        -1.9258009430867702
+      ],
+      "torque_difference_l2_Nm": 0.8217574919443585,
+      "com_acceleration_difference_mps2": [
+        0.16680574554661293,
+        -0.2177598255589175,
+        -0.1785047675056874
+      ]
+    },
+    {
+      "timestamp": 4.0,
+      "both_qps_valid": true,
+      "mpc_acceleration": [
+        0.07799230623401661,
+        -0.5313801954791474,
+        -2.0294428198689882
+      ],
+      "torque_difference_l2_Nm": 0.3305233166904275,
+      "com_acceleration_difference_mps2": [
+        -0.02263661292208541,
+        -0.07281107927562008,
+        -0.03747671703369392
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "run": "task07_rgb_loss_v166_601",
+  "scope": "Offline diagnostic only. No inference of loop closure or relocalization from valid frames.",
+  "camera_alignment": "rigid least squares on matched head centres per map, no scale. Null for degenerate tracks.",
+  "head_samples": 563,
+  "indexed": 563,
+  "orb_valid": 555,
+  "frontend_valid": 555,
+  "missing_camera_packets": 0,
+  "tracking_state_counts": {
+    "2": 555,
+    "3": 8
+  },
+  "worker_loss": [
+    {
+      "start_s": 16.0,
+      "invalid_frames": 8,
+      "next_valid_s": 16.64
+    }
+  ],
+  "frontend_loss": [
+    {
+      "start_s": 16.0,
+      "invalid_frames": 8,
+      "next_valid_s": 16.64
+    }
+  ],
+  "features": {
+    "count": 563,
+    "mean": 1607.3818827708703,
+    "rmse": 1619.8982743317397,
+    "p50": 1616.0,
+    "p95": 1725.9,
+    "p99": 1744.42,
+    "p100": 1762.0
+  },
+  "tracked_map_points": {
+    "count": 563,
+    "mean": 623.2646536412078,
+    "rmse": 640.2159521318731,
+    "p50": 637.0,
+    "p95": 744.6999999999999,
+    "p99": 1328.9,
+    "p100": 1428.0
+  },
+  "map_changes": 0,
+  "camera_online": [
+    {
+      "map_id": 0,
+      "frames": 555,
+      "translation_m": {
+        "count": 555,
+        "mean": 0.02129505182050841,
+        "rmse": 0.02917508036676472,
+        "p50": 0.010826445063910067,
+        "p95": 0.05873055424029933,
+        "p99": 0.1014732747856517,
+        "p100": 0.10547902416640356
+      }
+    }
+  ],
+  "base_vision": {
+    "alignment": "initial matched base SE3 only",
+    "first_s": 0.08,
+    "last_s": 44.96,
+    "translation_m": {
+      "count": 554,
+      "mean": 0.12271047858394503,
+      "rmse": 0.12540105360733694,
+      "p50": 0.13551891902503282,
+      "p95": 0.13942340832520886,
+      "p99": 0.14326214126825984,
+      "p100": 0.16727497287183257
+    },
+    "rotation_rad": {
+      "count": 554,
+      "mean": 0.012394110195987127,
+      "rmse": 0.012951141892104391,
+      "p50": 0.014137353982074727,
+      "p95": 0.015668589585812718,
+      "p99": 0.016047277812951774,
+      "p100": 0.017006478268449095
+    },
+    "true_net_displacement_m": 4.172211818089947
+  },
+  "base_fused": {
+    "alignment": "initial matched base SE3 only",
+    "first_s": 0.005,
+    "last_s": 44.995,
+    "translation_m": {
+      "count": 8999,
+      "mean": 0.1121732892956563,
+      "rmse": 0.11637403912825316,
+      "p50": 0.1319182446496671,
+      "p95": 0.135188520125531,
+      "p99": 0.13567603127883177,
+      "p100": 0.13579510212766213
+    },
+    "rotation_rad": {
+      "count": 8999,
+      "mean": 0.011189493441409947,
+      "rmse": 0.012027487243275767,
+      "p50": 0.01141557758225233,
+      "p95": 0.01650287869726813,
+      "p99": 0.01661377127875981,
+      "p100": 0.01666967944402227
+    },
+    "true_net_displacement_m": 4.167703418688128
+  },
+  "local_observed_cells": 14661,
+  "atlas_bytes": 5570669,
+  "keyframes": 19,
+  "optimized_export": {
+    "status": "ANOMALY",
+    "rows": 563,
+    "duplicate_timestamps_s": {
+      "16.0": 8
+    },
+    "rows_without_valid_online_pose": 8
+  },
+  "orb_relocalization_log_count": 1
+}

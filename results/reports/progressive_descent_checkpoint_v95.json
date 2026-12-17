@@ -1,0 +1,2246 @@
+{
+  "scope": "2026-12-13 progressive per-tread visual calibration; source-course seed702, no hardware",
+  "motion_runs": 25,
+  "startup_failures": [
+    88,
+    91
+  ],
+  "max_flat_descending_count": 9,
+  "best_exact_repeat": [
+    90,
+    95
+  ],
+  "complete_descent_runs": 0,
+  "strict_motion_pass_runs": 0,
+  "tests": {
+    "entry_and_exit": 9,
+    "original_sequence": 5,
+    "landing_calibration": 4
+  },
+  "trials": [
+    {
+      "version": 69,
+      "run": "descent_progressive_v69",
+      "simulated_seconds": 24.125,
+      "flat_descending_count": 2,
+      "flat_errors_mm": [
+        [
+          -0.456,
+          2.98
+        ],
+        [
+          0.567,
+          -6.79
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 4825,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 4825,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1184226345415159,
+            "velocity_radps": 2.294025544052783,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 560,
+            "velocity": 6,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.012576223110802812,
+        "max_tilt_rad": 0.7048392408730502,
+        "forbidden_contact_steps": 4,
+        "self_contact_steps": 0,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v69/body.mp4",
+      "full_decode": true,
+      "frame_count": 604,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v69_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v69_frames/terminal_frames.png"
+    },
+    {
+      "version": 70,
+      "run": "descent_progressive_v70",
+      "simulated_seconds": 25.68,
+      "flat_descending_count": 3,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          -31.099,
+          17.959
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case QP failed; its cached torque is not executed",
+      "physics": {
+        "physics_steps": 5136,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 5136,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1414118255424036,
+            "velocity_radps": 4.143926557025992,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 518,
+            "velocity": 11,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.022834469651761117,
+        "max_tilt_rad": 0.5497274899900979,
+        "forbidden_contact_steps": 25,
+        "self_contact_steps": 2,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": true,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v70/body.mp4",
+      "full_decode": true,
+      "frame_count": 642,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v70_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v70_frames/terminal_frames.png"
+    },
+    {
+      "version": 71,
+      "run": "descent_progressive_v71",
+      "simulated_seconds": 25.9,
+      "flat_descending_count": 3,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          -6.34,
+          -13.838
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 5180,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 5180,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.13964010869686816,
+            "velocity_radps": 2.3018337206580846,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 610,
+            "velocity": 10,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020410542510064782,
+        "max_tilt_rad": 0.7078948930559598,
+        "forbidden_contact_steps": 49,
+        "self_contact_steps": 24,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v71/body.mp4",
+      "full_decode": true,
+      "frame_count": 648,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v71_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v71_frames/terminal_frames.png"
+    },
+    {
+      "version": 72,
+      "run": "descent_progressive_v72",
+      "simulated_seconds": 26.895,
+      "flat_descending_count": 4,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          2.642,
+          16.043
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 5379,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 5379,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.10922542213363125,
+            "velocity_radps": 2.367834294173104,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 693,
+            "velocity": 13,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.024250459692974072,
+        "max_tilt_rad": 0.7040163297495544,
+        "forbidden_contact_steps": 169,
+        "self_contact_steps": 31,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v72/body.mp4",
+      "full_decode": true,
+      "frame_count": 673,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v72_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v72_frames/terminal_frames.png"
+    },
+    {
+      "version": 73,
+      "run": "descent_progressive_v73",
+      "simulated_seconds": 30.815,
+      "flat_descending_count": 5,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -47.749,
+          13.462
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6163,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6163,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.13189749975124926,
+            "velocity_radps": 2.961073271079183,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 952,
+            "velocity": 26,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.015329968366327443,
+        "max_tilt_rad": 0.7206763344185187,
+        "forbidden_contact_steps": 252,
+        "self_contact_steps": 72,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v73/body.mp4",
+      "full_decode": true,
+      "frame_count": 771,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v73_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v73_frames/terminal_frames.png"
+    },
+    {
+      "version": 74,
+      "run": "descent_progressive_v74",
+      "simulated_seconds": 30.815,
+      "flat_descending_count": 5,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -47.749,
+          13.462
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6163,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6163,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.13189749975124926,
+            "velocity_radps": 2.961073271079183,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 952,
+            "velocity": 26,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.015329968366327443,
+        "max_tilt_rad": 0.7206763344185187,
+        "forbidden_contact_steps": 252,
+        "self_contact_steps": 72,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v74/body.mp4",
+      "full_decode": true,
+      "frame_count": 771,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v74_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v74_frames/terminal_frames.png"
+    },
+    {
+      "version": 75,
+      "run": "descent_progressive_v75",
+      "simulated_seconds": 26.94,
+      "flat_descending_count": 4,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          22.531,
+          6.447
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 5388,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 5388,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.11059971719545188,
+            "velocity_radps": 3.7076617822942772,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 732,
+            "velocity": 14,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.026608521481880924,
+        "max_tilt_rad": 0.7075938519941775,
+        "forbidden_contact_steps": 163,
+        "self_contact_steps": 40,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v75/body.mp4",
+      "full_decode": true,
+      "frame_count": 674,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v75_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v75_frames/terminal_frames.png"
+    },
+    {
+      "version": 76,
+      "run": "descent_progressive_v76",
+      "simulated_seconds": 32.065,
+      "flat_descending_count": 7,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -67.446,
+          -12.074
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6413,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6413,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 4.542902386261858,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1117,
+            "velocity": 24,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.015329968366327443,
+        "max_tilt_rad": 0.7006562014743944,
+        "forbidden_contact_steps": 458,
+        "self_contact_steps": 86,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v76/body.mp4",
+      "full_decode": true,
+      "frame_count": 802,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v76_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v76_frames/terminal_frames.png"
+    },
+    {
+      "version": 77,
+      "run": "descent_progressive_v77",
+      "simulated_seconds": 30.51,
+      "flat_descending_count": 6,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -30.43,
+          -6.42
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6102,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6102,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 806,
+            "velocity": 16,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.018741583530520526,
+        "max_tilt_rad": 0.7234029451784082,
+        "forbidden_contact_steps": 180,
+        "self_contact_steps": 50,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v77/body.mp4",
+      "full_decode": true,
+      "frame_count": 763,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v77_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v77_frames/terminal_frames.png"
+    },
+    {
+      "version": 78,
+      "run": "descent_progressive_v78",
+      "simulated_seconds": 30.315,
+      "flat_descending_count": 6,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -22.003,
+          -2.26
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6063,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6063,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 843,
+            "velocity": 20,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.015329968366327443,
+        "max_tilt_rad": 0.7146990732504683,
+        "forbidden_contact_steps": 150,
+        "self_contact_steps": 41,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v78/body.mp4",
+      "full_decode": true,
+      "frame_count": 758,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v78_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v78_frames/terminal_frames.png"
+    },
+    {
+      "version": 79,
+      "run": "descent_progressive_v79",
+      "simulated_seconds": 30.295,
+      "flat_descending_count": 6,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -22.003,
+          -2.26
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6059,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6059,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 839,
+            "velocity": 20,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.015329968366327443,
+        "max_tilt_rad": 0.7165077672519846,
+        "forbidden_contact_steps": 143,
+        "self_contact_steps": 40,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v79/body.mp4",
+      "full_decode": true,
+      "frame_count": 758,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v79_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v79_frames/terminal_frames.png"
+    },
+    {
+      "version": 80,
+      "run": "descent_progressive_v80",
+      "simulated_seconds": 33.93,
+      "flat_descending_count": 7,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -54.123,
+          22.275
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6786,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6786,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1197,
+            "velocity": 24,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.015329968366327443,
+        "max_tilt_rad": 0.7011148600082286,
+        "forbidden_contact_steps": 275,
+        "self_contact_steps": 129,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v80/body.mp4",
+      "full_decode": true,
+      "frame_count": 849,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v80_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v80_frames/terminal_frames.png"
+    },
+    {
+      "version": 81,
+      "run": "descent_progressive_v81",
+      "simulated_seconds": 34.105,
+      "flat_descending_count": 7,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          0.303,
+          27.106
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Next terrain was not observed before the original case event time",
+      "physics": {
+        "physics_steps": 6821,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6821,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1189,
+            "velocity": 24,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.018080373834267086,
+        "max_tilt_rad": 0.45148616882027937,
+        "forbidden_contact_steps": 370,
+        "self_contact_steps": 87,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": true,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v81/body.mp4",
+      "full_decode": true,
+      "frame_count": 853,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v81_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v81_frames/terminal_frames.png"
+    },
+    {
+      "version": 82,
+      "run": "descent_progressive_v82",
+      "simulated_seconds": 33.185,
+      "flat_descending_count": 7,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          0.303,
+          27.106
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6637,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6637,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1055,
+            "velocity": 21,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.022717839685922062,
+        "max_tilt_rad": 0.7179681768729566,
+        "forbidden_contact_steps": 246,
+        "self_contact_steps": 66,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v82/body.mp4",
+      "full_decode": true,
+      "frame_count": 830,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v82_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v82_frames/terminal_frames.png"
+    },
+    {
+      "version": 83,
+      "run": "descent_progressive_v83",
+      "simulated_seconds": 34.105,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Next terrain was not observed before the original case event time",
+      "physics": {
+        "physics_steps": 6821,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6821,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1284,
+            "velocity": 22,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.41206502754208163,
+        "forbidden_contact_steps": 550,
+        "self_contact_steps": 119,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": true,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v83/body.mp4",
+      "full_decode": true,
+      "frame_count": 853,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v83_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v83_frames/terminal_frames.png"
+    },
+    {
+      "version": 84,
+      "run": "descent_progressive_v84",
+      "simulated_seconds": 32.955,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -52.114,
+          -38.242
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6591,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6591,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1069,
+            "velocity": 21,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7090387180545704,
+        "forbidden_contact_steps": 210,
+        "self_contact_steps": 63,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v84/body.mp4",
+      "full_decode": true,
+      "frame_count": 824,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v84_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v84_frames/terminal_frames.png"
+    },
+    {
+      "version": 85,
+      "run": "descent_progressive_v85",
+      "simulated_seconds": 34.09,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -48.586,
+          -48.574
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6818,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6818,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1227,
+            "velocity": 25,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7123671178470533,
+        "forbidden_contact_steps": 204,
+        "self_contact_steps": 70,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v85/body.mp4",
+      "full_decode": true,
+      "frame_count": 853,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v85_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v85_frames/terminal_frames.png"
+    },
+    {
+      "version": 86,
+      "run": "descent_progressive_v86",
+      "simulated_seconds": 34.35,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6870,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6870,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.199591879137331,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1331,
+            "velocity": 22,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.703833225389301,
+        "forbidden_contact_steps": 594,
+        "self_contact_steps": 155,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v86/body.mp4",
+      "full_decode": true,
+      "frame_count": 859,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v86_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v86_frames/terminal_frames.png"
+    },
+    {
+      "version": 87,
+      "run": "descent_progressive_v87",
+      "simulated_seconds": 33.805,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6761,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6761,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1223,
+            "velocity": 23,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7027273292753656,
+        "forbidden_contact_steps": 487,
+        "self_contact_steps": 39,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v87/body.mp4",
+      "full_decode": true,
+      "frame_count": 846,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v87_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v87_frames/terminal_frames.png"
+    },
+    {
+      "version": 89,
+      "run": "descent_progressive_v89",
+      "simulated_seconds": 33.79,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6758,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6758,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1221,
+            "velocity": 23,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7051283978006538,
+        "forbidden_contact_steps": 480,
+        "self_contact_steps": 55,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v89/body.mp4",
+      "full_decode": true,
+      "frame_count": 845,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v89_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v89_frames/terminal_frames.png"
+    },
+    {
+      "version": 90,
+      "run": "descent_progressive_v90",
+      "simulated_seconds": 33.965,
+      "flat_descending_count": 9,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ],
+        [
+          -18.043,
+          56.931
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6793,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6793,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1252,
+            "velocity": 24,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7018763828676984,
+        "forbidden_contact_steps": 534,
+        "self_contact_steps": 38,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v90/body.mp4",
+      "full_decode": true,
+      "frame_count": 850,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v90_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v90_frames/terminal_frames.png"
+    },
+    {
+      "version": 92,
+      "run": "descent_progressive_v92",
+      "simulated_seconds": 33.83,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6766,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6766,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1228,
+            "velocity": 23,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7049463461882566,
+        "forbidden_contact_steps": 491,
+        "self_contact_steps": 37,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v92/body.mp4",
+      "full_decode": true,
+      "frame_count": 846,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v92_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v92_frames/terminal_frames.png"
+    },
+    {
+      "version": 93,
+      "run": "descent_progressive_v93",
+      "simulated_seconds": 33.87,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6774,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6774,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1237,
+            "velocity": 23,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7053295248321304,
+        "forbidden_contact_steps": 497,
+        "self_contact_steps": 41,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v93/body.mp4",
+      "full_decode": true,
+      "frame_count": 847,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v93_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v93_frames/terminal_frames.png"
+    },
+    {
+      "version": 94,
+      "run": "descent_progressive_v94",
+      "simulated_seconds": 33.835,
+      "flat_descending_count": 8,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6767,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6767,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1228,
+            "velocity": 23,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7088976505799253,
+        "forbidden_contact_steps": 494,
+        "self_contact_steps": 38,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v94/body.mp4",
+      "full_decode": true,
+      "frame_count": 846,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v94_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v94_frames/terminal_frames.png"
+    },
+    {
+      "version": 95,
+      "run": "descent_progressive_v95_repeat90",
+      "simulated_seconds": 33.965,
+      "flat_descending_count": 9,
+      "flat_errors_mm": [
+        [
+          5.948,
+          -8.388
+        ],
+        [
+          -8.277,
+          7.612
+        ],
+        [
+          5.876,
+          1.708
+        ],
+        [
+          -4.138,
+          -8.486
+        ],
+        [
+          -18.766,
+          7.25
+        ],
+        [
+          -62.025,
+          -15.969
+        ],
+        [
+          -15.852,
+          -10.673
+        ],
+        [
+          -75.983,
+          -14.692
+        ],
+        [
+          -18.043,
+          56.931
+        ]
+      ],
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "controller_complete": false,
+      "failure": "Original case estimated tilt stop",
+      "physics": {
+        "physics_steps": 6793,
+        "joint_limits": {
+          "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+          "samples": 6793,
+          "pass_limits": false,
+          "peak_excess": {
+            "position_rad": 0.1422125072657462,
+            "velocity_radps": 3.055602540889364,
+            "actuator_torque_Nm": 0.0
+          },
+          "violating_steps": {
+            "position": 1252,
+            "velocity": 24,
+            "torque": 0
+          },
+          "first_violation": {
+            "timestamp": 1.5749999999999884,
+            "violations": [
+              {
+                "quantity": "position_rad",
+                "joint": "right_ankle_roll_joint",
+                "excess": 0.007410422368735792
+              }
+            ]
+          }
+        },
+        "maximum_penetration_m": 0.020632280358793057,
+        "max_tilt_rad": 0.7018763828676984,
+        "forbidden_contact_steps": 534,
+        "self_contact_steps": 38,
+        "unreviewed_sole_contact_steps": 0,
+        "external_force_peak": 0.0,
+        "observer_state_command_unchanged": true,
+        "swept_audit": false
+      },
+      "checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": true,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v95_repeat90/body.mp4",
+      "full_decode": true,
+      "frame_count": 850,
+      "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v95_repeat90_frames/process_frames.png",
+      "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/descent_progressive_v95_repeat90_frames/terminal_frames.png"
+    }
+  ],
+  "status": "ACTIVE_INCOMPLETE"
+}

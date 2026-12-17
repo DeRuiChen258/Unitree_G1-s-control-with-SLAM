@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "scope": "Measured CoM moment-arm consistency and ideal measured-force contact evidence; not whole mission acceptance",
+  "finding": "With state_reference, the first centroidal angular-momentum step used the desired CoM in the force moment arm. Independent force/moment conservation regression failed for both point and material modes before the fix (max H/m error0.0235458 with4cm position error).",
+  "changes": [
+    "Anchor only dynamics moment-arm linearization at measured initialCoM; preserve desired relative movement for later steps and absolute tracking cost. Default empty-reference path unchanged.",
+    "Any strictly positive ideal measured support force may establish current force evidence in confirmed stance phases; zero/negative excluded and flight masks retained. Loaded-flat acquisition/scan/lift gates unchanged; degenerate CAD support not enlarged. No hardware noise-threshold claim.",
+    "On failure log complete exact allowed-sensor MPC input for replay.",
+    "Add sensor-only CPU raw-depth replay for a fixed pre-action ground cell; same map grid, calibration, self filtering and500ms freshness; no GT/scene/far-plane surfaces."
+  ],
+  "review": [
+    "Checked all three force/moment-arm sites use the same measured-anchored linearization; cost continues using absolute reference.",
+    "Checked linearization remains an approximation after k0; no nonlinear convergence claim.",
+    "Checked current contact evidence is distinct from loaded-flat transfer safety and actual geometric rank.",
+    "No new own-model private buffer access; original21 findings retained."
+  ],
+  "validation": {
+    "red": "logs/test_initial_moment_arm_red_v80.log (two expected failures on old binary)",
+    "related": "19 PASS logs/test_measured_moment_arms_geometry_v80.log",
+    "full": "144 PASS logs/test_measured_moment_arms_all_v80.log",
+    "sanitizer": "84 PASS logs/test_sanitize_measured_moment_v80.log",
+    "default_compatibility": "native_material_wrench_default_compatibility_v7.json:24 valid solves, maximum absolute error1.9394e-15",
+    "privilege": "privilege_measured_moment_v16.json: qualifiedPASS, raw21 retained, unreviewed0",
+    "physical": "Pending v80"
+  },
+  "sha256": {
+    "src/centroidal.cpp": "30ba49c868a49af45e955e2fd0cbe82b7a51bbf49a08dadaa5e5deffc7da116a",
+    "python/visual_runtime/fusion.py": "1ea064e64c1c0f2c3415bcf25246d536331f574b7104a4a8a3aeabddea2d45a2",
+    "python/visual_runtime/terrain_task.py": "0f424ccb821d566f173a1dd5abacff230dacd9c64a148122ae7bb0d6b511ecd3",
+    "tests/test_material_wrench.py": "e57ba28c2d9c70cf7078827f1cf1bbe99eec843903c3328030d5084f6e8437ec",
+    "tests/test_terrain_task.py": "aaafb1849deb40a3da47d1b9828c7dc3e026a013a231ab5c3762713bf0d6b71b",
+    "scripts/evaluate_ground_observation.py": "f8cdfc9c75394b29605dab46f918609e8dd51ce25d38f0c8dff519aff01adcb3"
+  }
+}

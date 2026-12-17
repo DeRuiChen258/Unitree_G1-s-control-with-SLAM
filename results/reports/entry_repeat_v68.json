@@ -1,0 +1,67 @@
+{
+  "scope": "Post-exit geometry audit of repeated original references; no physical success claim",
+  "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_refine_v68",
+  "descent_events": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "repeated_event_count": 5,
+  "repeated": [
+    {
+      "event": 15,
+      "goal_case_m": [
+        4.899742643517532,
+        -0.085,
+        1.0488527905004692
+      ],
+      "start_s": 22.900000000000002,
+      "cadence_error_s": 1.3322676295501878e-15
+    },
+    {
+      "event": 16,
+      "goal_case_m": [
+        5.199742643517532,
+        0.085,
+        0.8985046040075493
+      ],
+      "start_s": 24.500000000000004,
+      "cadence_error_s": 2.6645352591003757e-15
+    },
+    {
+      "event": 17,
+      "goal_case_m": [
+        5.499742643517532,
+        -0.085,
+        0.7481564175146294
+      ],
+      "start_s": 26.100000000000005,
+      "cadence_error_s": 3.552713678800501e-15
+    },
+    {
+      "event": 18,
+      "goal_case_m": [
+        5.799742643517533,
+        0.085,
+        0.5978082310217094
+      ],
+      "start_s": 27.700000000000006,
+      "cadence_error_s": 5.329070518200751e-15
+    },
+    {
+      "event": 19,
+      "goal_case_m": [
+        6.099742643517533,
+        -0.085,
+        0.4474600445287895
+      ],
+      "start_s": 29.300000000000008,
+      "cadence_error_s": 7.105427357601002e-15
+    }
+  ],
+  "physical_success": false
+}

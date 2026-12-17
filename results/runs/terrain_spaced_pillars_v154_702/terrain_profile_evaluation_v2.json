@@ -1,0 +1,17 @@
+{
+  "scope": "Development only. Physical route and loaded surface evidence, no rejection credit.",
+  "profile": "spaced_pillars",
+  "seed": 702,
+  "goal_distance_m": 0.575671033025069,
+  "start_x": 1.1424042525449656,
+  "end_x": 4.365017855485229,
+  "final_x": 5.091452598571777,
+  "measured_support_samples": {},
+  "crossed_bounds": true,
+  "missing_support_groups": [],
+  "clearance_review_required": false,
+  "through": true,
+  "goal_and_physics": true,
+  "failed_checks": [],
+  "completed_section": true
+}

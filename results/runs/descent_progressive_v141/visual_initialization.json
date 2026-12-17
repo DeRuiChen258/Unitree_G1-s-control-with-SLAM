@@ -1,0 +1,9 @@
+{
+  "scope": "Sensor-only initialization before first motion/integration tick",
+  "timestamp_s": 0.0,
+  "wall_seconds": 0.03910639500099933,
+  "first_result_sequence": 1,
+  "physics_started": false,
+  "control_estimator_written": false,
+  "all_later_frames_nonblocking": true
+}

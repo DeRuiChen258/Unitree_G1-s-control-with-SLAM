@@ -1,0 +1,125 @@
+{
+  "scope": "Source MuJoCo original-case diagnostic; not Isaac Lab or full task acceptance",
+  "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/owned_terrain_snapshot_source_course_seed702_v32",
+  "summary": {
+    "scope": "Original source robot/physics + sensor-only visual positions, not Isaac Lab/full system acceptance",
+    "seed": 702,
+    "simulated_seconds": 24.0499999999995,
+    "failure": {
+      "type": "RuntimeError",
+      "message": "Original case estimated tilt stop",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/scripts/run_original_case_visual.py\", line 178, in main\n    torque,row=controller.update(packet);trace.append(row)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_controller.py\", line 40, in update\n    if yaw[2,2]<np.cos(.7):raise RuntimeError('Original case estimated tilt stop')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Original case estimated tilt stop\n"
+    },
+    "controller_declared_complete": false,
+    "completed_steps": 14,
+    "physics": {
+      "physics_steps": 4810,
+      "joint_limits": {
+        "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+        "samples": 4810,
+        "pass_limits": false,
+        "peak_excess": {
+          "position_rad": 0.12907540921351834,
+          "velocity_radps": 2.4519218064534805,
+          "actuator_torque_Nm": 0.0
+        },
+        "violating_steps": {
+          "position": 647,
+          "velocity": 6,
+          "torque": 0
+        },
+        "first_violation": {
+          "timestamp": 1.594999999999988,
+          "violations": [
+            {
+              "quantity": "position_rad",
+              "joint": "right_ankle_roll_joint",
+              "excess": 0.007304789771314768
+            }
+          ]
+        }
+      },
+      "maximum_penetration_m": 0.018701451901836422,
+      "max_tilt_rad": 0.7062231713388436,
+      "forbidden_contact_steps": 239,
+      "self_contact_steps": 10,
+      "unreviewed_sole_contact_steps": 0,
+      "external_force_peak": 0.0,
+      "observer_state_command_unchanged": true,
+      "swept_audit": false
+    },
+    "body_video_frames": 602,
+    "vision_frames": 301,
+    "source_wbc_last_status": {
+      "status": "solved",
+      "status_val": 1,
+      "iterations": 175,
+      "wall_ms": 0.4151249995629769,
+      "constraint_violation": 0.010704537605128905,
+      "floating_dynamics_residual": 3.892935448845947e-05
+    },
+    "full_system_acceptance": false
+  },
+  "loaded_support_duration_s": {
+    "stairs_0": 1.9949999999999575,
+    "stairs_1": 1.9950000000000507,
+    "stairs_2": 2.0000000000002967,
+    "stairs_3": 1.9800000000003095,
+    "stairs_4": 1.970000000000308,
+    "stairs_5": 1.9600000000003064,
+    "stairs_6": 1.9750000000003087,
+    "stairs_7": 1.9749999999999783,
+    "stairs_8": 1.989999999999604,
+    "stairs_9": 2.014999999999599,
+    "stairs_10": 2.1499999999995723,
+    "stairs_11": 2.039999999999594,
+    "stairs_12": 1.5099999999996996
+  },
+  "sensors": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": false,
+    "streams": {
+      "head_rgb": {
+        "frames": 301,
+        "first_timestamp": 0.0,
+        "last_timestamp": 23.99999999999951,
+        "sha256": "54fc06fd6cca7ad68ca732f3201176db1acf15b7ba22518cc7f5a3eec244578e"
+      },
+      "head_depth": {
+        "frames": 301,
+        "first_timestamp": 0.0,
+        "last_timestamp": 23.99999999999951,
+        "sha256": "fe47345556113add3349d9ed38c2201312fb00dabab20ed9a99f444c14b3aec4"
+      },
+      "terrain_depth": {
+        "frames": 301,
+        "first_timestamp": 0.0,
+        "last_timestamp": 23.99999999999951,
+        "sha256": "6c1296cb3e68100c1e08db2e5cb03da4475f5ac1aabade2e0f7ff47418ebf33f"
+      }
+    }
+  },
+  "archive": {
+    "pass_integrity": true,
+    "source_tree_sha256": "85725d64c489a4fbd98950066c4d8ce78cc8ae95f4f2176152a81a7f9ad75600",
+    "archive_sha256": "e7c9fee2d5fdc93aab7d016b5f27705df20de309d19a002104743cf2bbed21cb",
+    "members": 228
+  },
+  "ego_video": {
+    "pass_integrity": true,
+    "sha256": "a4acbcd2617eb61fcf79ae87ba9bf1dec6ba3b3936bae6f60fc7791ea398e33b",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/2",
+      "duration": "24.080000",
+      "nb_read_frames": "301"
+    },
+    "simulated_seconds": 24.0499999999995,
+    "frame_period_s": 0.08,
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  },
+  "suite_gate_note": "Run started before discovery of one __new__ test-fixture missing-field failure. Fixture alone later corrected; original failed log and this physically failed run remain retained. Final full211 and ASan29 are separate checks.",
+  "full_system_acceptance": false
+}

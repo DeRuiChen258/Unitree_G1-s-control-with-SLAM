@@ -1,0 +1,6 @@
+{
+  "sha256": "1f73d9fe03319316bd5e859abfb5f5340fa472b7e570df1050da6238a74043ad",
+  "source_run": "results/runs/instinctmj_moe_export_seed702_v1",
+  "source": "40 actual original Torch/CUDA input/output frames; no regenerated observations",
+  "frames": 40
+}

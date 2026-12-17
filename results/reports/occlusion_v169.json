@@ -1,0 +1,65 @@
+[
+  {
+    "time_s": 39.2000000000016,
+    "selected": 48,
+    "age_s": 3.199999999999932,
+    "points": 1365,
+    "median_mm": 4.990013205989907,
+    "p90_mm": 843.0124436990752,
+    "within_30mm": 1185
+  },
+  {
+    "time_s": 39.2000000000016,
+    "selected": null,
+    "age_s": null,
+    "points": 0,
+    "median_mm": null,
+    "p90_mm": null,
+    "within_30mm": 0
+  },
+  {
+    "time_s": 39.2000000000016,
+    "selected": null,
+    "age_s": null,
+    "points": 0,
+    "median_mm": null,
+    "p90_mm": null,
+    "within_30mm": 0
+  },
+  {
+    "time_s": 39.2000000000016,
+    "selected": null,
+    "age_s": null,
+    "points": 0,
+    "median_mm": null,
+    "p90_mm": null,
+    "within_30mm": 0
+  },
+  {
+    "time_s": 39.2000000000016,
+    "selected": null,
+    "age_s": null,
+    "points": 0,
+    "median_mm": null,
+    "p90_mm": null,
+    "within_30mm": 0
+  },
+  {
+    "time_s": 39.2000000000016,
+    "selected": null,
+    "age_s": null,
+    "points": 0,
+    "median_mm": null,
+    "p90_mm": null,
+    "within_30mm": 0
+  },
+  {
+    "time_s": 39.2000000000016,
+    "selected": null,
+    "age_s": null,
+    "points": 0,
+    "median_mm": null,
+    "p90_mm": null,
+    "within_30mm": 0
+  }
+]

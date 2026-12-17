@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "source_function_and_config_preserved": true,
+  "joint_limit_constraint_enabled": false,
+  "user_authorized_change": "Measured landing reference position offset, separate from terrain geometry",
+  "calibration_forward_m": 0.0525937430222323,
+  "support_geometry_separated_from_command_calibration": true
+}

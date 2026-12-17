@@ -1,0 +1,112 @@
+{
+  "scope": "Only implemented online source directories; diagnostic scripts and tests excluded",
+  "status": "FAIL",
+  "findings": [
+    {
+      "file": "src/control.cpp",
+      "line": 96,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 97,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 98,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 109,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 182,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 19,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 30,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 34,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 36,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 40,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 68,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 79,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 82,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 93,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 104,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 106,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 107,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 108,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 111,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 116,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 118,
+      "symbol": "qpos"
+    }
+  ],
+  "limitation": "Static symbol scan plus whitelist injection tests. No claim of whole-system runtime isolation; missions not implemented."
+}

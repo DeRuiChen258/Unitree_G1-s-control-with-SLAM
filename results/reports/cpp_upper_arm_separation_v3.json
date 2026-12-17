@@ -1,0 +1,15 @@
+{
+  "scope": "Include physical shoulder-yaw upper-arm CAD in existing self-separation pair construction",
+  "finding": "Actual v2 encoder/force records show shoulder-yaw/torso impulses; arm predicate previously included elbow/wrist only, excluding upper-arm/torso distance rows",
+  "change": "Add shoulder_yaw to arm selector. Keep original geometry, 15mm clearance, 120ms prediction, acceleration barrier and <=2-link adjacency filter. No collision mask or physical limit changes.",
+  "evidence": "tests/data/wbc_upper_arm_contact_v1.json: first loaded right contact3.610s, left7.3525s",
+  "independent_oracle": "Owned MuJoCo CAD min-distance and point Jacobians at measured encoder states; row must exist in native QP separation matrix",
+  "checks": [
+    "Original binary fails missing right upper-arm/torso row: logs/test_wbc_upper_arm_red_v1.log",
+    "New binary173 regressions PASS",
+    "ASan/UBSan source4+native2 PASS; angular/dynamic24 also passed before this pair-selection change"
+  ],
+  "ownership": "Pair indices owned by RigidModel, preallocated output grows; no external handles, no new raw state accesses; all23 qualified source-line hashes unchanged",
+  "cpp_sha256": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4",
+  "dynamic_validation": "New v3 physics pending"
+}

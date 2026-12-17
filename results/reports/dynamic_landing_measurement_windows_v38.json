@@ -1,0 +1,441 @@
+{
+  "scope": "Sensor-only diagnosis, no evaluator truth read",
+  "records": [
+    {
+      "event": 13,
+      "timestamp_s": 20.800000000000146,
+      "after_end_s": 0.060000000000147935,
+      "foot_up": 0.9975454189110773,
+      "load_N": 278.02028787630815,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.14163657691836828,
+          "residual_m": -0.008215304238644805,
+          "bracket_m": 0.011408861780376698
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp_s": 20.88000000000013,
+      "after_end_s": 0.14000000000013202,
+      "foot_up": 0.9999176920857906,
+      "load_N": 206.2961327879206,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.14070470821379466,
+          "residual_m": -0.009147172943219317,
+          "bracket_m": 0.011301761837149676
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp_s": 20.960000000000115,
+      "after_end_s": 0.2200000000001161,
+      "foot_up": 0.9999983797478049,
+      "load_N": 200.70530432096925,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.14009056835693023,
+          "residual_m": -0.009761312800083743,
+          "bracket_m": 0.0112147136575519
+        },
+        {
+          "edge_dx": -0.15839062022152017,
+          "residual_m": -0.3082425013785337,
+          "bracket_m": 0.006488820994726438
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp_s": 21.0400000000001,
+      "after_end_s": 0.3000000000001002,
+      "foot_up": 0.9999980609567038,
+      "load_N": 193.65934005100655,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.13973576336951243,
+          "residual_m": -0.010116117787500656,
+          "bracket_m": 0.011115024808193145
+        },
+        {
+          "edge_dx": -0.15890798634286085,
+          "residual_m": -0.3087598674998744,
+          "bracket_m": 0.005924695717395389
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp_s": 21.120000000000083,
+      "after_end_s": 0.38000000000008427,
+      "foot_up": 0.9999990209203141,
+      "load_N": 185.18866535662914,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.13953714989177612,
+          "residual_m": -0.010314731265236965,
+          "bracket_m": 0.01111971398096614
+        },
+        {
+          "edge_dx": -0.15994740653889217,
+          "residual_m": -0.3097992876959057,
+          "bracket_m": 0.007741293625682016
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp_s": 21.200000000000067,
+      "after_end_s": 0.46000000000006835,
+      "foot_up": 0.9999990854737836,
+      "load_N": 175.97024640599062,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.1394184261845579,
+          "residual_m": -0.01043345497245518,
+          "bracket_m": 0.011659389135775801
+        }
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp_s": 21.28000000000005,
+      "after_end_s": 0.5400000000000524,
+      "foot_up": 0.9999982237746047,
+      "load_N": 162.57785039532777,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.14008957927885657,
+          "residual_m": -0.00976230187815652,
+          "bracket_m": 0.005534632553393596
+        },
+        {
+          "edge_dx": -0.1608111811944264,
+          "residual_m": -0.3106630623514399,
+          "bracket_m": 0.008560193497663252
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.399999999999828,
+      "after_end_s": 0.05999999999982819,
+      "foot_up": 0.9876486731107117,
+      "load_N": 424.56226040664205,
+      "both_contact": false,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.1975748979148202,
+          "residual_m": 0.04775367018302923,
+          "bracket_m": 0.011378224750024974
+        },
+        {
+          "edge_dx": -0.10092182628056623,
+          "residual_m": -0.2507430540123572,
+          "bracket_m": 0.006340645194780035
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.479999999999812,
+      "after_end_s": 0.13999999999981227,
+      "foot_up": 0.998214119747239,
+      "load_N": 412.395184813828,
+      "both_contact": false,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.19594994945665611,
+          "residual_m": 0.04612872172486515,
+          "bracket_m": 0.011119957102832537
+        },
+        {
+          "edge_dx": -0.10320244637632214,
+          "residual_m": -0.2530236741081131,
+          "bracket_m": 0.007168867374885304
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.559999999999796,
+      "after_end_s": 0.21999999999979636,
+      "foot_up": 0.9970234300235753,
+      "load_N": 232.84471225381384,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.19391905575143742,
+          "residual_m": 0.04409782801964646,
+          "bracket_m": 0.0111132250248928
+        },
+        {
+          "edge_dx": -0.1053265432596815,
+          "residual_m": -0.25514777099147246,
+          "bracket_m": 0.007714280170161827
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.63999999999978,
+      "after_end_s": 0.29999999999978044,
+      "foot_up": 0.9961992108539399,
+      "load_N": 142.68137743947207,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.19295965205199916,
+          "residual_m": 0.0431384243202082,
+          "bracket_m": 0.011053326972759195
+        },
+        {
+          "edge_dx": -0.10662031836572794,
+          "residual_m": -0.2564415460975189,
+          "bracket_m": 0.0077318221350439935
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.719999999999764,
+      "after_end_s": 0.3799999999997645,
+      "foot_up": 0.9961524506787178,
+      "load_N": 127.78223046074348,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.19115416227126225,
+          "residual_m": 0.04133293453947129,
+          "bracket_m": 0.01094583955408121
+        },
+        {
+          "edge_dx": -0.10871737015463889,
+          "residual_m": -0.25853859788642986,
+          "bracket_m": 0.008327334041998634
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.79999999999975,
+      "after_end_s": 0.4599999999997486,
+      "foot_up": 0.9868825488668965,
+      "load_N": 234.8658195567611,
+      "both_contact": true,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.18454837964231618,
+          "residual_m": 0.03472715191052522,
+          "bracket_m": 0.01090612679234815
+        }
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp_s": 22.879999999999733,
+      "after_end_s": 0.5399999999997327,
+      "foot_up": 0.9965260152125835,
+      "load_N": 59.602370627254885,
+      "both_contact": true,
+      "valid_measurement": true,
+      "candidates": [
+        {
+          "edge_dx": 0.17241146508542027,
+          "residual_m": 0.022590237353629306,
+          "bracket_m": 0.01072003619705811
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 23.99999999999951,
+      "after_end_s": 0.05999999999950845,
+      "foot_up": 0.9579582412951675,
+      "load_N": 333.3379475680893,
+      "both_contact": true,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.21528094153316246,
+          "residual_m": 0.06538640256808304,
+          "bracket_m": 0.011344655199333203
+        },
+        {
+          "edge_dx": -0.08302498075531872,
+          "residual_m": -0.23291951972039815,
+          "bracket_m": 0.006056791265566609
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 24.079999999999494,
+      "after_end_s": 0.13999999999949253,
+      "foot_up": 0.9676497757835666,
+      "load_N": 357.8159995635566,
+      "both_contact": false,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.21127728198180673,
+          "residual_m": 0.061382743016727304,
+          "bracket_m": 0.011080023708246171
+        },
+        {
+          "edge_dx": -0.08786616272081549,
+          "residual_m": -0.23776070168589492,
+          "bracket_m": 0.007226150713680851
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 24.159999999999478,
+      "after_end_s": 0.21999999999947661,
+      "foot_up": 0.9693975011604717,
+      "load_N": 355.9754994950486,
+      "both_contact": false,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.20958704847655607,
+          "residual_m": 0.059692509511476644,
+          "bracket_m": 0.010916466969422124
+        },
+        {
+          "edge_dx": -0.09111926126107939,
+          "residual_m": -0.24101380022615881,
+          "bracket_m": 0.0066483516481990485
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 24.239999999999462,
+      "after_end_s": 0.2999999999994607,
+      "foot_up": 0.9763343649498615,
+      "load_N": 349.107027771669,
+      "both_contact": true,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.20920805008237497,
+          "residual_m": 0.05931351111729555,
+          "bracket_m": 0.010610569287308583
+        },
+        {
+          "edge_dx": -0.09079536555579448,
+          "residual_m": -0.2406899045208739,
+          "bracket_m": 0.00848334454175914
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 24.319999999999446,
+      "after_end_s": 0.3799999999994448,
+      "foot_up": 0.9680970155511167,
+      "load_N": 75.13538727276375,
+      "both_contact": false,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.21591932825714277,
+          "residual_m": 0.06602478929206335,
+          "bracket_m": 0.010751966998320359
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 24.39999999999943,
+      "after_end_s": 0.45999999999942887,
+      "foot_up": 0.8692807436418687,
+      "load_N": 293.7142475618223,
+      "both_contact": false,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.22170322327035485,
+          "residual_m": 0.07180868430527543,
+          "bracket_m": 0.010488846902101452
+        }
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp_s": 24.479999999999414,
+      "after_end_s": 0.539999999999413,
+      "foot_up": 0.8608501016563661,
+      "load_N": 195.72925305251817,
+      "both_contact": false,
+      "valid_measurement": false,
+      "candidates": [
+        {
+          "edge_dx": 0.2234342451055813,
+          "residual_m": 0.07353970614050187,
+          "bracket_m": 0.01036957360776146
+        },
+        {
+          "edge_dx": -0.01104159555675821,
+          "residual_m": -0.16093613452183764,
+          "bracket_m": 0.010432264272497889
+        }
+      ]
+    },
+    {
+      "event": 16,
+      "timestamp_s": 25.59999999999919,
+      "after_end_s": 0.0599999999991887,
+      "foot_up": 0.9054865288213274,
+      "load_N": 275.4045607756304,
+      "both_contact": true,
+      "valid_measurement": false,
+      "candidates": []
+    },
+    {
+      "event": 16,
+      "timestamp_s": 25.679999999999175,
+      "after_end_s": 0.1399999999991728,
+      "foot_up": 0.9083551551715245,
+      "load_N": 202.94856184823627,
+      "both_contact": true,
+      "valid_measurement": false,
+      "candidates": []
+    },
+    {
+      "event": 16,
+      "timestamp_s": 25.75999999999916,
+      "after_end_s": 0.21999999999915687,
+      "foot_up": 0.810388119252598,
+      "load_N": 98.9420840173738,
+      "both_contact": true,
+      "valid_measurement": false,
+      "candidates": []
+    }
+  ]
+}

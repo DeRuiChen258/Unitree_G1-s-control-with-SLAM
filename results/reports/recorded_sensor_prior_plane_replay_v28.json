@@ -1,0 +1,30 @@
+{
+  "scope": "Offline recorded sensor-map regression; no physical motion acceptance",
+  "recorded_map_time_s": 19.5,
+  "new_camera_confirmed_goals": [
+    {
+      "goal": [
+        4.214999999999983,
+        -0.085,
+        1.3500901514066292
+      ],
+      "geometry": {
+        "reason": "OBSERVED_TERRAIN_GEOMETRY",
+        "front_case_x_m": 4.064999999999986,
+        "back_case_x_m": 4.36499999999998,
+        "centre_case_x_m": 4.214999999999983,
+        "observed_height_case_m": 1.3540942668914795,
+        "case_lane_y_m": -0.085,
+        "edge_bracket_width_m": [
+          0.049999999999998934,
+          0.08999999999999808
+        ],
+        "position_formula": "(front + back) / 2",
+        "current_prior_plane_observed": true,
+        "target_owner": "ORIGINAL_WBC_ACTION_FUNCTION",
+        "vision_supplies": "GEOMETRY_ONLY"
+      }
+    }
+  ],
+  "unknown_gap_unit_test": "Separate test requires unknown intervals remain rejected"
+}

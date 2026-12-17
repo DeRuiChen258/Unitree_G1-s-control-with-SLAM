@@ -1,0 +1,13 @@
+{
+  "scope": "Run every unit case in separate framework groups; normal Python shutdown.",
+  "group": "warp",
+  "modules": [
+    "test_hiking_official_depth"
+  ],
+  "tests": 1,
+  "skipped": 0,
+  "failures": [],
+  "errors": [],
+  "assertions_pass": true,
+  "process_exit_must_be_verified_separately": true
+}

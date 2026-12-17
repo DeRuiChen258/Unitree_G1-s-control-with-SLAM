@@ -1,0 +1,8 @@
+{
+  "scope": "After physical exit compare launch snapshot with final files",
+  "changed_files": [
+    "tests/test_vision_frame_boundary.py"
+  ],
+  "runtime_sources_and_binaries_match": true,
+  "note": "One __new__ unit fixture was corrected after the physically failed episode exited. No live code or binary changed during that episode."
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Read-only source command sampling coverage; not new physical braking or training evidence",
+  "saved_parameters": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Action/Unitree_rl/logs/rsl_rl/unitree_g1_fast_walk_10k/2026-11-21_14-34-27_fast_walk_10k/params/env.yaml",
+  "sha256": "6bebeb98ad0af24ad931399bdbc4391fb144a5ac05b6917af58289a9aa4fbca0",
+  "matches_export_parameter_sha256": true,
+  "rel_standing_envs": 0.0,
+  "initial_forward_command_mps": [
+    0.35,
+    0.75
+  ],
+  "limit_forward_command_mps": [
+    0.55,
+    1.25
+  ],
+  "curriculum_ramp_control_steps": 76800,
+  "inference": "Sustained zero-speed standing was outside sampled commands. Fast0 cannot be assumed validated. Native braking or separately tested stop-capable reference/fine-tuning remain alternatives.",
+  "original_files_modified": false
+}

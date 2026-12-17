@@ -1,0 +1,131 @@
+{
+  "task": "task04",
+  "seed": 601,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/scenes/terrain_v152/random_steps_601/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "terrain_step_0",
+      "center": [
+        1.0392305639305848,
+        0.0,
+        0.04765821506517243
+      ],
+      "size": [
+        0.4308224159486666,
+        1.3008304823746435,
+        0.09331643013034485
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_step_1",
+      "center": [
+        1.456712837599757,
+        0.0,
+        0.08632245728039414
+      ],
+      "size": [
+        0.4041421313896774,
+        1.3008304823746435,
+        0.17064491456078829
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_step_2",
+      "center": [
+        1.881869120920899,
+        0.0,
+        0.11738167301777047
+      ],
+      "size": [
+        0.44617043525260713,
+        1.3008304823746435,
+        0.23276334603554094
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_step_3",
+      "center": [
+        2.333909470006745,
+        0.0,
+        0.08828625476332785
+      ],
+      "size": [
+        0.45791026291908477,
+        1.3008304823746435,
+        0.1745725095266557
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_step_4",
+      "center": [
+        2.7567608438178324,
+        0.0,
+        0.059190836508885236
+      ],
+      "size": [
+        0.3877924847030906,
+        1.3008304823746435,
+        0.11638167301777047
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_step_5",
+      "center": [
+        3.1443473079322057,
+        0.0,
+        0.03009541825444262
+      ],
+      "size": [
+        0.3873804435256552,
+        1.3008304823746435,
+        0.058190836508885235
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        4.188037529695033,
+        0.11534722117338694,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": "random_steps",
+  "target_initial_position": null,
+  "goal_marker_position": [
+    4.188037529695033,
+    0.11534722117338694,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

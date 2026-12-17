@@ -1,0 +1,24 @@
+{
+  "scope": "Confirmed inference configuration mismatch; physical causal retest pending",
+  "factory_normalizers": {},
+  "published_normalizers": {
+    "policy": {
+      "class_name": "EmpiricalNormalization"
+    },
+    "critic": {
+      "class_name": "EmpiricalNormalization"
+    }
+  },
+  "checkpoint_iteration": 57000,
+  "normalization_samples": 2801762304.0,
+  "policy": {
+    "dimensions": 5376,
+    "loaded_statistics": true,
+    "normalizes_published_mean_to_zero": true
+  },
+  "critic": {
+    "dimensions": 5400,
+    "loaded_statistics": true,
+    "normalizes_published_mean_to_zero": true
+  }
+}

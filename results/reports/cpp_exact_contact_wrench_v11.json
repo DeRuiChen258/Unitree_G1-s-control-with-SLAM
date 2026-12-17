@@ -1,0 +1,18 @@
+{
+  "scope": "Optional exact total centroidal moment rate alongside exact per-foot resultants",
+  "files_sha256": {
+    "src/control.cpp": "4ad36988eb902b451498b0d2a33244bf8c51cff26fd454ab6c00c2939723ca87",
+    "include/visual/control.hpp": "71b997106c342d8816b453e3377bb4188c1042d6720eddf962c1054f9da3047f",
+    "bindings/control_module.cpp": "634975d0b8160739a81328f3b1894b4b009844b6f0b03b65f3dc9151d213aee5"
+  },
+  "review": [
+    "New final bool defaults false, preserving other callers",
+    "Add exactly three rows only when enabled; coefficient blocks are cross(point-currentCoM)/mass on the same WBC point forces",
+    "Reference units remain angular momentum rate per mass m^2/s^2, matching native MPC and logged realized forces",
+    "Existing force tracking, contact geometry/friction/dynamics/joint/actuator/separation constraints retained",
+    "Failure row_groups match exact force/centroidal-moment insertion order before actuator rows",
+    "No new raw model accesses or external handles; matrix/vector ownership and failure-only capture unchanged"
+  ],
+  "unresolved_findings": [],
+  "validation": "Both builds actual exit0; full180 PASS, source9 ASan/UBSan PASS, source fusion/barrier path1 ASan/UBSan PASS, privilege PASS. Actual ten-riser v11 in progress."
+}

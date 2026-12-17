@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "scope": "Current CAD rank gate on optional full-task momentum objective; not mission acceptance",
+  "finding": "v81 globally imposing1e6 moment weight destabilized the validated full-patch start:0.975s MPC failure,0steps/tilt.2667rad, all raw physics/integrity evidence retained. Offline sensitivity had not predicted full-episode stability.",
+  "change": "For terrain task only, enable new moment objective on actual point/edge support (current WBC CAD Jacobian rank<6); preserve old full-patch objectives exactly. Optional defaultfalse gate and zero-weight default retain general API behavior. Log effective appliedweight and complete foot/torso references for exact future replay.",
+  "review": [
+    "Gate derives only current active own-CAD contact rank, no phase/timer/GT/future support inference. Actual point/edge force/geometry constraints unchanged.",
+    "Source access qualification version8 preserves all21 raw own-model private access line hashes; no new simulator API.",
+    "Zero force unsupported foot still excluded; loaded-flat transfer criteria retained.",
+    "Full-patch gated solve matches old objective even with nonzero optional target; point/edge gated solve matches explicit enabled path. No rank bypass or support-area inflation."
+  ],
+  "validation": {
+    "full_tests": "145 PASS logs/test_rank_gated_moment_all_v82.log",
+    "sanitizer": "85 PASS logs/test_sanitize_rank_gated_moment_v82.log",
+    "default_compatibility": "24solves/max1.9394e-15 native_material_wrench_default_compatibility_v9.json",
+    "privilege": "qualifiedPASS/raw21/unreviewed0 privilege_rank_gated_momentum_v18.json",
+    "physical": "Pending v82"
+  },
+  "sha256": {
+    "src/control.cpp": "69901a9323d3e36b45cb2d91885e6f5a39b36c847cc4f3897c72b39a0acbe5d2",
+    "include/visual/control.hpp": "36a3ea65df361792c7afe04207b4a12e2510157d3dab633b28cb696d4aac88f3",
+    "bindings/control_module.cpp": "35440f789c9cac544524f41eed601f7ab726fa9e7400f36f4c3d03718fdd124e",
+    "python/visual_runtime/fusion.py": "8a8c87573e4fa9e23a7655ed19281417662bfaec928303960b80cebbb7a8a53b",
+    "tests/test_material_kinematics.py": "bfcd3e6be47a7307f1572521d89e7f65ed93ab54d7e09c2eed1d2a70b74aa79d"
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "asset": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Action/Unitree_rl/assets/unitree_model/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
+  "sha256": "cfed730bb043c42708260f25bf3bdf49ac80deed5d5a49384721b8e01059a96e",
+  "meters_per_unit": 1.0,
+  "up_axis": "Z",
+  "bodies": [
+    {
+      "path": "/g1_29dof_rev_1_0/pelvis",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_hip_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_hip_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_hip_yaw_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_knee_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_ankle_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_hip_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_hip_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_hip_yaw_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_knee_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_ankle_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/waist_yaw_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/waist_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/torso_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_shoulder_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_shoulder_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_shoulder_yaw_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_elbow_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_wrist_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_wrist_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_wrist_yaw_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_shoulder_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_shoulder_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_shoulder_yaw_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_elbow_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_wrist_roll_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_wrist_pitch_link",
+      "kinematic": false
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_wrist_yaw_link",
+      "kinematic": false
+    }
+  ],
+  "colliders": [],
+  "joints": [
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_hip_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -144.9984130859375,
+      "upper": 165.00038146972656
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_hip_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -30.00006675720215,
+      "upper": 170.00228881835938
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_hip_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -157.99884033203125,
+      "upper": 157.99884033203125
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_knee_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -5.000030517578125,
+      "upper": 165.00038146972656
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_ankle_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -50.00030517578125,
+      "upper": 30.00006675720215
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_ankle_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -15.000033378601074,
+      "upper": 15.000033378601074
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_hip_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -144.9984130859375,
+      "upper": 165.00038146972656
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_hip_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -170.00228881835938,
+      "upper": 30.00006675720215
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_hip_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -157.99884033203125,
+      "upper": 157.99884033203125
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_knee_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -5.000030517578125,
+      "upper": 165.00038146972656
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_ankle_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -50.00030517578125,
+      "upper": 30.00006675720215
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_ankle_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -15.000033378601074,
+      "upper": 15.000033378601074
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/waist_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -150.00035095214844,
+      "upper": 150.00035095214844
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/waist_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -29.79380226135254,
+      "upper": 29.79380226135254
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/waist_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -29.79380226135254,
+      "upper": 29.79380226135254
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_shoulder_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -176.99810791015625,
+      "upper": 153.0026397705078
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_shoulder_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -90.99715423583984,
+      "upper": 129.00143432617188
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_shoulder_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -150.00035095214844,
+      "upper": 150.00035095214844
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_elbow_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -60.0001335144043,
+      "upper": 120.0002670288086
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_wrist_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -112.99999237060547,
+      "upper": 112.99999237060547
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_wrist_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -92.5,
+      "upper": 92.5
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/left_wrist_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -92.5,
+      "upper": 92.5
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_shoulder_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -176.99810791015625,
+      "upper": 153.0026397705078
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_shoulder_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -129.00143432617188,
+      "upper": 90.99715423583984
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_shoulder_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -150.00035095214844,
+      "upper": 150.00035095214844
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_elbow_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -60.0001335144043,
+      "upper": 120.0002670288086
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_wrist_roll_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -112.99999237060547,
+      "upper": 112.99999237060547
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_wrist_pitch_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -92.5,
+      "upper": 92.5
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/joints/right_wrist_yaw_joint",
+      "type": "PhysicsRevoluteJoint",
+      "lower": -92.5,
+      "upper": 92.5
+    }
+  ],
+  "mass": [
+    {
+      "path": "/g1_29dof_rev_1_0/pelvis",
+      "mass": 3.813999891281128,
+      "inertia": "(0.0105548855, 0.009314782, 0.007918497)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_hip_pitch_link",
+      "mass": 1.350000023841858,
+      "inertia": "(0.0018151652, 0.0015342169, 0.0011621179)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_hip_roll_link",
+      "mass": 1.5199999809265137,
+      "inertia": "(0.0025498595, 0.002411692, 0.0014875485)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_hip_yaw_link",
+      "mass": 1.7020000219345093,
+      "inertia": "(0.007175749, 0.0077616577, 0.0016013937)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_knee_link",
+      "mass": 1.9320000410079956,
+      "inertia": "(0.011277774, 0.011380441, 0.0014645847)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_ankle_pitch_link",
+      "mass": 0.07400000095367432,
+      "inertia": "(0.0000069194975, 0.0000189, 0.000014080503)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+      "mass": 0.6079999804496765,
+      "inertia": "(0.00021762145, 0.0016160998, 0.0016721787)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_hip_pitch_link",
+      "mass": 1.350000023841858,
+      "inertia": "(0.0018151652, 0.0015342169, 0.0011621179)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_hip_roll_link",
+      "mass": 1.5199999809265137,
+      "inertia": "(0.0025498595, 0.002411692, 0.0014875485)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_hip_yaw_link",
+      "mass": 1.7020000219345093,
+      "inertia": "(0.007175749, 0.0077616577, 0.0016013937)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_knee_link",
+      "mass": 1.9320000410079956,
+      "inertia": "(0.01137395, 0.01128433, 0.0014645213)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_ankle_pitch_link",
+      "mass": 0.07400000095367432,
+      "inertia": "(0.0000069194975, 0.0000189, 0.000014080503)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+      "mass": 0.6079999804496765,
+      "inertia": "(0.00021762145, 0.0016160998, 0.0016721787)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/waist_yaw_link",
+      "mass": 0.21400000154972076,
+      "inertia": "(0.00010771442, 0.000102205035, 0.00016353058)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/waist_roll_link",
+      "mass": 0.0860000029206276,
+      "inertia": "(0.000007079, 0.000006339, 0.000008245)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/torso_link",
+      "mass": 7.816999912261963,
+      "inertia": "(0.12179522, 0.10977251, 0.027373321)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_shoulder_pitch_link",
+      "mass": 0.7179999947547913,
+      "inertia": "(0.0004328424, 0.00046586368, 0.0004063939)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_shoulder_roll_link",
+      "mass": 0.6430000066757202,
+      "inertia": "(0.0006180114, 0.0006913112, 0.00038897747)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_shoulder_yaw_link",
+      "mass": 0.734000027179718,
+      "inertia": "(0.001032166, 0.0010618734, 0.00040066076)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_elbow_link",
+      "mass": 0.6000000238418579,
+      "inertia": "(0.00025935346, 0.00044303498, 0.00042161156)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_wrist_roll_link",
+      "mass": 0.08544497936964035,
+      "inertia": "(0.000049664584, 0.00003577985, 0.00005482107)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_wrist_pitch_link",
+      "mass": 0.48404955863952637,
+      "inertia": "(0.00016464795, 0.00043035296, 0.00042987312)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/left_wrist_yaw_link",
+      "mass": 0.2545764744281769,
+      "inertia": "(0.00014756636, 0.0006461126, 0.0005599933)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_shoulder_pitch_link",
+      "mass": 0.7179999947547913,
+      "inertia": "(0.0004328424, 0.00046586368, 0.0004063939)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_shoulder_roll_link",
+      "mass": 0.6430000066757202,
+      "inertia": "(0.0006180114, 0.0006913112, 0.00038897747)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_shoulder_yaw_link",
+      "mass": 0.734000027179718,
+      "inertia": "(0.001032166, 0.0010618734, 0.00040066076)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_elbow_link",
+      "mass": 0.6000000238418579,
+      "inertia": "(0.00025935346, 0.00044303498, 0.00042161156)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_wrist_roll_link",
+      "mass": 0.08544497936964035,
+      "inertia": "(0.000049664584, 0.00003577985, 0.00005482107)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_wrist_pitch_link",
+      "mass": 0.48404955863952637,
+      "inertia": "(0.00016464795, 0.00043035296, 0.00042987312)"
+    },
+    {
+      "path": "/g1_29dof_rev_1_0/right_wrist_yaw_link",
+      "mass": 0.2545764744281769,
+      "inertia": "(0.00014756636, 0.0006461126, 0.0005599933)"
+    }
+  ],
+  "status": "PARTIAL",
+  "scope": "Offline schema inventory only",
+  "unverified": [
+    "visual/collider geometric alignment",
+    "runtime collision filters and all self-collision pairs",
+    "initial penetrations",
+    "continuous collision and contact offset tolerances",
+    "physical grasp",
+    "full-body constraints"
+  ]
+}

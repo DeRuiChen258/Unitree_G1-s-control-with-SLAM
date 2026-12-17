@@ -1,0 +1,45 @@
+{
+  "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+  "trim_by_descent_ordinal_m": {
+    "3": [
+      0.015271935129280934,
+      -0.03535149173708828
+    ]
+  },
+  "fresh_descent_geometry": true,
+  "trial": "v99 third residual after fresh geometry; later treads also measured afresh",
+  "measurement_v98_third": {
+    "run": "descent_progressive_v98",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.10548502430253015,
+          -0.010223420631692263
+        ],
+        "residual_m": [
+          0.015271935129280934,
+          -0.03535149173708828
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.015271935129280934,
+            -0.03535149173708828
+          ]
+        ],
+        "required_m": [
+          0.12075695943181108,
+          -0.04557491236878054
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "9680f2116c49992a34f00fb767d378f2c1f705260367791db7991ee9721df313",
+      "control.json": "64e4827e9afd9c9442d891439d0fc4e64699c97c296a705661cdd55309739ca1",
+      "vision/trace.json": "d063e16edc5fd2eaff1453fb668ba7a0569ef1198eb78861bd86f5b343a283e2",
+      "source_case_profile.json": "d9a01925e9d3337c69a4ba2be924145611501cef1ab6bd728166526a4eff7fba"
+    }
+  }
+}

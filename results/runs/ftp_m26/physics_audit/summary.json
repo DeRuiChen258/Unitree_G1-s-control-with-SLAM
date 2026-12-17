@@ -1,0 +1,235 @@
+{
+  "steps": 44411,
+  "maximum_penetration_m": 0.0004420364275574684,
+  "maximum_unallowed_penetration_m": 2.984973616548814e-05,
+  "unallowed_contact_steps": 6,
+  "maximum_contacts": 559,
+  "contact_capacity_hit": false,
+  "pairs": {
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collision_1": {
+      "samples": 38979,
+      "max_penetration": 0.00018726568669080734,
+      "max_force": 718.1414794921875,
+      "allowed": true,
+      "allowed_contact_samples": 38979,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collision_0": {
+      "samples": 40008,
+      "max_penetration": 0.00019764062017202377,
+      "max_force": 806.8892822265625,
+      "allowed": true,
+      "allowed_contact_samples": 40008,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collision_0": {
+      "samples": 36653,
+      "max_penetration": 0.00015239138156175613,
+      "max_force": 437.7934265136719,
+      "allowed": true,
+      "allowed_contact_samples": 36653,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collision_1": {
+      "samples": 37638,
+      "max_penetration": 0.00013532163575291634,
+      "max_force": 426.6559143066406,
+      "allowed": true,
+      "allowed_contact_samples": 37638,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collision_3": {
+      "samples": 36794,
+      "max_penetration": 0.00040155043825507164,
+      "max_force": 250.39120483398438,
+      "allowed": true,
+      "allowed_contact_samples": 36794,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collision_2": {
+      "samples": 39627,
+      "max_penetration": 0.0004420364275574684,
+      "max_force": 350.7406921386719,
+      "allowed": true,
+      "allowed_contact_samples": 39627,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collision_2": {
+      "samples": 33978,
+      "max_penetration": 0.0001989053562283516,
+      "max_force": 256.9544677734375,
+      "allowed": true,
+      "allowed_contact_samples": 33978,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collision_3": {
+      "samples": 36771,
+      "max_penetration": 0.00017108116298913956,
+      "max_force": 187.5946807861328,
+      "allowed": true,
+      "allowed_contact_samples": 36771,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/PlatformTable/Collision | /World/VisualMission/TargetObject/Base": {
+      "samples": 151074,
+      "max_penetration": 0.00018554925918579102,
+      "max_force": 25.632234573364258,
+      "allowed": true,
+      "allowed_contact_samples": 151074,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall18 | /World/envs/env_0/Robot/right_index_force_sensor_1/collision_0": {
+      "samples": 342,
+      "max_penetration": 6.321929049590835e-06,
+      "max_force": 5.189103603363037,
+      "allowed": true,
+      "allowed_contact_samples": 342,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall19 | /World/envs/env_0/Robot/right_index_force_sensor_1/collision_0": {
+      "samples": 324,
+      "max_penetration": 6.378887519531418e-06,
+      "max_force": 5.187839508056641,
+      "allowed": true,
+      "allowed_contact_samples": 324,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall10 | /World/envs/env_0/Robot/right_thumb_force_sensor_3/collision_0": {
+      "samples": 7570,
+      "max_penetration": 9.509691153652966e-05,
+      "max_force": 9.651634216308594,
+      "allowed": true,
+      "allowed_contact_samples": 7570,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall11 | /World/envs/env_0/Robot/right_thumb_force_sensor_3/collision_0": {
+      "samples": 7050,
+      "max_penetration": 9.546645742375404e-05,
+      "max_force": 9.672127723693848,
+      "allowed": true,
+      "allowed_contact_samples": 7050,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall21 | /World/envs/env_0/Robot/right_little_2/collision_0": {
+      "samples": 7141,
+      "max_penetration": 1.8517674106988125e-05,
+      "max_force": 36.498409271240234,
+      "allowed": true,
+      "allowed_contact_samples": 7141,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall20 | /World/envs/env_0/Robot/right_little_2/collision_0": {
+      "samples": 119,
+      "max_penetration": 1.7606864275876433e-05,
+      "max_force": 14.530122756958008,
+      "allowed": true,
+      "allowed_contact_samples": 119,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall21 | /World/envs/env_0/Robot/right_middle_2/collision_0": {
+      "samples": 11576,
+      "max_penetration": 0.00015678736963309348,
+      "max_force": 23.790813446044922,
+      "allowed": true,
+      "allowed_contact_samples": 11576,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall22 | /World/envs/env_0/Robot/right_middle_2/collision_0": {
+      "samples": 11648,
+      "max_penetration": 0.00016342985327355564,
+      "max_force": 21.998367309570312,
+      "allowed": true,
+      "allowed_contact_samples": 11648,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall21 | /World/envs/env_0/Robot/right_ring_2/collision_0": {
+      "samples": 9448,
+      "max_penetration": 1.8265707694808953e-05,
+      "max_force": 13.475419044494629,
+      "allowed": true,
+      "allowed_contact_samples": 9448,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall22 | /World/envs/env_0/Robot/right_ring_2/collision_0": {
+      "samples": 13785,
+      "max_penetration": 1.8261456716572866e-05,
+      "max_force": 13.47560977935791,
+      "allowed": true,
+      "allowed_contact_samples": 13785,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall22 | /World/envs/env_0/Robot/right_little_2/collision_0": {
+      "samples": 6841,
+      "max_penetration": 1.8732427633949555e-05,
+      "max_force": 36.50021743774414,
+      "allowed": true,
+      "allowed_contact_samples": 6841,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall21 | /World/envs/env_0/Robot/right_index_2/collision_0": {
+      "samples": 9362,
+      "max_penetration": 1.8443450244376436e-05,
+      "max_force": 30.62827491760254,
+      "allowed": true,
+      "allowed_contact_samples": 9362,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Wall22 | /World/envs/env_0/Robot/right_index_2/collision_0": {
+      "samples": 9256,
+      "max_penetration": 1.843925565481186e-05,
+      "max_force": 30.629348754882812,
+      "allowed": true,
+      "allowed_contact_samples": 9256,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/TargetObject/Base | /World/envs/env_0/Robot/left_middle_1/collision_0": {
+      "samples": 6,
+      "max_penetration": 2.984973616548814e-05,
+      "max_force": 35.52392578125,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 6,
+      "ever_disallowed": true
+    },
+    "/World/VisualMission/TargetObject/Base | /World/envs/env_0/Robot/left_base_link/collision_0": {
+      "samples": 2099,
+      "max_penetration": 1.12515663204249e-05,
+      "max_force": 10.703600883483887,
+      "allowed": true,
+      "allowed_contact_samples": 2099,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    }
+  },
+  "loaded_allowed_contact_slip_mps": {
+    "samples": 287032,
+    "mean": 4.0048307020819155e-05,
+    "max": 0.04854292034982062
+  },
+  "scope": "Actual contact reports, not full swept-volume/tunneling proof",
+  "audit_geometry_version": 2,
+  "omit_separated_zero_wrench": true,
+  "contact_policy_version": 2
+}

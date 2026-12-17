@@ -1,0 +1,50 @@
+{
+  "scope": "Current single measured side + same-tread earlier bilateral width; no hidden side pixels invented",
+  "timestamp_s": 33.59999999999874,
+  "prior_section": {
+    "timestamp_s": 33.359999999998614,
+    "reference_case_x_m": 6.7894134640897175,
+    "measured_x_interval_m": [
+      6.6785595658748855,
+      6.928548750221622
+    ],
+    "height_case_m": 0.1939603500068188,
+    "left_case_y_m": 0.8779547566928452,
+    "right_case_y_m": -0.9269420799239114,
+    "centre_case_y_m": -0.024493661615533124,
+    "width_m": 1.8048968366167566,
+    "uncertainty_m": 0.007327357460019094,
+    "camera_id": 1,
+    "support_pixels": 68
+  },
+  "prior_age_s": 0.24000000000012278,
+  "foot_case_m": [
+    6.7894134640897175,
+    -0.05905832647396041,
+    0.19696284150411653
+  ],
+  "lines": [
+    {
+      "current_side_y_m": -0.9318503558940674,
+      "midline_from_current_side_and_same_tread_width_m": -0.029401937585689097,
+      "residual_y_m": -0.0553436111117287,
+      "edge": {
+        "timestamp_s": 33.59999999999874,
+        "endpoint_a_m": [
+          6.672844600482496,
+          -0.9318270241186631,
+          0.19565726816654205
+        ],
+        "endpoint_b_m": [
+          6.9424563523260066,
+          -0.9318809881073793,
+          0.19565726816654205
+        ],
+        "lower_height_m": 0.049495335668325424,
+        "position_bracket_m": 0.014281810734490911,
+        "support_pixels": 52,
+        "camera_id": 1
+      }
+    }
+  ]
+}

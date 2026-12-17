@@ -1,0 +1,174 @@
+{
+  "scope": "Acquisition-time replay of recorded visual/encoder landing measurements.\n\nNo evaluator/scene/physical truth is read. This validates geometry and bias\nupdates on an existing trajectory; it does not simulate a changed trajectory\nor claim that the changed references would land successfully.\n",
+  "source_run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/per_foot_dynamic_visual_landing_source_course_seed702_v39",
+  "paired_camera_encoder_frames": 313,
+  "unpaired_frames": 0,
+  "initial_offset_m": 0.0525937430222323,
+  "final_offset_m": 0.10562508037853768,
+  "revisions": 3,
+  "final_offsets_by_side_m": [
+    0.09870388969537758,
+    0.10562508037853768
+  ],
+  "measurements": [
+    {
+      "timestamp": 20.800000000000146,
+      "observation_timestamp_s": 20.800000000000146,
+      "source_event_index": 13,
+      "component": "visual_dynamic_landing_bias",
+      "side": 1,
+      "measurement": {
+        "timestamp_s": 20.800000000000146,
+        "foot_case_x_m": 4.217853455514393,
+        "centre_case_x_m": 4.214628528212296,
+        "far_edge_case_x_m": 4.364400480956508,
+        "previously_observed_width_m": 0.2995439054884246,
+        "centre_minus_foot_m": -0.0032249273020967806,
+        "edge_bracket_m": 0.005962543251331224,
+        "camera_id": 1
+      },
+      "samples": 1,
+      "previous_forward_offset_m": 0.0525937430222323,
+      "proposed_forward_offset_m": 0.04936881572013552,
+      "forward_offset_m": 0.04936881572013552,
+      "offset_updated": true,
+      "revision": 1,
+      "forward_offsets_by_side_m": [
+        0.0525937430222323,
+        0.04936881572013552
+      ],
+      "reference_offset_bound_m": 0.1497719527442123,
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 20.88000000000013,
+      "observation_timestamp_s": 20.88000000000013,
+      "source_event_index": 13,
+      "component": "visual_dynamic_landing_bias",
+      "side": 1,
+      "measurement": {
+        "timestamp_s": 20.88000000000013,
+        "foot_case_x_m": 4.217602117615439,
+        "centre_case_x_m": 4.215710755583991,
+        "far_edge_case_x_m": 4.365482708328204,
+        "previously_observed_width_m": 0.2995439054884246,
+        "centre_minus_foot_m": -0.0018913620314471302,
+        "edge_bracket_m": 0.00588454525546207,
+        "camera_id": 1
+      },
+      "samples": 2,
+      "previous_forward_offset_m": 0.04936881572013552,
+      "proposed_forward_offset_m": 0.05003559835546034,
+      "forward_offset_m": 0.04936881572013552,
+      "offset_updated": false,
+      "revision": 1,
+      "forward_offsets_by_side_m": [
+        0.0525937430222323,
+        0.04936881572013552
+      ],
+      "reference_offset_bound_m": 0.1497719527442123,
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 22.399999999999828,
+      "observation_timestamp_s": 22.399999999999828,
+      "source_event_index": 14,
+      "component": "visual_dynamic_landing_bias",
+      "side": 0,
+      "measurement": {
+        "timestamp_s": 22.399999999999828,
+        "foot_case_x_m": 4.4917689102687515,
+        "centre_case_x_m": 4.537879056941897,
+        "far_edge_case_x_m": 4.687599476256002,
+        "previously_observed_width_m": 0.2994408386282119,
+        "centre_minus_foot_m": 0.04611014667314528,
+        "edge_bracket_m": 0.011294590994711695,
+        "camera_id": 1
+      },
+      "samples": 1,
+      "previous_forward_offset_m": 0.0525937430222323,
+      "proposed_forward_offset_m": 0.09870388969537758,
+      "forward_offset_m": 0.09870388969537758,
+      "offset_updated": true,
+      "revision": 2,
+      "forward_offsets_by_side_m": [
+        0.09870388969537758,
+        0.04936881572013552
+      ],
+      "reference_offset_bound_m": 0.14972041931410596,
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 22.479999999999812,
+      "observation_timestamp_s": 22.479999999999812,
+      "source_event_index": 14,
+      "component": "visual_dynamic_landing_bias",
+      "side": 0,
+      "measurement": {
+        "timestamp_s": 22.479999999999812,
+        "foot_case_x_m": 4.491862580608647,
+        "centre_case_x_m": 4.537006715379867,
+        "far_edge_case_x_m": 4.686727134693974,
+        "previously_observed_width_m": 0.2994408386282119,
+        "centre_minus_foot_m": 0.04514413477122048,
+        "edge_bracket_m": 0.011024743906614148,
+        "camera_id": 1
+      },
+      "samples": 2,
+      "previous_forward_offset_m": 0.09870388969537758,
+      "proposed_forward_offset_m": 0.09822088374441518,
+      "forward_offset_m": 0.09870388969537758,
+      "offset_updated": false,
+      "revision": 2,
+      "forward_offsets_by_side_m": [
+        0.09870388969537758,
+        0.04936881572013552
+      ],
+      "reference_offset_bound_m": 0.14972041931410596,
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    },
+    {
+      "timestamp": 24.079999999999494,
+      "observation_timestamp_s": 24.079999999999494,
+      "source_event_index": 15,
+      "component": "visual_dynamic_landing_bias",
+      "side": 1,
+      "measurement": {
+        "timestamp_s": 24.079999999999494,
+        "foot_case_x_m": 4.804150208637795,
+        "centre_case_x_m": 4.860406473296197,
+        "far_edge_case_x_m": 5.010223956789504,
+        "previously_observed_width_m": 0.2996349669866145,
+        "centre_minus_foot_m": 0.056256264658402166,
+        "edge_bracket_m": 0.01115892016400186,
+        "camera_id": 1
+      },
+      "samples": 1,
+      "previous_forward_offset_m": 0.04936881572013552,
+      "proposed_forward_offset_m": 0.10562508037853768,
+      "forward_offset_m": 0.10562508037853768,
+      "offset_updated": true,
+      "revision": 3,
+      "forward_offsets_by_side_m": [
+        0.09870388969537758,
+        0.10562508037853768
+      ],
+      "reference_offset_bound_m": 0.14981748349330726,
+      "vision_role": "MEASURED_GEOMETRIC_LANDING_RESIDUAL",
+      "original_action_clock_changed": false
+    }
+  ],
+  "original_action_or_control_functions_modified": false,
+  "motion_acceptance": false,
+  "timing_scope": "Acquisition-time geometry replay; actual asynchronous runtime latency is validated separately",
+  "source_sha256": {
+    "control.json": "918ac93a6d3c193a4d7691e63e46816c3e6a149c0d7d0e96bf8e5478fd206094",
+    "planning.json": "2b636fb5b995978af609fd9cb66b6954bc269d6aeda417a77b438fdaa0232063",
+    "vision/trace.json": "e60926af0b7bea08596223ca94a0541f000398f862e9089c00bf2194c011fd26",
+    "source_case_profile.json": "27fdf775a299aa31ea65f65bcb14d8f0338b28a6ecdf27854b9bdcc74fcd528b"
+  }
+}

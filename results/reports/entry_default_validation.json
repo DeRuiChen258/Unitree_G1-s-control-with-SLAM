@@ -1,0 +1,114 @@
+{
+  "scope": "Two-step landing center and exact rerun, plus original repeated descent reference audit.",
+  "configuration": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/configs/stair_entry_default.json",
+  "configuration_values": {
+    "crest_x_m": 0.047169099677973086,
+    "continued_x_m": 0.10548502430253015,
+    "right_y_m": -0.010088420631692263,
+    "left_y_m": 0.025220156909390765,
+    "second_trim_xy_m": [
+      -0.010619435975220744,
+      0.005827048126307167
+    ]
+  },
+  "trials": [
+    {
+      "label": "v62 calibration",
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v62",
+      "errors_mm": [
+        [
+          -0.456,
+          2.98
+        ],
+        [
+          0.567,
+          -6.79
+        ]
+      ],
+      "events": [
+        13,
+        14
+      ],
+      "source_events": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "repeated_event_count": 4,
+      "duration_s": 24.095,
+      "failure": "Original case estimated tilt stop",
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "physical_checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "max_penetration_mm": 12.576,
+      "max_tilt_rad": 0.7087795338196986,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v62/body.mp4",
+      "video_sha256": "51ce956c4a125c70b2931bcaceecfc1a6ce6042003d6096f1c3e5558fa3761d1",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v62_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v62_frames/terminal_frames.png",
+      "repeat_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/entry_repeat_v62.json"
+    },
+    {
+      "label": "v65 exact rerun",
+      "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_repeat_v65",
+      "errors_mm": [
+        [
+          -0.456,
+          2.98
+        ],
+        [
+          0.567,
+          -6.79
+        ]
+      ],
+      "events": [
+        13,
+        14
+      ],
+      "source_events": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "repeated_event_count": 4,
+      "duration_s": 24.095,
+      "failure": "Original case estimated tilt stop",
+      "source_frozen": true,
+      "strict_motion_pass": false,
+      "physical_checks": {
+        "source_function_completed": false,
+        "ten_up_surfaces_loaded": true,
+        "nine_down_surfaces_loaded": false,
+        "source_joint_limits": false,
+        "penetration_4mm": false,
+        "tilt_0_7rad": false,
+        "no_forbidden_contacts": false,
+        "no_external_forces": true
+      },
+      "max_penetration_mm": 12.576,
+      "max_tilt_rad": 0.7087795338196986,
+      "video": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_repeat_v65/body.mp4",
+      "video_sha256": "026c3a915b94a3080ab34179ce86f1a0631c7660a021e4d79d4c50d78330c20a",
+      "process_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_repeat_v65_frames/process_frames.png",
+      "terminal_png": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_repeat_v65_frames/terminal_frames.png",
+      "repeat_report": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/reports/entry_repeat_v65.json"
+    }
+  ],
+  "full_descent_completed": false,
+  "strict_physics_accepted": false
+}

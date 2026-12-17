@@ -1,0 +1,61 @@
+{
+  "scope": "Independent relative owned-robot FK across five poses, all eight waist sign choices; separate MuJoCo versions in separate processes",
+  "ranked_candidates": [
+    [
+      "[-1, -1, -1]",
+      {
+        "position_max_m": 0.0016980943483749338,
+        "rotation_matrix_max_error": 1.8894206825806797e-15
+      }
+    ],
+    [
+      "[-1, -1, 1]",
+      {
+        "position_max_m": 0.014298449934402968,
+        "rotation_matrix_max_error": 0.1258761346719564
+      }
+    ],
+    [
+      "[-1, 1, -1]",
+      {
+        "position_max_m": 0.06036891169043257,
+        "rotation_matrix_max_error": 0.10913731434465514
+      }
+    ],
+    [
+      "[-1, 1, 1]",
+      {
+        "position_max_m": 0.06195563592410217,
+        "rotation_matrix_max_error": 0.16652976858850727
+      }
+    ],
+    [
+      "[1, -1, -1]",
+      {
+        "position_max_m": 0.10887362147569059,
+        "rotation_matrix_max_error": 0.1944522561231887
+      }
+    ],
+    [
+      "[1, 1, -1]",
+      {
+        "position_max_m": 0.11177991543689732,
+        "rotation_matrix_max_error": 0.19997326029573698
+      }
+    ],
+    [
+      "[1, -1, 1]",
+      {
+        "position_max_m": 0.11415365763578882,
+        "rotation_matrix_max_error": 0.20678095994000215
+      }
+    ],
+    [
+      "[1, 1, 1]",
+      {
+        "position_max_m": 0.11654821215455684,
+        "rotation_matrix_max_error": 0.210956719024509
+      }
+    ]
+  ]
+}

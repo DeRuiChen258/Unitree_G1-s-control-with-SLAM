@@ -1,0 +1,61 @@
+{
+  "scope": "Own-CAD distance diagnostic using actor state; physical evaluator used only to identify event time/body pair",
+  "timestamp": 23.96,
+  "own_cad_distances": [
+    {
+      "geom_a": 40,
+      "geom_b": 67,
+      "distance_m": -0.0009988108173816406,
+      "points": [
+        0.3656163555240477,
+        0.008067602296171747,
+        0.8750825974859462,
+        0.3661768095165411,
+        0.008893562017172995,
+        0.8751187210309039
+      ]
+    },
+    {
+      "geom_a": 42,
+      "geom_b": 67,
+      "distance_m": 0.04355801093922278,
+      "points": [
+        0.3628425326512078,
+        0.034453965395283906,
+        0.9552248220216093,
+        0.36070065810709495,
+        -0.0013333832390941512,
+        0.9304866254798196
+      ]
+    },
+    {
+      "geom_a": 44,
+      "geom_b": 67,
+      "distance_m": 0.09797706261935898,
+      "points": [
+        0.3745149637119053,
+        0.03636068301473261,
+        1.021502467690092,
+        0.35846835360554286,
+        -0.004416678066549795,
+        0.9338713206768359
+      ]
+    },
+    {
+      "geom_a": 46,
+      "geom_b": 67,
+      "distance_m": 0.06017363421316142,
+      "points": [
+        0.3680117687873821,
+        0.03895056653784823,
+        0.743746919736366,
+        0.3423230960044226,
+        0.01479993075610346,
+        0.7925086376758201
+      ]
+    }
+  ],
+  "physical_event_penetration_m": 9.758111991686746e-05,
+  "physical_event_force_N": 114.97692108154297,
+  "conclusion": "Current semantic collision-pair filter omits shoulder. Distance agreement/clearance must be checked before completing pair coverage."
+}

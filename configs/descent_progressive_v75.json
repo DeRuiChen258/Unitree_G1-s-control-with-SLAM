@@ -1,0 +1,188 @@
+{
+  "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+  "trim_by_descent_ordinal_m": {
+    "3": [
+      0.0664220614948019,
+      -0.026247734674358973
+    ],
+    "4": [
+      -0.004225642306205479,
+      -0.016292990978923103
+    ],
+    "5": [
+      0.04873426830962657,
+      -0.012632193647793485
+    ]
+  },
+  "measurement": {
+    "run": "entry_pair_refine_v68",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          0.049530008035344686,
+          -0.03568520232444708
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.049530008035344686,
+            -0.03568520232444708
+          ]
+        ],
+        "required_m": [
+          0.049530008035344686,
+          -0.03568520232444708
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "0fabe60986239c7c7ee66f24f6e5ab4f7cb649b453a1b8db2f9163b369355206",
+      "control.json": "6ba847a6f81c02272916249cd9288fe5694cf4f4528e79ea5194164466902648",
+      "vision/trace.json": "0722a86ca5de5bdfafc383c1ff745f4cdce8c612b9d5f20e54880f32ae488e83",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "trial": "v75 calibrated pending bias using original validated support",
+  "measurement_v70": {
+    "run": "descent_progressive_v70",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.024765004017672343,
+          -0.01784260116222354
+        ],
+        "residual_m": [
+          0.033244849676894006,
+          -0.016006999566721622
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.033244849676894006,
+            -0.016006999566721622
+          ]
+        ],
+        "required_m": [
+          0.05800985369456635,
+          -0.03384960072894516
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "b063c0cf550f5aab78d0c7b379984b9c2d3367ca55de72bcf2b660229e7bbdea",
+      "control.json": "03376bb6216f96291f31723821375841f0843f643d600b2fbc8ced3a21a35555",
+      "vision/trace.json": "17406c517fcfa711011991c9dc65a9331966c4cc87619845ef50f8ac53d884f4",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v71": {
+    "run": "descent_progressive_v71",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.05800985369456635,
+          -0.03384960072894516
+        ],
+        "residual_m": [
+          0.00841220780023555,
+          0.01447723185673963
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.00841220780023555,
+            0.01447723185673963
+          ]
+        ],
+        "required_m": [
+          0.0664220614948019,
+          -0.01937236887220553
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "0b4ddc7cb1f88ae894d4bdc7d7407d30820b09063db4e2b22d73faa471b15c51",
+      "control.json": "ca9add9cf8e23931ee134816af034dbda375266d7c3461fac0102cb99a1a476a",
+      "vision/trace.json": "69c088059b00ab2d468388a8958d9ac35ac4e77e30094495c0cffee6b3f8beee",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v72": {
+    "run": "descent_progressive_v72",
+    "records": [
+      {
+        "event": 16,
+        "side": 0,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          -0.004225642306205479,
+          -0.016292990978923103
+        ],
+        "samples": [
+          [
+            25.679999999999175,
+            -0.004225642306205479,
+            -0.016292990978923103
+          ]
+        ],
+        "required_m": [
+          -0.004225642306205479,
+          -0.016292990978923103
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "ba012940ed228aac3151226fefce0e060156d5b78ed9890d8112f4fd336ef3a0",
+      "control.json": "855fde1a357fa1dd51e67f02103c2867b878d0eb0195b2c4268d76a4e99b9327",
+      "vision/trace.json": "3e57b222f92cc2987974f7b859eb2792fb63756eb5c89986a18b1adaa02d2371",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v73": {
+    "run": "descent_progressive_v73",
+    "records": [
+      {
+        "event": 17,
+        "side": 1,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          0.04873426830962657,
+          -0.012632193647793485
+        ],
+        "samples": [
+          [
+            27.279999999998857,
+            0.04873426830962657,
+            -0.012632193647793485
+          ]
+        ],
+        "required_m": [
+          0.04873426830962657,
+          -0.012632193647793485
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "36d68335a0b130d0f5d47638c2781cbe25f8a5cf08fae004881f5da27bd0e64c",
+      "control.json": "2f7b2a64d25c344c12630af0d20fb7ab84874c62f3187790c05226090909db5c",
+      "vision/trace.json": "f82cefef0abc81d672bc2d63e58d7b9cd19e318ffe2fc8d2818883532d7248a0",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "task": "task05",
+  "seed": 702,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/ftp_m26/scene_evaluator_only/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "PlatformTable",
+      "center": [
+        1.1682573334939155,
+        0.10755924284684934,
+        0.25
+      ],
+      "size": [
+        0.35,
+        0.45,
+        0.5
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "TargetObject",
+      "center": [
+        1.1682573334939155,
+        0.10755924284684934,
+        0.58
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.14
+      ],
+      "shape": "cup",
+      "radius_m": 0.05,
+      "height_m": 0.14,
+      "wall_m": 0.005,
+      "mesh_segments": 24,
+      "dynamic": true,
+      "mass_kg": 0.2,
+      "yaw": 0.0,
+      "wall_friction_static": 1000.0,
+      "wall_friction_dynamic": 1000.0,
+      "base_friction_static": null,
+      "base_friction_dynamic": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        1.9682573334939153,
+        0.0147864703710327,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": null,
+  "target_initial_position": [
+    1.1682573334939155,
+    0.10755924284684934,
+    0.58
+  ],
+  "goal_marker_position": [
+    1.9682573334939153,
+    0.0147864703710327,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "find and pick up the red cube"
+}

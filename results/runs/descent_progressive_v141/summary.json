@@ -1,0 +1,55 @@
+{
+  "scope": "Original source robot/physics + sensor-only visual positions, not Isaac Lab/full system acceptance",
+  "seed": 702,
+  "simulated_seconds": 39.205000000001604,
+  "failure": null,
+  "controller_declared_complete": true,
+  "completed_steps": 20,
+  "physics": {
+    "physics_steps": 7841,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 7841,
+      "pass_limits": false,
+      "peak_excess": {
+        "position_rad": 0.1422125072657462,
+        "velocity_radps": 3.055602540889364,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 1231,
+        "velocity": 26,
+        "torque": 0
+      },
+      "first_violation": {
+        "timestamp": 1.5749999999999884,
+        "violations": [
+          {
+            "quantity": "position_rad",
+            "joint": "right_ankle_roll_joint",
+            "excess": 0.007410422368735792
+          }
+        ]
+      }
+    },
+    "maximum_penetration_m": 0.020632280358793057,
+    "max_tilt_rad": 0.21481703767243196,
+    "forbidden_contact_steps": 233,
+    "self_contact_steps": 75,
+    "unreviewed_sole_contact_steps": 0,
+    "external_force_peak": 0.0,
+    "observer_state_command_unchanged": true,
+    "swept_audit": false
+  },
+  "body_video_frames": 981,
+  "vision_frames": 491,
+  "source_wbc_last_status": {
+    "status": "solved",
+    "status_val": 1,
+    "iterations": 125,
+    "wall_ms": 0.3088039957219735,
+    "constraint_violation": 0.00015888998708283485,
+    "floating_dynamics_residual": 0.00015888998708283485
+  },
+  "full_system_acceptance": false
+}

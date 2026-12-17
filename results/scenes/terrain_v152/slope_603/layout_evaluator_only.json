@@ -1,0 +1,79 @@
+{
+  "task": "task04",
+  "seed": 603,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/scenes/terrain_v152/slope_603/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "terrain_slope_0",
+      "center": [
+        1.248818246713109,
+        0.0,
+        0.021564878903115713
+      ],
+      "size": [
+        1.0381695822690533,
+        1.4141482243875396,
+        0.041129757806231425
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null,
+      "shape": "wedge",
+      "rise_m": 0.07025951561246285,
+      "top_heights_m": [
+        0.006999999999999999,
+        0.07725951561246286
+      ]
+    },
+    {
+      "name": "terrain_slope_1",
+      "center": [
+        2.2869878289821624,
+        0.0,
+        0.021564878903115713
+      ],
+      "size": [
+        1.0381695822690533,
+        1.4141482243875396,
+        0.041129757806231425
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null,
+      "shape": "wedge",
+      "rise_m": -0.07025951561246285,
+      "top_heights_m": [
+        0.07725951561246286,
+        0.006999999999999999
+      ]
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        3.656072620116689,
+        0.13344204016693775,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": "slope",
+  "target_initial_position": null,
+  "goal_marker_position": [
+    3.656072620116689,
+    0.13344204016693775,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

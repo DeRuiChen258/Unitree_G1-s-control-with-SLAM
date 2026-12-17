@@ -1,0 +1,27 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/rgb_loss_v144_702/body.mp4",
+  "sha256": "f43af2db454e9ddb826234ad2371af0072ae6c38b9eddb9768a885d68d181909",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "25/1",
+    "duration": "28.640000",
+    "nb_read_frames": "716"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    1.4320000000000002,
+    6.587199999999999,
+    11.7424,
+    16.897600000000004,
+    22.0528,
+    27.208000000000002
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "Six process frames and last three frames inspected. G1 visible from head to feet with ground. Rear oblique view can overlap limbs.",
+  "physics_or_task_acceptance": false,
+  "terminal_image": "terminal.png",
+  "terminal_sha256": "944a5ab84d61c363c475671827ef34fe68efd43581d03d64fdfb94c6e2967959",
+  "process_sha256": "2a96765b0392924353a2f2ded8d229f14e84d5fd4b80dc8c02b5001f2d706adf"
+}

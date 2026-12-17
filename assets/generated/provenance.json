@@ -1,0 +1,13 @@
+{
+  "purpose": "Physical textured scene for egocentric sensing; not input to online algorithms",
+  "units": "m",
+  "colliders": [
+    "Floor",
+    "BackWall",
+    "LeftWall",
+    "RightWall"
+  ],
+  "floor_top": 0.001,
+  "texture": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/assets/generated/arena_albedo.png",
+  "generator": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/simulation/build_assets.py"
+}

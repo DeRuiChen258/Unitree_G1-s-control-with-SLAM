@@ -1,0 +1,37 @@
+[
+  {
+    "seed": 701,
+    "geometry": "results/scenes/combined_v155/701/mission_flattened.usda",
+    "sha256": "ea7dc7bca41e182e99b4a8cde64db2027df0ac5fd6d5b9554575ab175a8adf10",
+    "objects": 35,
+    "stairs": 20
+  },
+  {
+    "seed": 702,
+    "geometry": "results/scenes/combined_v155/702/mission_flattened.usda",
+    "sha256": "9f676911c7781c61f8e554f167c2f02d015452cae71a2beff9d7e1ece607c786",
+    "objects": 35,
+    "stairs": 20
+  },
+  {
+    "seed": 703,
+    "geometry": "results/scenes/combined_v155/703/mission_flattened.usda",
+    "sha256": "ff0b01febd1261cf2c0e830381e870a9a2ff471182e871a07c3b73450ee18c18",
+    "objects": 35,
+    "stairs": 20
+  },
+  {
+    "seed": 704,
+    "geometry": "results/scenes/combined_v155/704/mission_flattened.usda",
+    "sha256": "9b46609ad0cc607b93d1d3e7d3d1f99930fbb460f24517330876b250561df1d7",
+    "objects": 35,
+    "stairs": 20
+  },
+  {
+    "seed": 705,
+    "geometry": "results/scenes/combined_v155/705/mission_flattened.usda",
+    "sha256": "c94863566937febca3ee999b4909b014427e8cb2f7c92c4d0aee2304518a4287",
+    "objects": 35,
+    "stairs": 20
+  }
+]

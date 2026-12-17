@@ -1,0 +1,27 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/mapping_v143_602/body.mp4",
+  "sha256": "7f1111db0762286bbf481de1e334f9ad9f75976a33d8a4670a5678607125f09e",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "25/1",
+    "duration": "60.000000",
+    "nb_read_frames": "1500"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    3.0,
+    13.799999999999999,
+    24.599999999999998,
+    35.400000000000006,
+    46.2,
+    57.00000000000001
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "Six process frames and last three frames inspected. Full G1 in view from head to feet with floor and goal. Rear oblique view can overlap limbs.",
+  "physics_or_task_acceptance": false,
+  "terminal_image": "terminal.png",
+  "terminal_sha256": "148a1d2fe853a2ad0e686a62a6359260a554b40c9703fee5a905d798df68a5a8",
+  "process_sha256": "eed545029b09e02f28622ff6b6672bd169a0231d003c0ea4fd313b48f6ec719e"
+}

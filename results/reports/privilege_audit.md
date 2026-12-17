@@ -1,0 +1,7 @@
+# 特权信息隔离审查：PARTIAL
+
+已实现的在线原生/观测源码目录静态扫描无已知真值访问符号；results/audit/privilege.json记录实际范围。tests/test_observations.py拒绝root_pos_w、物体pose、scene_graph、seed、reward、critic和height_scanner额外字段，验证输入快照ownership和时效。VO重放仅读取RGB/depth索引和图像，未读取groundtruth.txt。
+
+静态扫描是候选缺陷检查，不是信息流完整证明。诊断脚本独立读取USD和仿真数据，未把这些对象传到在线原生函数；process_sensor_capture.py只读取实际相机NPZ与已知自身外参。
+
+现有WBC依赖MuJoCo状态和surface.sample，未接入新在线链。Action原actor的projected_gravity与base_ang_vel也不能仅凭字段名称认定为真实传感器输入，最终必须用IMU/估计器替换和重验。尚无完整actor/决策/MPC/WBC闭环，因此尚未进行闭环访问日志、视觉遮挡、场景变化和间接泄漏的因果验证。

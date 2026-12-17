@@ -1,0 +1,59 @@
+{
+  "pass": true,
+  "scope": "Executed exact local cfg factory body with real original upstream cfg, all coupled terrain/velocity registries and both legal reset/clip branches",
+  "cases": [
+    {
+      "terrain": "original",
+      "direction": "down",
+      "guard": false,
+      "initial_root_offset": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "velocity_ranges": "PoseVelocityCommandCfg.Ranges(lin_vel_x=(0.0, 0.0), lin_vel_y=(0.0, 0.0), ang_vel_z=(-1.0, 1.0))",
+      "subterrain_count": 10,
+      "clip_count": 0
+    },
+    {
+      "terrain": "stairs15",
+      "direction": "down",
+      "guard": false,
+      "initial_root_offset": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "velocity_ranges": "PoseVelocityCommandCfg.Ranges(lin_vel_x=(0.0, 0.0), lin_vel_y=(0.0, 0.0), ang_vel_z=(-1.0, 1.0))",
+      "subterrain_count": 1,
+      "clip_count": 0
+    },
+    {
+      "terrain": "stairs15-boxes",
+      "direction": "down",
+      "guard": true,
+      "initial_root_offset": [
+        0.0,
+        0.0,
+        0.8250215582116409
+      ],
+      "velocity_ranges": "PoseVelocityCommandCfg.Ranges(lin_vel_x=(0.6, 0.6), lin_vel_y=(0.0, 0.0), ang_vel_z=(0.0, 0.0))",
+      "subterrain_count": 1,
+      "clip_count": 29
+    },
+    {
+      "terrain": "stairs15-boxes",
+      "direction": "up",
+      "guard": true,
+      "initial_root_offset": [
+        -3.7,
+        0.0,
+        0.07502155821164092
+      ],
+      "velocity_ranges": "PoseVelocityCommandCfg.Ranges(lin_vel_x=(0.6, 0.6), lin_vel_y=(0.0, 0.0), ang_vel_z=(0.0, 0.0))",
+      "subterrain_count": 1,
+      "clip_count": 29
+    }
+  ],
+  "source_sha256": "5d106c08ec25b284cf8ef83548afa196827d99adea87846db3d738de33098595"
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "scope": "Exact zero inactive-contact realization of the new preload MPC path; physical validation pending",
+  "finding": {
+    "severity": "Major",
+    "location": "CentroidalMpc result to taskWBC strict force schema",
+    "evidence": "v86 passed secondLIFT/enteredADVANCE, then11.055s validQP returned air-foot Fy=-1.559509e-8N (normalized primal1.50734e-11), exceeding WBC1e-8N inactive-force schema. Actual physical force was not being applied in air; target schema rejected numerical residue."
+  },
+  "change": "For nonempty minimum_normal_force_plan only, keep rawqp.x/raw_solver_forces, set all scheduled-air contact variables exactly0 in a separate realized vector, re-evaluate full originalA/l/u with unchanged1e-4 primal validity tolerance. If projected constraints fail, invalidate/reset/coldretry. Derive every output force/pointmoment/stateprediction/acceleration from the same realized vector; active variables untouched. Default empty preload path unchanged, WBCstrict check not relaxed.",
+  "review": [
+    "All new buffers own their data; const reference to realized vector only while result lives. Raw QP solution/objective/dual remain unmodified audit data.",
+    "Projection deletes only mathematical zero-force equality residuals on actual schedule0; no active force clipping/support-area change/futurecontact.",
+    "Revalidation includes pressure/friction/state/height/velocity/momentum/terminalcapture rows. Invalid projection never enters WBC.",
+    "Roundoff diagnostic includes maximum foot-resultant and individual material variable correction inN, and raw solver forces remain logged.",
+    "No private own-model buffer access changed; existing qualificationv12 raw23 retained/unreviewed0.",
+    "Record-derived fixture is allowed runtime plan only, no GT/scene reads; tests prove exact zero airforce, active variable preservation, raw solver force consistency and first-step momentum/acceleration conservation."
+  ],
+  "validation": {
+    "red": "Old binary genuine failure logs/test_inactive_force_roundoff_red_v87.log",
+    "related": "30 PASS logs/test_inactive_force_roundoff_v87.log before scalar refinement; final full includes all invariants",
+    "full": "155 PASS logs/test_inactive_force_projection_all_v87.log",
+    "sanitizer": "95 PASS logs/test_sanitize_inactive_force_projection_v87.log",
+    "default_compatibility": "24solves/max1.9394e-15 native_material_wrench_default_compatibility_v14.json",
+    "privilege": "qualifiedPASS/raw23 retained/unreviewed0 privilege_inactive_force_projection_v23.json",
+    "physical": "Pending v87"
+  },
+  "sha256": {
+    "src/centroidal.cpp": "af1231a2a9571f60f6240e8c9b93c2de23ba8e9d77dc9b4dfd3e2f9bbd367a0b",
+    "include/visual/control.hpp": "c4729495372ac2a5ac0d7cc9c237e28f1bae90f6142943d0a35f21f81261ff2b",
+    "bindings/control_module.cpp": "050702445d2e386c585228f328c33fc089aee98aa4a19e9d639787a5a7c5f31e",
+    "python/visual_runtime/fusion.py": "13714d18e6eb8c16b21db3944a9aa0c5e723302551c2c54edf3611f653572cf4",
+    "tests/test_material_wrench.py": "4215a838ac225ec9f3d679f4d8c08e1d66c671b1e9dcee5115bd567a07ed6a2d",
+    "tests/fixtures/inactive_force_plan_v86.json": "88705c50f732e2920b209d2379bda1ad1dea6c7abfdc717486031e346ee5e5e3"
+  }
+}

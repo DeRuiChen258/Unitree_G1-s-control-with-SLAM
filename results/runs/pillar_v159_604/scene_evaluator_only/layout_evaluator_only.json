@@ -1,0 +1,95 @@
+{
+  "task": "task02",
+  "seed": 604,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/pillar_v159_604/scene_evaluator_only/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "Pillar0",
+      "center": [
+        1.484801828809902,
+        -0.04655359490016148,
+        0.7284713364230858
+      ],
+      "size": [
+        0.36464494407736026,
+        0.36464494407736026,
+        1.4549426728461716
+      ],
+      "shape": "cylinder",
+      "radius_m": 0.18232247203868013,
+      "height_m": 1.4549426728461716,
+      "mesh_segments": 64,
+      "maximum_radial_mesh_error_m": 0.00021961540235181985,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "Pillar1",
+      "center": [
+        2.634801828809902,
+        -0.6275812040870025,
+        0.6494249411913517
+      ],
+      "size": [
+        0.4934911985962811,
+        0.4934911985962811,
+        1.2968498823827035
+      ],
+      "shape": "cylinder",
+      "radius_m": 0.24674559929814055,
+      "height_m": 1.2968498823827035,
+      "mesh_segments": 64,
+      "maximum_radial_mesh_error_m": 0.00029721588053559136,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "Pillar2",
+      "center": [
+        3.784801828809902,
+        0.5740736199637866,
+        0.6267586228215247
+      ],
+      "size": [
+        0.45176523565469384,
+        0.45176523565469384,
+        1.2515172456430494
+      ],
+      "shape": "cylinder",
+      "radius_m": 0.22588261782734692,
+      "height_m": 1.2515172456430494,
+      "mesh_segments": 64,
+      "maximum_radial_mesh_error_m": 0.0002720855056633438,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        5.2848018288099015,
+        0.06539711326529724,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": null,
+  "target_initial_position": null,
+  "goal_marker_position": [
+    5.2848018288099015,
+    0.06539711326529724,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

@@ -1,0 +1,923 @@
+{
+  "scope": "Post-exit source-case tread-centre audit. Never imported by an actor.\n\nScene geometry and physical root pose are evaluator-only. Score visual goals\nat execution and actual flat loaded sole centres separately.\n",
+  "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/pitch_pixel_edges_source_course_seed702_v34",
+  "source": "Every recorded physical step, actual own-CAD sole FK and loaded sole contacts",
+  "centre_definition": "Original function (front + back)/2 in travel direction; source left/right lanes preserved",
+  "diagnostic_tolerances_m": {
+    "visual_goal_x": 0.01,
+    "actual_flat_loaded_sole_x": 0.02
+  },
+  "records": [
+    {
+      "event": 2,
+      "side": 0,
+      "surface": "stairs_0",
+      "front_world_x_m": 0.7,
+      "back_world_x_m": 1.0,
+      "centre_world_x_m": 0.85,
+      "height_m": 0.15,
+      "start_s": 4.319999999999999,
+      "end_s": 5.2299999999999995,
+      "visual_goal_timestamp_s": 3.8699999999999397,
+      "goal_odom_m": [
+        0.8500000000000005,
+        0.085,
+        0.148532564530373
+      ],
+      "visual_goal_world_x_error_at_start_m": 0.0006536982923165402,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        0.8447872516904625,
+        0.08699274780258989,
+        0.14941888408676485
+      ],
+      "actual_sole_world_x_error_m": -0.0052127483095374405,
+      "actual_tread_fraction": 0.48262417230154186,
+      "commanded_foot_reference_world_m": [
+        0.8513461741510755,
+        0.08416419788912663,
+        0.14556650216084477
+      ],
+      "commanded_reference_world_x_error_m": 0.0013461741510755187,
+      "measured_sole_minus_reference_world_m": [
+        -0.006558922460612959,
+        0.002828549913463263,
+        0.0038523819259200787
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        5.24499999999991,
+        5.3799999999999075
+      ]
+    },
+    {
+      "event": 3,
+      "side": 1,
+      "surface": "stairs_1",
+      "front_world_x_m": 1.0,
+      "back_world_x_m": 1.2999999999999998,
+      "centre_world_x_m": 1.15,
+      "height_m": 0.3,
+      "start_s": 5.719999999999999,
+      "end_s": 6.629999999999999,
+      "visual_goal_timestamp_s": 5.314999999999909,
+      "goal_odom_m": [
+        1.135000000000001,
+        -0.085,
+        0.2984937390324892
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.013539982403451223,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        1.125660757092821,
+        -0.08893315003145272,
+        0.29943381683221
+      ],
+      "actual_sole_world_x_error_m": -0.024339242907178926,
+      "actual_tread_fraction": 0.4188691903094035,
+      "commanded_foot_reference_world_m": [
+        1.1317150529006637,
+        -0.08661784435605592,
+        0.2941066680649408
+      ],
+      "commanded_reference_world_x_error_m": -0.018284947099336257,
+      "measured_sole_minus_reference_world_m": [
+        -0.006054295807842669,
+        -0.0023153056753967977,
+        0.005327148767269196
+      ],
+      "sample_count": 29,
+      "sample_interval_s": [
+        6.639999999999881,
+        6.779999999999878
+      ]
+    },
+    {
+      "event": 4,
+      "side": 0,
+      "surface": "stairs_2",
+      "front_world_x_m": 1.2999999999999998,
+      "back_world_x_m": 1.5999999999999999,
+      "centre_world_x_m": 1.4499999999999997,
+      "height_m": 0.44999999999999996,
+      "start_s": 7.119999999999999,
+      "end_s": 8.03,
+      "visual_goal_timestamp_s": 6.67499999999988,
+      "goal_odom_m": [
+        1.4550000000000007,
+        0.08499999999999999,
+        0.4501246817572938
+      ],
+      "visual_goal_world_x_error_at_start_m": 0.001989971874931218,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        1.4391322826587587,
+        0.09200899077236968,
+        0.4494706736234247
+      ],
+      "actual_sole_world_x_error_m": -0.010867717341241034,
+      "actual_tread_fraction": 0.4637742755291962,
+      "commanded_foot_reference_world_m": [
+        1.4455316205799007,
+        0.08757154780187915,
+        0.44531342509158167
+      ],
+      "commanded_reference_world_x_error_m": -0.0044683794200990334,
+      "measured_sole_minus_reference_world_m": [
+        -0.006399337921142001,
+        0.004437442970490535,
+        0.004157248531843016
+      ],
+      "sample_count": 29,
+      "sample_interval_s": [
+        8.039999999999857,
+        8.179999999999879
+      ]
+    },
+    {
+      "event": 5,
+      "side": 1,
+      "surface": "stairs_3",
+      "front_world_x_m": 1.5999999999999999,
+      "back_world_x_m": 1.9,
+      "centre_world_x_m": 1.75,
+      "height_m": 0.6,
+      "start_s": 8.52,
+      "end_s": 9.43,
+      "visual_goal_timestamp_s": 8.109999999999868,
+      "goal_odom_m": [
+        1.755000000000001,
+        -0.085,
+        0.6007893395585229
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.004377169337381304,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        1.7328731878820667,
+        -0.08310668594702106,
+        0.5993380226338983
+      ],
+      "actual_sole_world_x_error_m": -0.01712681211793332,
+      "actual_tread_fraction": 0.442910626273556,
+      "commanded_foot_reference_world_m": [
+        1.740357903701539,
+        -0.0818893648235157,
+        0.5953950511914334
+      ],
+      "commanded_reference_world_x_error_m": -0.009642096298460912,
+      "measured_sole_minus_reference_world_m": [
+        -0.0074847158194724095,
+        -0.0012173211235053522,
+        0.003942971442464915
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        9.440000000000076,
+        9.575000000000097
+      ]
+    },
+    {
+      "event": 6,
+      "side": 0,
+      "surface": "stairs_4",
+      "front_world_x_m": 1.9,
+      "back_world_x_m": 2.2,
+      "centre_world_x_m": 2.05,
+      "height_m": 0.75,
+      "start_s": 9.92,
+      "end_s": 10.83,
+      "visual_goal_timestamp_s": 9.550000000000093,
+      "goal_odom_m": [
+        2.0550000000000006,
+        0.085,
+        0.7511602246437749
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.009386807267062203,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.0291985262744303,
+        0.09004918476781651,
+        0.7494096638625317
+      ],
+      "actual_sole_world_x_error_m": -0.020801473725569508,
+      "actual_tread_fraction": 0.43066175424810094,
+      "commanded_foot_reference_world_m": [
+        2.0362003392204873,
+        0.08938290890741826,
+        0.7459043828217773
+      ],
+      "commanded_reference_world_x_error_m": -0.013799660779512557,
+      "measured_sole_minus_reference_world_m": [
+        -0.007001812946056951,
+        0.0006662758603982466,
+        0.0035052810407544266
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        10.840000000000295,
+        10.975000000000316
+      ]
+    },
+    {
+      "event": 7,
+      "side": 1,
+      "surface": "stairs_5",
+      "front_world_x_m": 2.2,
+      "back_world_x_m": 2.5,
+      "centre_world_x_m": 2.35,
+      "height_m": 0.8999999999999999,
+      "start_s": 11.32,
+      "end_s": 12.23,
+      "visual_goal_timestamp_s": 10.830000000000293,
+      "goal_odom_m": [
+        2.3450000000000006,
+        -0.085,
+        0.9011435658874793
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.023510005158609015,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.3148941933175284,
+        -0.08383523580634375,
+        0.8993867545786447
+      ],
+      "actual_sole_world_x_error_m": -0.03510580668247165,
+      "actual_tread_fraction": 0.3829806443917611,
+      "commanded_foot_reference_world_m": [
+        2.3219598701583433,
+        -0.08277935898859518,
+        0.8966545534939439
+      ],
+      "commanded_reference_world_x_error_m": -0.028040129841656825,
+      "measured_sole_minus_reference_world_m": [
+        -0.007065676840814827,
+        -0.0010558768177485744,
+        0.002732201084700847
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        12.240000000000514,
+        12.375000000000535
+      ]
+    },
+    {
+      "event": 8,
+      "side": 0,
+      "surface": "stairs_6",
+      "front_world_x_m": 2.5,
+      "back_world_x_m": 2.8,
+      "centre_world_x_m": 2.65,
+      "height_m": 1.05,
+      "start_s": 12.72,
+      "end_s": 13.63,
+      "visual_goal_timestamp_s": 12.270000000000518,
+      "goal_odom_m": [
+        2.670000000000001,
+        0.085,
+        1.050395749323704
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.002803524883405739,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.6350632416773117,
+        0.08830326619085242,
+        1.0494178304164223
+      ],
+      "actual_sole_world_x_error_m": -0.01493675832268826,
+      "actual_tread_fraction": 0.4502108055910391,
+      "commanded_foot_reference_world_m": [
+        2.6420936218951034,
+        0.08850412348868492,
+        1.0469611512082375
+      ],
+      "commanded_reference_world_x_error_m": -0.007906378104896472,
+      "measured_sole_minus_reference_world_m": [
+        -0.007030380217791787,
+        -0.0002008572978324935,
+        0.00245667920818482
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        13.640000000000732,
+        13.775000000000754
+      ]
+    },
+    {
+      "event": 9,
+      "side": 1,
+      "surface": "stairs_7",
+      "front_world_x_m": 2.8,
+      "back_world_x_m": 3.0999999999999996,
+      "centre_world_x_m": 2.9499999999999997,
+      "height_m": 1.2,
+      "start_s": 14.120000000000001,
+      "end_s": 15.030000000000001,
+      "visual_goal_timestamp_s": 13.63000000000073,
+      "goal_odom_m": [
+        2.984999999999984,
+        -0.08500000000000002,
+        1.199788379227607
+      ],
+      "visual_goal_world_x_error_at_start_m": 0.007061621340714197,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.9443635547155997,
+        -0.08150495880541475,
+        1.1993358468925797
+      ],
+      "actual_sole_world_x_error_m": -0.0056364452843999935,
+      "actual_tread_fraction": 0.481211849052,
+      "commanded_foot_reference_world_m": [
+        2.9515348860415624,
+        -0.08228645131563458,
+        1.1976640606067068
+      ],
+      "commanded_reference_world_x_error_m": 0.0015348860415627108,
+      "measured_sole_minus_reference_world_m": [
+        -0.007171331325962704,
+        0.0007814925102198333,
+        0.0016717862858728338
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        15.040000000000951,
+        15.175000000000972
+      ]
+    },
+    {
+      "event": 10,
+      "side": 0,
+      "surface": "stairs_8",
+      "front_world_x_m": 3.0999999999999996,
+      "back_world_x_m": 3.3999999999999995,
+      "centre_world_x_m": 3.2499999999999996,
+      "height_m": 1.3499999999999999,
+      "start_s": 15.520000000000001,
+      "end_s": 16.43,
+      "visual_goal_timestamp_s": 15.070000000000956,
+      "goal_odom_m": [
+        3.284999999999984,
+        0.085,
+        1.3478739205169559
+      ],
+      "visual_goal_world_x_error_at_start_m": 0.0015985502523876427,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        3.239143096489394,
+        0.08859444007091129,
+        1.349447926895439
+      ],
+      "actual_sole_world_x_error_m": -0.01085690351060542,
+      "actual_tread_fraction": 0.46381032163131525,
+      "commanded_foot_reference_world_m": [
+        3.245888980213003,
+        0.09152628090385181,
+        1.3468379165208106
+      ],
+      "commanded_reference_world_x_error_m": -0.0041110197869964615,
+      "measured_sole_minus_reference_world_m": [
+        -0.006745883723608959,
+        -0.002931840832940527,
+        0.002610010374628269
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        16.440000000001014,
+        16.575000000000987
+      ]
+    },
+    {
+      "event": 11,
+      "side": 1,
+      "surface": "stairs_9",
+      "front_world_x_m": 3.3999999999999995,
+      "back_world_x_m": 3.7,
+      "centre_world_x_m": 3.55,
+      "height_m": 1.5,
+      "start_s": 16.92,
+      "end_s": 17.830000000000002,
+      "visual_goal_timestamp_s": 13.63000000000073,
+      "goal_odom_m": [
+        3.5809986129082585,
+        -0.08500000000000002,
+        1.499611865026257
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.008396789307833608,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        3.5296389869672855,
+        -0.07754780555311873,
+        1.4993438973806403
+      ],
+      "actual_sole_world_x_error_m": -0.020361013032714315,
+      "actual_tread_fraction": 0.4321299565576191,
+      "commanded_foot_reference_world_m": [
+        3.5348600680553304,
+        -0.08493690165995253,
+        1.501210009695339
+      ],
+      "commanded_reference_world_x_error_m": -0.01513993194466945,
+      "measured_sole_minus_reference_world_m": [
+        -0.0052210810880448655,
+        0.0073890961068338035,
+        -0.0018661123146985759
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        17.835000000000736,
+        17.97500000000071
+      ]
+    },
+    {
+      "event": 12,
+      "side": 0,
+      "surface": "stairs_10",
+      "front_world_x_m": 3.7,
+      "back_world_x_m": 4.0,
+      "centre_world_x_m": 3.85,
+      "height_m": 1.5,
+      "start_s": 18.32,
+      "end_s": 19.23,
+      "visual_goal_timestamp_s": 17.900000000000723,
+      "goal_odom_m": [
+        3.896348150734371,
+        0.085,
+        1.4942025852183518
+      ],
+      "visual_goal_world_x_error_at_start_m": 9.008143764210885e-05,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        3.838443629562467,
+        0.09259665134648361,
+        1.4993935987101386
+      ],
+      "actual_sole_world_x_error_m": -0.011556370437533214,
+      "actual_tread_fraction": 0.4614787652082226,
+      "commanded_foot_reference_world_m": [
+        3.848260639583831,
+        0.08956189942628054,
+        1.4953970894696473
+      ],
+      "commanded_reference_world_x_error_m": -0.0017393604161690668,
+      "measured_sole_minus_reference_world_m": [
+        -0.009817010021364148,
+        0.0030347519202030687,
+        0.0039965092404912195
+      ],
+      "sample_count": 29,
+      "sample_interval_s": [
+        19.235000000000458,
+        19.37500000000043
+      ]
+    },
+    {
+      "event": 13,
+      "side": 1,
+      "surface": "stairs_11",
+      "front_world_x_m": 4.0,
+      "back_world_x_m": 4.3,
+      "centre_world_x_m": 4.15,
+      "height_m": 1.3499999999999999,
+      "start_s": 19.72,
+      "end_s": 20.759999999999998,
+      "visual_goal_timestamp_s": 19.260000000000453,
+      "goal_odom_m": [
+        4.1970249774721955,
+        -0.085,
+        1.3443741523317847
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.0011629430499668914,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.104573706020597,
+        -0.08327350970869415,
+        1.3515466281902069
+      ],
+      "actual_sole_world_x_error_m": -0.045426293979403454,
+      "actual_tread_fraction": 0.34857902006865654,
+      "commanded_foot_reference_world_m": [
+        4.133519211157693,
+        -0.0759134036638057,
+        1.3463021138533615
+      ],
+      "commanded_reference_world_x_error_m": -0.016480788842307525,
+      "measured_sole_minus_reference_world_m": [
+        -0.028945505137095928,
+        -0.007360106044888459,
+        0.005244514336845363
+      ],
+      "sample_count": 16,
+      "sample_interval_s": [
+        20.83000000000014,
+        20.905000000000125
+      ]
+    },
+    {
+      "event": 14,
+      "side": 0,
+      "surface": "stairs_12",
+      "front_world_x_m": 4.3,
+      "back_world_x_m": 4.6,
+      "centre_world_x_m": 4.449999999999999,
+      "height_m": 1.2,
+      "start_s": 21.32,
+      "end_s": 22.36,
+      "visual_goal_timestamp_s": 20.79000000000015,
+      "goal_odom_m": [
+        4.502441156475264,
+        0.085,
+        1.192916117599004
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.009636206359889599,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.385489772975597,
+        0.0934016056195569,
+        1.2047081286100731
+      ],
+      "actual_sole_world_x_error_m": -0.06451022702440223,
+      "actual_tread_fraction": 0.2849659099186576,
+      "commanded_foot_reference_world_m": [
+        4.4249364176773405,
+        0.08840421589882648,
+        1.1957709241419476
+      ],
+      "commanded_reference_world_x_error_m": -0.025063582322658817,
+      "measured_sole_minus_reference_world_m": [
+        -0.039446644701743416,
+        0.004997389720730425,
+        0.008937204468125515
+      ],
+      "sample_count": 11,
+      "sample_interval_s": [
+        22.459999999999816,
+        22.509999999999806
+      ]
+    },
+    {
+      "event": 15,
+      "side": 1,
+      "surface": "stairs_13",
+      "front_world_x_m": 4.6,
+      "back_world_x_m": 4.9,
+      "centre_world_x_m": 4.75,
+      "height_m": 1.05,
+      "start_s": 22.92,
+      "end_s": 23.96,
+      "visual_goal_timestamp_s": 22.404999999999827,
+      "goal_odom_m": [
+        4.820573361029192,
+        -0.085,
+        1.0420830554306042
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.006077026405350239,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.682294933659776,
+        -0.06708754359333093,
+        1.051488724845818
+      ],
+      "actual_sole_world_x_error_m": -0.06770506634022411,
+      "actual_tread_fraction": 0.27431644553258683,
+      "commanded_foot_reference_world_m": [
+        4.7226386557383195,
+        -0.06621893560791996,
+        1.036115449281268
+      ],
+      "commanded_reference_world_x_error_m": -0.027361344261680465,
+      "measured_sole_minus_reference_world_m": [
+        -0.04034372207854364,
+        -0.0008686079854109685,
+        0.015373275564549926
+      ],
+      "sample_count": 15,
+      "sample_interval_s": [
+        24.0399999999995,
+        24.109999999999488
+      ]
+    },
+    {
+      "event": 16,
+      "side": 0,
+      "surface": "stairs_14",
+      "front_world_x_m": 4.9,
+      "back_world_x_m": 5.2,
+      "centre_world_x_m": 5.050000000000001,
+      "height_m": 0.8999999999999999,
+      "start_s": 24.520000000000003,
+      "end_s": 25.560000000000002,
+      "visual_goal_timestamp_s": 24.019999999999506,
+      "goal_odom_m": [
+        5.141779387788592,
+        0.085,
+        0.9000354147054598
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.009131783794065207,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.006099217167752,
+        0.03632481171449958,
+        0.8991865210971368
+      ],
+      "actual_sole_world_x_error_m": -0.04390078283224863,
+      "actual_tread_fraction": 0.35366405722583927,
+      "commanded_foot_reference_world_m": [
+        5.0178623571007375,
+        0.05733705633981373,
+        0.883738542985613
+      ],
+      "commanded_reference_world_x_error_m": -0.03213764289926324,
+      "measured_sole_minus_reference_world_m": [
+        -0.01176313993298539,
+        -0.021012244625314147,
+        0.015447978111523764
+      ],
+      "sample_count": 21,
+      "sample_interval_s": [
+        25.60999999999919,
+        25.70999999999917
+      ]
+    },
+    {
+      "event": 17,
+      "side": 1,
+      "surface": "stairs_15",
+      "front_world_x_m": 5.2,
+      "back_world_x_m": 5.5,
+      "centre_world_x_m": 5.35,
+      "height_m": 0.75,
+      "start_s": 26.120000000000005,
+      "end_s": 27.160000000000004,
+      "visual_goal_timestamp_s": 25.719999999999168,
+      "goal_odom_m": [
+        5.473247437967947,
+        -0.085,
+        0.7654192476413535
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.002799729069012713,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW"
+    },
+    {
+      "event": 18,
+      "side": 0,
+      "surface": "stairs_16",
+      "front_world_x_m": 5.5,
+      "back_world_x_m": 5.8,
+      "centre_world_x_m": 5.65,
+      "height_m": 0.6,
+      "start_s": 27.720000000000006,
+      "end_s": 28.760000000000005,
+      "visual_goal_timestamp_s": 24.10499999999949,
+      "goal_odom_m": [
+        5.746988311029305,
+        0.085,
+        0.6030850608279299
+      ],
+      "status": "EVENT_NOT_EXECUTED"
+    },
+    {
+      "event": 19,
+      "side": 1,
+      "surface": "stairs_17",
+      "front_world_x_m": 5.8,
+      "back_world_x_m": 6.1,
+      "centre_world_x_m": 5.949999999999999,
+      "height_m": 0.44999999999999996,
+      "start_s": 29.320000000000007,
+      "end_s": 30.360000000000007,
+      "visual_goal_timestamp_s": 25.719999999999168,
+      "goal_odom_m": [
+        6.071386122369368,
+        -0.085,
+        0.4670705578653912
+      ],
+      "status": "EVENT_NOT_EXECUTED"
+    }
+  ],
+  "descending_records": [
+    {
+      "event": 13,
+      "side": 1,
+      "surface": "stairs_11",
+      "front_world_x_m": 4.0,
+      "back_world_x_m": 4.3,
+      "centre_world_x_m": 4.15,
+      "height_m": 1.3499999999999999,
+      "start_s": 19.72,
+      "end_s": 20.759999999999998,
+      "visual_goal_timestamp_s": 19.260000000000453,
+      "goal_odom_m": [
+        4.1970249774721955,
+        -0.085,
+        1.3443741523317847
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.0011629430499668914,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.104573706020597,
+        -0.08327350970869415,
+        1.3515466281902069
+      ],
+      "actual_sole_world_x_error_m": -0.045426293979403454,
+      "actual_tread_fraction": 0.34857902006865654,
+      "commanded_foot_reference_world_m": [
+        4.133519211157693,
+        -0.0759134036638057,
+        1.3463021138533615
+      ],
+      "commanded_reference_world_x_error_m": -0.016480788842307525,
+      "measured_sole_minus_reference_world_m": [
+        -0.028945505137095928,
+        -0.007360106044888459,
+        0.005244514336845363
+      ],
+      "sample_count": 16,
+      "sample_interval_s": [
+        20.83000000000014,
+        20.905000000000125
+      ]
+    },
+    {
+      "event": 14,
+      "side": 0,
+      "surface": "stairs_12",
+      "front_world_x_m": 4.3,
+      "back_world_x_m": 4.6,
+      "centre_world_x_m": 4.449999999999999,
+      "height_m": 1.2,
+      "start_s": 21.32,
+      "end_s": 22.36,
+      "visual_goal_timestamp_s": 20.79000000000015,
+      "goal_odom_m": [
+        4.502441156475264,
+        0.085,
+        1.192916117599004
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.009636206359889599,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.385489772975597,
+        0.0934016056195569,
+        1.2047081286100731
+      ],
+      "actual_sole_world_x_error_m": -0.06451022702440223,
+      "actual_tread_fraction": 0.2849659099186576,
+      "commanded_foot_reference_world_m": [
+        4.4249364176773405,
+        0.08840421589882648,
+        1.1957709241419476
+      ],
+      "commanded_reference_world_x_error_m": -0.025063582322658817,
+      "measured_sole_minus_reference_world_m": [
+        -0.039446644701743416,
+        0.004997389720730425,
+        0.008937204468125515
+      ],
+      "sample_count": 11,
+      "sample_interval_s": [
+        22.459999999999816,
+        22.509999999999806
+      ]
+    },
+    {
+      "event": 15,
+      "side": 1,
+      "surface": "stairs_13",
+      "front_world_x_m": 4.6,
+      "back_world_x_m": 4.9,
+      "centre_world_x_m": 4.75,
+      "height_m": 1.05,
+      "start_s": 22.92,
+      "end_s": 23.96,
+      "visual_goal_timestamp_s": 22.404999999999827,
+      "goal_odom_m": [
+        4.820573361029192,
+        -0.085,
+        1.0420830554306042
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.006077026405350239,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.682294933659776,
+        -0.06708754359333093,
+        1.051488724845818
+      ],
+      "actual_sole_world_x_error_m": -0.06770506634022411,
+      "actual_tread_fraction": 0.27431644553258683,
+      "commanded_foot_reference_world_m": [
+        4.7226386557383195,
+        -0.06621893560791996,
+        1.036115449281268
+      ],
+      "commanded_reference_world_x_error_m": -0.027361344261680465,
+      "measured_sole_minus_reference_world_m": [
+        -0.04034372207854364,
+        -0.0008686079854109685,
+        0.015373275564549926
+      ],
+      "sample_count": 15,
+      "sample_interval_s": [
+        24.0399999999995,
+        24.109999999999488
+      ]
+    },
+    {
+      "event": 16,
+      "side": 0,
+      "surface": "stairs_14",
+      "front_world_x_m": 4.9,
+      "back_world_x_m": 5.2,
+      "centre_world_x_m": 5.050000000000001,
+      "height_m": 0.8999999999999999,
+      "start_s": 24.520000000000003,
+      "end_s": 25.560000000000002,
+      "visual_goal_timestamp_s": 24.019999999999506,
+      "goal_odom_m": [
+        5.141779387788592,
+        0.085,
+        0.9000354147054598
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.009131783794065207,
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.006099217167752,
+        0.03632481171449958,
+        0.8991865210971368
+      ],
+      "actual_sole_world_x_error_m": -0.04390078283224863,
+      "actual_tread_fraction": 0.35366405722583927,
+      "commanded_foot_reference_world_m": [
+        5.0178623571007375,
+        0.05733705633981373,
+        0.883738542985613
+      ],
+      "commanded_reference_world_x_error_m": -0.03213764289926324,
+      "measured_sole_minus_reference_world_m": [
+        -0.01176313993298539,
+        -0.021012244625314147,
+        0.015447978111523764
+      ],
+      "sample_count": 21,
+      "sample_interval_s": [
+        25.60999999999919,
+        25.70999999999917
+      ]
+    },
+    {
+      "event": 17,
+      "side": 1,
+      "surface": "stairs_15",
+      "front_world_x_m": 5.2,
+      "back_world_x_m": 5.5,
+      "centre_world_x_m": 5.35,
+      "height_m": 0.75,
+      "start_s": 26.120000000000005,
+      "end_s": 27.160000000000004,
+      "visual_goal_timestamp_s": 25.719999999999168,
+      "goal_odom_m": [
+        5.473247437967947,
+        -0.085,
+        0.7654192476413535
+      ],
+      "visual_goal_world_x_error_at_start_m": -0.002799729069012713,
+      "status": "NO_FLAT_LOADED_LANDING_IN_WINDOW"
+    },
+    {
+      "event": 18,
+      "side": 0,
+      "surface": "stairs_16",
+      "front_world_x_m": 5.5,
+      "back_world_x_m": 5.8,
+      "centre_world_x_m": 5.65,
+      "height_m": 0.6,
+      "start_s": 27.720000000000006,
+      "end_s": 28.760000000000005,
+      "visual_goal_timestamp_s": 24.10499999999949,
+      "goal_odom_m": [
+        5.746988311029305,
+        0.085,
+        0.6030850608279299
+      ],
+      "status": "EVENT_NOT_EXECUTED"
+    },
+    {
+      "event": 19,
+      "side": 1,
+      "surface": "stairs_17",
+      "front_world_x_m": 5.8,
+      "back_world_x_m": 6.1,
+      "centre_world_x_m": 5.949999999999999,
+      "height_m": 0.44999999999999996,
+      "start_s": 29.320000000000007,
+      "end_s": 30.360000000000007,
+      "visual_goal_timestamp_s": 25.719999999999168,
+      "goal_odom_m": [
+        6.071386122369368,
+        -0.085,
+        0.4670705578653912
+      ],
+      "status": "EVENT_NOT_EXECUTED"
+    }
+  ],
+  "full_system_acceptance": false
+}

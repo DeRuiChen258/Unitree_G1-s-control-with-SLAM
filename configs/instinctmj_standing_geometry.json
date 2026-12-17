@@ -1,0 +1,97 @@
+{
+  "scope": "Legal stationary reset from original keyframe joint pose and exact own collision sole geometry; no episode response or altered force/limit",
+  "source_model": "results/runs/instinctmj_stairs15_boxes_down_seed702_v4/physics_audit/model.mjb",
+  "source_model_sha256": "8dfca210fe893781fe11dac4e4160ea11ea42bdc3ff262170cb0d55b96f38ea6",
+  "original_root_height_m": 0.9,
+  "exact_bottom_features": [
+    {
+      "geom": "robot/left_foot1_collision",
+      "bottom_z_m": 0.07660293866715098
+    },
+    {
+      "geom": "robot/left_foot2_collision",
+      "bottom_z_m": 0.07803848173273631
+    },
+    {
+      "geom": "robot/left_foot3_collision",
+      "bottom_z_m": 0.07599045020149114
+    },
+    {
+      "geom": "robot/left_foot4_collision",
+      "bottom_z_m": 0.07597844178835911
+    },
+    {
+      "geom": "robot/left_foot5_collision",
+      "bottom_z_m": 0.07599045020149114
+    },
+    {
+      "geom": "robot/left_foot6_collision",
+      "bottom_z_m": 0.07803848173273631
+    },
+    {
+      "geom": "robot/left_foot7_collision",
+      "bottom_z_m": 0.07660293866715098
+    },
+    {
+      "geom": "robot/right_foot1_collision",
+      "bottom_z_m": 0.07660293866715098
+    },
+    {
+      "geom": "robot/right_foot2_collision",
+      "bottom_z_m": 0.07803848173273631
+    },
+    {
+      "geom": "robot/right_foot3_collision",
+      "bottom_z_m": 0.07599045020149114
+    },
+    {
+      "geom": "robot/right_foot4_collision",
+      "bottom_z_m": 0.07597844178835911
+    },
+    {
+      "geom": "robot/right_foot5_collision",
+      "bottom_z_m": 0.07599045020149114
+    },
+    {
+      "geom": "robot/right_foot6_collision",
+      "bottom_z_m": 0.07803848173273631
+    },
+    {
+      "geom": "robot/right_foot7_collision",
+      "bottom_z_m": 0.07660293866715098
+    }
+  ],
+  "nominal_root_height_above_support_m": 0.8250215582116409,
+  "initial_sole_clearance_m": 0.001,
+  "keyframe_joint_position": [
+    0.0,
+    0.0,
+    0.0,
+    -0.312,
+    0.0,
+    0.0,
+    0.669,
+    -0.363,
+    0.0,
+    -0.312,
+    0.0,
+    0.0,
+    0.669,
+    -0.363,
+    0.0,
+    0.2,
+    0.2,
+    0.0,
+    0.6,
+    0.0,
+    0.0,
+    0.0,
+    0.2,
+    -0.2,
+    0.0,
+    0.6,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

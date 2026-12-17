@@ -1,0 +1,13 @@
+{
+  "scope": "Optional exact per-foot MPC resultant in original full WBC physical QP",
+  "files_sha256": {
+    "src/control.cpp": "2b6846832df81a0e294ecad2a91228f066d73c8672d5e065fe6c7266f708e5c4",
+    "include/visual/control.hpp": "b2e6ee9a193cd4930a5498004adc980cc095edb3669060682669043921812c8f",
+    "bindings/control_module.cpp": "a0f8869cf8627891fc6a501039e8186d46392e6caba305ad6dc5c52fc49b509a"
+  },
+  "api": "New final optional hard_contact_force_reference=false retains default behavior; true requires a finite2x3 reference; inactive feet still require zero reference",
+  "constraints": "Three equalities per active foot use sums of the same four material-point forces already in floating-base dynamics. All prior dynamics, contact rank, friction, joint position/velocity/barrier, actuator and self-separation constraints unchanged. No air-foot force variables. Row count matches construction.",
+  "ownership": "Failed QP copied only on failure into existing owned shared_ptr<QpProblem>; value matrices and row group strings only. Valid calls reset stale failure; retained Python shared references own their snapshots. No simulator handle, raw pointer, thread or private access added.",
+  "review": "23 hash-pinned raw own-model access lines unchanged; full control.cpp hash updated after review. No unresolved C++ issue found.",
+  "verification": "Normal/sanitized builds exit0; native2 normal and2 ASan/UBSan PASS; full180 PASS/source9 ASan PASS. Independent HiGHS confirms negative-normal reference conflicts with unchanged physical constraints; only offline reference removal restores feasibility."
+}

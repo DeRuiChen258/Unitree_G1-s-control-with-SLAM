@@ -1,0 +1,51 @@
+
+ORB-SLAM3 Copyright (C) 2017-2020 Carlos Campos, Richard Elvira, Juan J. Gómez, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+ORB-SLAM2 Copyright (C) 2014-2016 Raúl Mur-Artal, José M.M. Montiel and Juan D. Tardós, University of Zaragoza.
+This program comes with ABSOLUTELY NO WARRANTY;
+This is free software, and you are welcome to redistribute it
+under certain conditions. See LICENSE.txt.
+
+Input sensor was set to: RGB-D
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Initialization of Atlas from scratch 
+Creation of new map with id: 0
+Creation of new map with last KF id: 0
+Seq. Name: 
+
+Camera Parameters: 
+- Camera: Pinhole
+- Image scale: 1
+- fx: 213.791
+- fy: 213.791
+- cx: 159.5
+- cy: 119.5
+- k1: 0
+- k2: 0
+- p1: 0
+- p2: 0
+- k3: 0
+- fps: 15
+- color order: RGB (ignored if grayscale)
+
+Depth Threshold (Close/Far Points): 7.48393
+
+ORB Extractor Parameters: 
+- Number of Features: 1800
+- Scale Levels: 8
+- Scale Factor: 1.2
+- Initial Fast Threshold: 12
+- Minimum Fast Threshold: 5
+There are 1 cameras in the atlas
+Camera 0 is pinhole
+First KF:0; Map init KF:0
+New Map created with 1651 points
+Shutdown
+Starting to write the save binary file
+End to write save binary file
+
+Saving camera trajectory to /home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/mapping_v143_601/vision/slam/CameraTrajectory.txt ...
+
+Saving keyframe trajectory to /home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/mapping_v143_601/vision/slam/KeyFrameTrajectory.txt ...

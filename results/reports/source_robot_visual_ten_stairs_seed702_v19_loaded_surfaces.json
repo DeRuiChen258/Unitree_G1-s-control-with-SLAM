@@ -1,0 +1,7 @@
+{
+  "scope": "Post-exit union of physics steps with actual allowed loaded sole contact per stair; never summed across multiple contact points",
+  "loaded_support_duration_s": {
+    "stairs_up_0": 0.6900000000000005
+  },
+  "full_system_acceptance": false
+}

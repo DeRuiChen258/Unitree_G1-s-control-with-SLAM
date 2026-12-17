@@ -1,0 +1,23 @@
+{
+  "scope": "Offline physical sole height and arrival times. Never part of the actor.",
+  "rows": [
+    {
+      "event": 13,
+      "z_at_end_mm": 24.57,
+      "initial_loaded_contact_ms": 10,
+      "peak_local_pen_mm": 9.22
+    },
+    {
+      "event": 14,
+      "z_at_end_mm": 25.66,
+      "initial_loaded_contact_ms": 15,
+      "peak_local_pen_mm": 23.4
+    },
+    {
+      "event": 15,
+      "z_at_end_mm": 58.75,
+      "initial_loaded_contact_ms": 30,
+      "peak_local_pen_mm": 11.21
+    }
+  ]
+}

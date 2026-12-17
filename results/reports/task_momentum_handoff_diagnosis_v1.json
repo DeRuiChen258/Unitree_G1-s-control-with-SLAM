@@ -1,0 +1,139 @@
+{
+  "scope": "Exact logged MPC failure replay plus model force handoff diagnostic. No simulator state/GT. Not physical task acceptance.",
+  "run_id": "fusion_seed702_measured_moment_v80",
+  "exact_mpc_failure_reproduced": true,
+  "replay_status": "Initial QP could not be solved due to infeasibility!",
+  "failure_time_s": 20.62,
+  "samples": [
+    {
+      "timestamp": 20.34,
+      "contacts": [
+        1,
+        1
+      ],
+      "ranks": [
+        6,
+        6
+      ],
+      "ideal_measured_foot_load_N": [
+        0.36922144889831543,
+        323.4271545410156
+      ],
+      "mpc_acceleration": [
+        -0.9530996536516161,
+        -0.6176925006340009,
+        0.012648794912221817
+      ],
+      "wbc_model_acceleration_from_forces": [
+        -0.9451855406266374,
+        -0.6247093301888116,
+        0.05213594732564708
+      ],
+      "horizontal_error_mps2": 0.010576818140319962
+    },
+    {
+      "timestamp": 20.415,
+      "contacts": [
+        0,
+        1
+      ],
+      "ranks": [
+        0,
+        5
+      ],
+      "ideal_measured_foot_load_N": [
+        0.0,
+        320.571533203125
+      ],
+      "mpc_acceleration": [
+        -0.5627285757895762,
+        -1.022066588726074,
+        -0.10970400739992847
+      ],
+      "wbc_model_acceleration_from_forces": [
+        -0.48016085720703316,
+        0.8045407015710493,
+        -0.1490451199481697
+      ],
+      "horizontal_error_mps2": 1.8284724830082966
+    },
+    {
+      "timestamp": 20.490000000000002,
+      "contacts": [
+        0,
+        1
+      ],
+      "ranks": [
+        0,
+        5
+      ],
+      "ideal_measured_foot_load_N": [
+        0.0,
+        322.8629455566406
+      ],
+      "mpc_acceleration": [
+        -0.2114626600294212,
+        -1.9985342042470875,
+        0.04624558778823307
+      ],
+      "wbc_model_acceleration_from_forces": [
+        -0.25049465201833115,
+        0.8103683695555447,
+        -0.1218550359956545
+      ],
+      "horizontal_error_mps2": 2.8091737513926893
+    },
+    {
+      "timestamp": 20.565,
+      "contacts": [
+        0,
+        1
+      ],
+      "ranks": [
+        0,
+        5
+      ],
+      "ideal_measured_foot_load_N": [
+        0.0,
+        375.1673278808594
+      ],
+      "mpc_acceleration": [
+        0.12762922474110258,
+        -4.1244427913107815,
+        1.8556858654072776
+      ],
+      "wbc_model_acceleration_from_forces": [
+        0.0014629214395539313,
+        1.024008413600244,
+        1.4279838855031315
+      ],
+      "horizontal_error_mps2": 5.14999686848823
+    },
+    {
+      "timestamp": 20.615000000000002,
+      "contacts": [
+        0,
+        1
+      ],
+      "ranks": [
+        0,
+        5
+      ],
+      "ideal_measured_foot_load_N": [
+        0.0,
+        547.2367553710938
+      ],
+      "mpc_acceleration": [
+        0.18799778860374397,
+        -6.1105434368895315,
+        7.47322680383799
+      ],
+      "wbc_model_acceleration_from_forces": [
+        0.07689205704499465,
+        1.5155166619586737,
+        6.234212138682745
+      ],
+      "horizontal_error_mps2": 7.626869417711956
+    }
+  ]
+}

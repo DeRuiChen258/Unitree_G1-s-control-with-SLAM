@@ -1,0 +1,307 @@
+{
+  "scope": "Own-CAD encoder/estimate-only kinematic diagnostic; not actual motion/task success",
+  "source_run": "fusion_seed702_support_preload_v84",
+  "time_s": 16.7,
+  "target": [
+    0.007672764545805988,
+    -0.11463890184557846,
+    0.0747539886760032
+  ],
+  "minimum_required_margin_rad": 0.04,
+  "candidates": [
+    {
+      "pitch": 0.0,
+      "roll": 0.0,
+      "valid": false,
+      "position_error": 1.1891357088210435,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.0,
+      "roll": -0.1,
+      "valid": false,
+      "position_error": 1.1870815513046,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.0,
+      "roll": 0.1,
+      "valid": false,
+      "position_error": 1.191181952799307,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.0,
+      "roll": -0.2,
+      "valid": false,
+      "position_error": 1.184928885748034,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.0,
+      "roll": 0.2,
+      "valid": false,
+      "position_error": 1.1935419287619466,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.0,
+      "roll": -0.3,
+      "valid": false,
+      "position_error": 1.1826863439793798,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.0,
+      "roll": 0.3,
+      "valid": false,
+      "position_error": 1.1961540355676283,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": 0.0,
+      "valid": false,
+      "position_error": 1.1896929259540994,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": -0.1,
+      "valid": false,
+      "position_error": 1.1877390628004918,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": 0.1,
+      "valid": false,
+      "position_error": 1.191617699647522,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": -0.2,
+      "valid": false,
+      "position_error": 1.1857126975406311,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": 0.2,
+      "valid": false,
+      "position_error": 1.1937343508905833,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": -0.3,
+      "valid": false,
+      "position_error": 1.1836070005758226,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.1,
+      "roll": 0.3,
+      "valid": false,
+      "position_error": 1.1961980668733163,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": 0.0,
+      "valid": false,
+      "position_error": 1.1934659517626218,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": -0.1,
+      "valid": false,
+      "position_error": 1.1933202301994894,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": 0.1,
+      "valid": false,
+      "position_error": 1.1935678587571332,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": -0.2,
+      "valid": false,
+      "position_error": 1.1863873251153327,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": 0.2,
+      "valid": false,
+      "position_error": 1.1936221369406455,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": -0.3,
+      "valid": false,
+      "position_error": 1.1844231023985612,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.2,
+      "roll": 0.3,
+      "valid": false,
+      "position_error": 1.193722283397222,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": 0.0,
+      "valid": false,
+      "position_error": 1.1940134403470428,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": -0.1,
+      "valid": false,
+      "position_error": 1.193961634461058,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": 0.1,
+      "valid": false,
+      "position_error": 1.1940213679475247,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": -0.2,
+      "valid": false,
+      "position_error": 1.1938667093866129,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": 0.2,
+      "valid": false,
+      "position_error": 1.1939829996083762,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": -0.3,
+      "valid": false,
+      "position_error": 1.1937292760835245,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.3,
+      "roll": 0.3,
+      "valid": false,
+      "position_error": 1.193952362825794,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": 0.0,
+      "valid": false,
+      "position_error": 1.1945089563023168,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": -0.1,
+      "valid": false,
+      "position_error": 1.1945467661547537,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": 0.1,
+      "valid": false,
+      "position_error": 1.1944270428953225,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": -0.2,
+      "valid": false,
+      "position_error": 1.1945413215640175,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": 0.2,
+      "valid": false,
+      "position_error": 1.1943000629286489,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": -0.3,
+      "valid": false,
+      "position_error": 1.1944933672392766,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.4,
+      "roll": 0.3,
+      "valid": false,
+      "position_error": 1.1941527826397886,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": 0.0,
+      "valid": false,
+      "position_error": 1.194959599681239,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": -0.1,
+      "valid": false,
+      "position_error": 1.1950826447093033,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": 0.1,
+      "valid": false,
+      "position_error": 1.1947920308172704,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": -0.2,
+      "valid": false,
+      "position_error": 1.1951621798990624,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": 0.2,
+      "valid": false,
+      "position_error": 1.194578805547776,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": -0.3,
+      "valid": false,
+      "position_error": 1.1951991114904645,
+      "minimum_margin": 0.004999999999999893
+    },
+    {
+      "pitch": 0.5,
+      "roll": 0.3,
+      "valid": false,
+      "position_error": 1.1943282287868553,
+      "minimum_margin": 0.004999999999999893
+    }
+  ]
+}

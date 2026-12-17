@@ -1,0 +1,42 @@
+{
+  "request": "\u589e\u52a0\u6d4b\u8bd5\u53f0\u9636\u7ea7\u6570\u523010\u4e2a",
+  "implementation": {
+    "tasks": [
+      "task03",
+      "task06"
+    ],
+    "ascent_risers": 10,
+    "descent_risers": 10,
+    "rise_m": 0.15,
+    "top_above_floor_m": 1.5,
+    "tread_m_range": [
+      0.38,
+      0.43
+    ],
+    "platform_m": 0.8,
+    "descent_detail": "Nine authored descending boxes plus final descent to unchanged floor"
+  },
+  "verification": {
+    "method": "Direct physical transformed USD vertex checks, tests/test_stair_scene.py",
+    "seeds": [
+      701,
+      702,
+      703,
+      704,
+      705
+    ],
+    "authored_scenes": 10,
+    "checks": [
+      "ten15cm rises each way",
+      "top height1.5m",
+      "continuous neighbouring tread surfaces",
+      "physical collision enabled",
+      "exact matching visible meshes",
+      "goal remains inside physical walls and floor"
+    ],
+    "status": "PASS",
+    "log": "logs/test_stair_contact_horizon_all_v5.log"
+  },
+  "online_boundary": "Course metadata is simulator/evaluator only; actor goals continue from actual RGB-D map",
+  "motion_status": "NOT_PASSED; v4/v5 failed before staircase ascent. Geometry PASS is not locomotion PASS."
+}

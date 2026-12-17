@@ -1,0 +1,14 @@
+{
+  "scope": "Actual loaded-sole contact steps union per surface, no planned proxy or per-point sum",
+  "loaded_support_duration_s": {
+    "stairs_0": 1.8949999999999816,
+    "stairs_1": 1.8949999999999816,
+    "stairs_2": 1.8899999999999817,
+    "stairs_3": 1.8899999999999817,
+    "stairs_4": 1.8849999999999818,
+    "stairs_5": 1.8849999999999818,
+    "stairs_6": 1.8549999999999824,
+    "stairs_7": 0.17500000000000007
+  },
+  "full_system_acceptance": false
+}

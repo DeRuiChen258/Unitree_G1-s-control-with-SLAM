@@ -1,0 +1,8 @@
+{
+  "scope": "Post-exit actual allowed sole contacts on source MuJoCo world geometry; no planned-contact proxy",
+  "allowed_stair_support_duration_s": {
+    "stairs_up_0": 1.96499999999998
+  },
+  "full_system_acceptance": false,
+  "superseded": "Initial diagnostic summed individual contact points. Correct union-of-physics-steps result is source_robot_visual_ten_stairs_seed702_v19_loaded_surfaces.json. Do not use prior durations."
+}

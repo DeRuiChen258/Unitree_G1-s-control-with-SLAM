@@ -1,0 +1,108 @@
+{
+  "source_run": "results/runs/instinctmj_stairs15_boxes_down_seed702_v5",
+  "method": "Original factory action scale and original model init_state offset applied to recorded raw actions, in original entity joint order",
+  "action_cfg_clip": null,
+  "out_of_range_targets": [
+    {
+      "joint": "waist_pitch_joint",
+      "min_target_rad": -0.6664860464247727,
+      "max_target_rad": 0.6784413265669507,
+      "model_range_rad": [
+        -0.52,
+        0.52
+      ],
+      "max_target_excess_rad": 0.15844132656695065
+    },
+    {
+      "joint": "waist_roll_joint",
+      "min_target_rad": -0.8803109217683903,
+      "max_target_rad": 0.4948857647896757,
+      "model_range_rad": [
+        -0.52,
+        0.52
+      ],
+      "max_target_excess_rad": 0.3603109217683903
+    },
+    {
+      "joint": "left_hip_pitch_joint",
+      "min_target_rad": -2.7100700336782277,
+      "max_target_rad": 1.4494880525411813,
+      "model_range_rad": [
+        -2.5307,
+        2.8798
+      ],
+      "max_target_excess_rad": 0.1793700336782278
+    },
+    {
+      "joint": "left_hip_roll_joint",
+      "min_target_rad": -0.6111035829977562,
+      "max_target_rad": 0.6837563508719167,
+      "model_range_rad": [
+        -0.5236,
+        2.9671
+      ],
+      "max_target_excess_rad": 0.08750358299775629
+    },
+    {
+      "joint": "left_knee_joint",
+      "min_target_rad": -0.3112223923024118,
+      "max_target_rad": 2.6822846509155656,
+      "model_range_rad": [
+        -0.087267,
+        2.8798
+      ],
+      "max_target_excess_rad": 0.2239553923024118
+    },
+    {
+      "joint": "left_ankle_pitch_joint",
+      "min_target_rad": -1.4728459011214292,
+      "max_target_rad": 2.3366203831616876,
+      "model_range_rad": [
+        -0.87267,
+        0.5236
+      ],
+      "max_target_excess_rad": 1.8130203831616876
+    },
+    {
+      "joint": "left_ankle_roll_joint",
+      "min_target_rad": -0.9800337066857936,
+      "max_target_rad": 0.889683708316727,
+      "model_range_rad": [
+        -0.2618,
+        0.2618
+      ],
+      "max_target_excess_rad": 0.7182337066857936
+    },
+    {
+      "joint": "right_knee_joint",
+      "min_target_rad": -0.3208735785343362,
+      "max_target_rad": 2.5298691624587013,
+      "model_range_rad": [
+        -0.087267,
+        2.8798
+      ],
+      "max_target_excess_rad": 0.2336065785343362
+    },
+    {
+      "joint": "right_ankle_pitch_joint",
+      "min_target_rad": -1.4166848868769373,
+      "max_target_rad": 1.94779655063765,
+      "model_range_rad": [
+        -0.87267,
+        0.5236
+      ],
+      "max_target_excess_rad": 1.42419655063765
+    },
+    {
+      "joint": "right_ankle_roll_joint",
+      "min_target_rad": -0.801892310443569,
+      "max_target_rad": 0.31242029292902374,
+      "model_range_rad": [
+        -0.2618,
+        0.2618
+      ],
+      "max_target_excess_rad": 0.5400923104435691
+    }
+  ],
+  "scope": "Offline target diagnosis; original controller/physics evidence retained. No target changes applied."
+}

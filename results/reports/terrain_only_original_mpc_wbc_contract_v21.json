@@ -1,0 +1,35 @@
+{
+  "scope": "Vision terrain geometry only; actual original MPC project scheduler and original WBC action/control",
+  "vision_output_fields": [
+    "timestamp_s",
+    "section_y_m",
+    "front_x_m",
+    "back_x_m",
+    "height_m",
+    "front_bracket_m",
+    "back_bracket_m"
+  ],
+  "mpc_project": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/MPC/Low_Level_balance",
+  "mpc_actual_called_interfaces": [
+    "cb_policy.scheduler.SkillScheduler.request",
+    "cb_common.types.RobotState",
+    "cb_common.types.SkillCommand"
+  ],
+  "wbc_actual_called_interfaces": [
+    "AlternatingStairs.plan",
+    "AlternatingStairs.build_preview",
+    "AlternatingStairs.step",
+    "InverseDynamics.solve",
+    "Robot.apply"
+  ],
+  "important_scope": "MPC source provides skill/control scheduling, not an identified generic rolling-QP solver. Original WBC owns COM preview and inverse dynamics; no false mathematical-MPC claim.",
+  "tests": {
+    "full": 194,
+    "asan": 10,
+    "privilege": "PASS",
+    "native_motion_sha": "UNCHANGED"
+  },
+  "physical_run": "results/runs/terrain_only_original_mpc_wbc_ten_stairs_seed702_v21",
+  "motion_acceptance": "PENDING actual exit",
+  "full_system_acceptance": false
+}

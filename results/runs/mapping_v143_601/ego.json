@@ -1,0 +1,13 @@
+{
+  "task": "task01",
+  "seed": 601,
+  "run_id": "mapping_v143_601",
+  "started_utc": "2026-12-13T14:00:20.604224+00:00",
+  "ended_utc": "2026-12-13T14:01:49.859061+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": null,
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

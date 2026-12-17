@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "pass_integrity": true,
+    "source_tree_sha256": "771990de75a1a9915f5c055196907873b981741e924d12fbcf52ecca09d169bf",
+    "archive_sha256": "493c348d4dd7eb41ad1184208e61d8c6e4b0e983d4414003089de379550371f4",
+    "members": 356
+  },
+  "sensors": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": true,
+    "streams": {
+      "head_rgb": {
+        "frames": 88,
+        "first_timestamp": 0.0,
+        "last_timestamp": 6.96,
+        "sha256": "64cef3d89d6f2ab60955d93442dce00215d9a9acc0fe8fa00ecfe2d3cb1b4c22"
+      },
+      "head_depth": {
+        "frames": 88,
+        "first_timestamp": 0.0,
+        "last_timestamp": 6.96,
+        "sha256": "e397210818178a58199ab6ff9dd4bcd067a9adadd3f2221fa06d441d55d26615"
+      },
+      "terrain_depth": {
+        "frames": 88,
+        "first_timestamp": 0.0,
+        "last_timestamp": 6.96,
+        "sha256": "e5501120b0c25b9a1ce3b824394ac908ca8951e3a00c0ba2df12904ec1bdc9f5"
+      },
+      "policy_depth": {
+        "frames": 350,
+        "first_timestamp": 0.0,
+        "last_timestamp": 6.98,
+        "sha256": "889e1604b38f631fa4c066cc19beeeea10685c76ed68332e4ad8299bc8fca309"
+      }
+    }
+  },
+  "ego": {
+    "pass_integrity": true,
+    "sha256": "5c307a9969d602128adc4ba7fd783f9024639d9b83ebab6435a0952d28607e16",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/1",
+      "duration": "7.000000",
+      "nb_read_frames": "175"
+    },
+    "simulated_seconds": 7.000000000000001,
+    "frame_period_s": 0.04,
+    "raw_camera_alignment": {
+      "status": "EXACT_25HZ_HOLD_REENCODE_SHA256",
+      "raw_camera_frames": 88,
+      "mp4_frames": 175,
+      "held_frames": 87
+    },
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  },
+  "body": {
+    "pass_integrity": true,
+    "sha256": "1819d5336b1bbbb290d097d86806bcdc78b43f946c18a9b2ae5893cc820be2bd",
+    "stream": {
+      "width": 960,
+      "height": 540,
+      "avg_frame_rate": "25/1",
+      "duration": "7.000000",
+      "nb_read_frames": "175"
+    },
+    "simulated_seconds": 7.000000000000001,
+    "frame_period_s": 0.04,
+    "raw_camera_alignment": null,
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  }
+}

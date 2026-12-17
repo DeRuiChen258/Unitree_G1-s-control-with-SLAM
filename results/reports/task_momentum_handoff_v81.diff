@@ -1,0 +1,37 @@
+--- v80
++++ v81
+@@ -359,11 +359,13 @@
+ WbcResult WholeBodyController::solve(const V3& cref,const V3& cv,const V3& ca,const M3& torso,
+  const Eigen::Matrix<double,2,3>& feet,const Eigen::Matrix<double,2,3>& fv,const Eigen::Matrix<double,2,3>& fa,
+  const std::vector<M3>& rotation,const Eigen::Vector2i& contacts,const Eigen::Matrix<double,2,3>& normals,
+- double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference,double joint_reserve,double barrier_gain,bool material_kinematics){
++ double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference,double joint_reserve,double barrier_gain,bool material_kinematics,
++ const V3& momentum_rate,double moment_weight){
+     require(mu>0&&mu<=2&&rotation.size()==2&&hands.rows()==int(hand_bodies.size())&&hands.cols()==3,"WBC contact/task input");
+     require(pelvis_reference.size()==0||(pelvis_reference.rows()==3&&pelvis_reference.cols()==3&&pelvis_reference.allFinite()),"WBC pelvis task");
+     require(std::isfinite(joint_reserve)&&joint_reserve>=0.&&joint_reserve<=.15
+         &&std::isfinite(barrier_gain)&&barrier_gain>=0.&&barrier_gain<=40.,"WBC joint reserve/barrier gain");
++    require(momentum_rate.allFinite()&&std::isfinite(moment_weight)&&moment_weight>=0.,"WBC centroidal moment reference/weight");
+     // Contact mode changes alter the number of physical force variables;
+     // initialize a new working set rather than carrying a stale contact set.
+     if(contacts!=previous_contacts_){solver_.reset();previous_contacts_=contacts;}
+@@ -435,6 +437,19 @@
+                 Jf.block(force_offset[side]+3*corner,0,3,nv)=m.jacobian(body,points.row(corner).transpose());
+         }
+     }
++    if(moment_weight>0.){
++        // Carry the MPC's angular-momentum dynamics into the same physical
++        // contact-force variables used by floating-base inverse dynamics.
++        // Units are angular momentum rate per unit mass (m^2/s^2).
++        Mat moment=Mat::Zero(3,nx);
++        for(int side=0;side<2;++side)if(contacts[side])for(int corner=0;corner<4;++corner){
++            V3 r=force_positions.row(4*side+corner).transpose()-state.com;M3 cross;
++            cross<<0.,-r.z(),r.y(),r.z(),0.,-r.x(),-r.y(),r.x(),0.;
++            moment.block<3,3>(0,nv+force_offset[side]+3*corner)=cross/state.mass;
++        }
++        P.noalias()+=moment_weight*moment.transpose()*moment;
++        q.noalias()-=moment_weight*moment.transpose()*momentum_rate;
++    }
+     for(int i=0;i<hands.rows();++i){int body=m.body_id(hand_bodies[i]);V3 p=m.body_position(body);Mat J=m.jacobian(body,p);
+         task(J,100*(hands.row(i).transpose()-p)-20*J*velocity-m.jacobian_dot(body,p)*velocity,2.);}
+     A.block(0,0,6,nv)=M.topRows(6);A.block(0,nv,6,nf)=-Jf.leftCols(6).transpose();lo.head(6)=hi.head(6)=-bias.head(6);

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "scope": "Current measured support preload inside MPC and actual foot resultant handoff to WBC",
+  "design": "docs/superpowers/specs/2026-12-04-measured-support-preload-design.md",
+  "finding": "v80 weak-contact unload caused single-edge MPC failure; moment-priority attempts v81\u201383 failed, including real joint violation in v83. Current actor restores defaultCOM30/moment0.",
+  "changes": [
+    "Optional nx2 positive normal-force lower bounds only where contact schedule is1; point normal-force or material total-normal-force bound. Existing per-corner nonnegativity/friction and600N foot maximum unchanged.",
+    "Cautious schedule repeats only current measured contact evidence; desired preload .08mg, SHIFT release foot .02mg. No air/future-contact force. Floor changes invalidate cached plan.",
+    "Optional WBC2x3 foot resultant tracking objective uses only existing actual CAD point-force variables; coefficient10 in actor, all dynamics/friction/joint/torque/self constraints unchanged. Default empty/0 retains old QP.",
+    "Exact failing WBC model/reference/nominal/real actuatorcaps logged for independent replay; cached MPC origins and floor recorded."
+  ],
+  "review": [
+    "All reference/weight/shape/finite checks occur before variable indexing; positive floor on inactive foot and nonzero WBC force target on inactive foot rejected.",
+    "Force costs use owned local Eigen matrices and const reference inputs; objective updates noalias safe, no raw ownership/thread changes.",
+    "Foot-force target is a finite-cost preference, not measured truth. Measured load and unchanged loaded-flat transfer gates remain the only physical gate.",
+    "No new private own-model access; original21 access lines checked byteSHA identical, qualificationversion10.",
+    "Source diff support_preload_v84.diff inspected; default horizon and WBC constraints unchanged, no simulator state/geometry or evaluator input."
+  ],
+  "validation": {
+    "related": "26 PASS logs/test_support_preload_v84.log",
+    "full": "148 PASS logs/test_support_preload_all_v84.log",
+    "sanitizer": "88 PASS logs/test_sanitize_support_preload_v84.log",
+    "default_compatibility": "24solves/max1.9394e-15 native_material_wrench_default_compatibility_v11.json",
+    "privilege": "qualifiedPASS/raw21/unreviewed0 privilege_support_preload_v20.json",
+    "physical": "Pending v84"
+  },
+  "sha256": {
+    "src/centroidal.cpp": "e637f8371a586acf06a97170a58fdc322ceea86a2fbc179524bfd4efe7efecb4",
+    "src/control.cpp": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064",
+    "include/visual/control.hpp": "6400603fb8219add39552ab45c0888da1097e06f19c2ac22b34514b5c097b064",
+    "bindings/control_module.cpp": "aa990c7110f2e9181600d109035178c27efd936bfb4f8c3b5a22af790559b0f2",
+    "python/visual_runtime/fusion.py": "3b4111ece369417d9a912932a63bdd46672760ab34489794fdb3c46c449b523d",
+    "tests/test_material_wrench.py": "1aaaa241d4b953dbe3e642014e0133ce6fd5ecd140cf8877a73309c77cec23ad",
+    "tests/test_material_kinematics.py": "c4ad6ff4a9aa988b14ef6044cc0f6aaf427493422b795ad2aa990490dd7668bb"
+  }
+}

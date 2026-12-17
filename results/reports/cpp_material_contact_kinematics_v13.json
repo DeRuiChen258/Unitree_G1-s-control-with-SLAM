@@ -1,0 +1,41 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Opt-in material-point contact kinematics in full-task WBC; not physics proof",
+  "issue": {
+    "severity": "Major",
+    "reason": "Force geometry used actual two-point edge but contact kinematics imposed a rigid six-DoF sole. v76 SHIFT remained stable but could never recover full flat patch, correctly refused lift. Fixed6DoF contacts also prescribed nonzero contact-point acceleration when trying to flatten.",
+    "patch": "Use current own-CAD point Jacobians, damp current point velocity, QR-select independent constraints (point3/edge5/patch6), and track foot pose as a soft task. The edge keeps its free physical pivot. Default legacy6DoF mode remains unchanged."
+  },
+  "checks": {
+    "no_scene_or_GT_contact_information": true,
+    "same_CAD_points_for_force_and_kinematics": true,
+    "rank_reduction_removes_only_linear_dependence": true,
+    "positive_force_friction_joint_dynamics_bounds_retained": true,
+    "solver_reinitializes_on_constraint_dimension_change": true,
+    "QR_and_Eigen_basis_owning_values": true,
+    "raw_private_own_model_access_21_lines_unchanged": true,
+    "no_material_point_force_in_air": true
+  },
+  "limitations": [
+    "Instantaneous point no-slip approximation on small CAD sole spheres; not a full rolling-contact complementarity or inclined terrain proof",
+    "Kinematic model success does not establish physical flattening or full task success"
+  ],
+  "sha256": {
+    "src/control.cpp": "8d799805bac2650045125008b80be060fabf26647c57b34761e7d4854ce3117f",
+    "include/visual/control.hpp": "1c3c11d3a208960624dab6bfead2ebe32474abb9ebe12e6eb2f89de6968f95bb",
+    "bindings/control_module.cpp": "996d4b366f402156b8c999a904066a0d298e5273a6b5a1e219ac9d9c5ad628e4",
+    "python/visual_runtime/fusion.py": "804599223fc8a2e0431fdffe67603e816ad88c892baf2663c293c47573f0178b",
+    "tests/test_material_kinematics.py": "ea0411e50d182c3b2156f5164c89b5f9c7fd6afa6abe257273808c174b0d9d94"
+  },
+  "diff_control": "--- v76/src/control.cpp\n\n+++ current/src/control.cpp\n\n@@ -359,7 +359,7 @@\n\n WbcResult WholeBodyController::solve(const V3& cref,const V3& cv,const V3& ca,const M3& torso,\n  const Eigen::Matrix<double,2,3>& feet,const Eigen::Matrix<double,2,3>& fv,const Eigen::Matrix<double,2,3>& fa,\n  const std::vector<M3>& rotation,const Eigen::Vector2i& contacts,const Eigen::Matrix<double,2,3>& normals,\n- double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference,double joint_reserve,double barrier_gain){\n+ double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference,double joint_reserve,double barrier_gain,bool material_kinematics){\n     require(mu>0&&mu<=2&&rotation.size()==2&&hands.rows()==int(hand_bodies.size())&&hands.cols()==3,\"WBC contact/task input\");\n     require(pelvis_reference.size()==0||(pelvis_reference.rows()==3&&pelvis_reference.cols()==3&&pelvis_reference.allFinite()),\"WBC pelvis task\");\n     require(std::isfinite(joint_reserve)&&joint_reserve>=0.&&joint_reserve<=.15\n@@ -369,7 +369,28 @@\n\n     if(contacts!=previous_contacts_){solver_.reset();previous_contacts_=contacts;}\n     auto& m=model_;auto state=m.state();Mat separation=m.self_separation();\n     int active=int(contacts[0]!=0)+int(contacts[1]!=0),nf=12*active;\n-    int nv=m.nv(),nu=m.nu(),nx=nv+nf,nc=6+6*active+nu+nu+nu+20*active+int(separation.rows())+(barrier_gain>0.?nu:0);\n+    int nv=m.nv(),nu=m.nu(),nx=nv+nf,contact_rows=6*active;\n+    std::vector<Mat> point_jacobians(2),contact_basis(2);std::vector<Vec> contact_rhs(2);\n+    Eigen::Vector2i ranks=Eigen::Vector2i::Zero();\n+    if(material_kinematics){\n+        contact_rows=0;Vec velocity=m.generalized_velocity();\n+        for(int side=0;side<2;++side)if(contacts[side]){\n+            Mat points=m.sole_force_points(side);Mat& J=point_jacobians[side];J.resize(12,nv);Vec rhs(12);\n+            for(int corner=0;corner<4;++corner){V3 point=points.row(corner).transpose();\n+                J.block(3*corner,0,3,nv)=m.jacobian(m.foot(side),point);\n+                rhs.segment<3>(3*corner)=-20.*J.block(3*corner,0,3,nv)*velocity-m.jacobian_dot(m.foot(side),point)*velocity;\n+            }\n+            // Select independent material-point translation rows: a point\n+            // constrains3 DoF, an edge5, a flat patch6. Never weld a line\n+            // contact into a six-DoF rigid sole; it must be able to flatten.\n+            Eigen::ColPivHouseholderQR<Mat> qr(J.transpose());qr.setThreshold(1e-9);\n+            int rank=qr.rank();require(rank>=3&&rank<=6,\"material contact kinematic rank\");ranks[side]=rank;\n+            contact_basis[side].resize(rank,nv);contact_rhs[side].resize(rank);\n+            for(int i=0;i<rank;++i){int selected=qr.colsPermutation().indices()[i];contact_basis[side].row(i)=J.row(selected);contact_rhs[side][i]=rhs[selected];}\n+            contact_rows+=rank;\n+        }\n+    }else for(int side=0;side<2;++side)if(contacts[side])ranks[side]=6;\n+    int nc=6+contact_rows+nu+nu+nu+20*active+int(separation.rows())+(barrier_gain>0.?nu:0);\n     int force_offset[2]={-1,-1},offset=0;\n     for(int side=0;side<2;++side)if(contacts[side]){force_offset[side]=offset;offset+=12;}\n     // Strict force regularization removes the nearly free corner-force null\n@@ -398,7 +419,10 @@\n\n         int body=m.foot(side);V3 point=state.feet.row(side);Mat J=m.jacobian(body,point),R=m.jacobian(body,point,true);\n         V3 linear=fa.row(side).transpose()+150*(feet.row(side).transpose()-point)+25*(fv.row(side).transpose()-J*velocity)-m.jacobian_dot(body,point)*velocity;\n         V3 angular=100*orientation_error(state.foot_rotation[side],rotation[side])-20*R*velocity-m.jacobian_dot(body,point,true)*velocity;\n-        if(contacts[side]){A.block(row,0,3,nv)=J;lo.segment<3>(row)=hi.segment<3>(row)=linear;\n+        if(contacts[side]&&material_kinematics){int rank=ranks[side];\n+            A.block(row,0,rank,nv)=contact_basis[side];lo.segment(row,rank)=hi.segment(row,rank)=contact_rhs[side];row+=rank;\n+            task(J,linear,25.);task(R,angular,12.);\n+        }else if(contacts[side]){A.block(row,0,3,nv)=J;lo.segment<3>(row)=hi.segment<3>(row)=linear;\n             A.block(row+3,0,3,nv)=R;lo.segment<3>(row+3)=hi.segment<3>(row+3)=angular;row+=6;}\n         else{task(J,linear,25.);task(R,angular,1.5);}\n         if(contacts[side]){\n@@ -440,7 +464,7 @@\n\n         lo.segment(row,separation.rows())=separation.col(nv);row+=separation.rows();\n     }\n     require(row==nc,\"WBC internal rows\");WbcResult out;out.qp=solver_.solve(P,q,A,lo,hi,1e-4,.02);\n-    out.torque=Vec::Zero(nu);out.acceleration=Vec::Zero(nv);out.forces.setZero();out.force_positions=force_positions;\n+    out.torque=Vec::Zero(nu);out.acceleration=Vec::Zero(nv);out.forces.setZero();out.force_positions=force_positions;out.contact_kinematic_rank=ranks;\n     if(out.qp.valid){out.acceleration=out.qp.x.head(nv);\n         for(int i=0;i<nu;++i)out.torque[i]=motor.row(i).dot(out.qp.x)+bias[m.velocity_indices()[i]];\n         for(int side=0;side<2;++side)if(contacts[side])for(int corner=0;corner<4;++corner)",
+  "validation": {
+    "related_tests": "29 PASS logs/test_material_kinematics_v77.log",
+    "full_tests": "140 PASS logs/test_material_kinematics_corrected_all_v77.log",
+    "sanitizer": "80 PASS logs/test_sanitize_material_kinematics_corrected_v77.log",
+    "default_compatibility": "24 valid solves, max1.9394208461420703e-15; native_material_wrench_default_compatibility_v5.json",
+    "privilege": "Qualified PASS/raw21 retained/unreviewed0; privilege_material_kinematics_v13.json",
+    "physical": "Pending v77"
+  },
+  "test_correction": "Initial moving-edge test used an unbound jacobian_dot API; failed logs preserved. Replaced with an independent finite difference of material-attached point Jacobians along a compatible nonzero pivot velocity; both full and sanitizer suites passed."
+}

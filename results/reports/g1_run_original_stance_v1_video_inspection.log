@@ -1,0 +1,24 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/g1_run_original_stance_speed2_v1/body.mp4",
+  "sha256": "f07630f2d36d1b7fe88b2706c17b31455df2590b2f01b2d55857761cb9d20ed2",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "25/1",
+    "duration": "8.000000",
+    "nb_read_frames": "200"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    0.4,
+    1.8399999999999999,
+    3.28,
+    4.720000000000001,
+    6.16,
+    7.6000000000000005
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "PENDING: inspect actual frames for head/hands/feet/terrain and occlusion",
+  "physics_or_task_acceptance": false
+}

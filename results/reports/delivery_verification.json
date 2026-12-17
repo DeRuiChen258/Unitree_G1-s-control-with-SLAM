@@ -1,0 +1,57 @@
+{
+  "utc": "2026-12-02T08:49:06.496612+00:00",
+  "commands": [
+    {
+      "argv": [
+        "bash",
+        "scripts/build.sh"
+      ],
+      "cwd": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual",
+      "exit_code": 0,
+      "log": "logs/reproduction_build.log",
+      "wall_seconds": 4.354119514000558
+    },
+    {
+      "argv": [
+        "/home/violet/WorkSpace/miniconda/envs/unitree_rt/bin/python",
+        "scripts/audit_privilege.py"
+      ],
+      "cwd": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual",
+      "exit_code": 0,
+      "log": "logs/reproduction_privilege.log",
+      "wall_seconds": 0.025044960000741412
+    },
+    {
+      "argv": [
+        "/home/violet/WorkSpace/miniconda/envs/unitree_rt/bin/python",
+        "scripts/audit_videos.py"
+      ],
+      "cwd": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual",
+      "exit_code": 0,
+      "log": "logs/reproduction_videos.log",
+      "wall_seconds": 0.07210589500027709
+    },
+    {
+      "argv": [
+        "/home/violet/WorkSpace/miniconda/envs/unitree_rt/bin/python",
+        "scripts/trace_requirements.py"
+      ],
+      "cwd": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual",
+      "exit_code": 0,
+      "log": "logs/reproduction_traceability.log",
+      "wall_seconds": 0.018025495000074443
+    }
+  ],
+  "external": {
+    "checked_files": 6502,
+    "changed_or_missing": [],
+    "status": "PASS",
+    "scope": "Only enumerated dependency files"
+  },
+  "missing_files": [],
+  "missing_evidence_paths": [],
+  "requirements_rows": 278,
+  "project_complete": false,
+  "scope": "Partial native/sensor delivery verification, not seven-task acceptance",
+  "status": "PASS"
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "Exact allowed-sensor/reference WBC probe; hardware-only caps from schema. No simulator/scene/GT trajectory. Not physical task acceptance.",
+  "run_id": "fusion_seed702_swing_reachability_v85",
+  "timestamp": 13.175,
+  "baseline_exact_torque_parity_pass": true,
+  "baseline_torque_max_error_Nm": 8.615330671091215e-14,
+  "knee_position_rad": -0.0473615825176239,
+  "IK_knee_position_rad": 0.9126384174823761,
+  "foot_acceleration_target": [
+    2.575013222338435,
+    0.8625671914741933,
+    4.841452203216612
+  ],
+  "foot_angular_acceleration_target": [
+    -4.079247979922498,
+    49.20710128055295,
+    -5.279291148363506
+  ],
+  "samples": [
+    {
+      "mode": "original_nominal",
+      "force_weight": 10.0,
+      "swing_orientation_weight": 1.5,
+      "valid": true,
+      "violation": 5.329070518200751e-15,
+      "knee_acceleration_radps2": 0.01290887987424949,
+      "foot_acceleration_mps2": [
+        -0.0017980338211712242,
+        0.0031921192375246902,
+        -0.010265049451308357
+      ],
+      "foot_linear_error": 5.560363483126636,
+      "foot_angular_error": 49.66910724224186,
+      "torque_trace_max_abs_error_Nm": 8.615330671091215e-14
+    },
+    {
+      "mode": "original_nominal",
+      "force_weight": 10.0,
+      "swing_orientation_weight": 3.0,
+      "valid": true,
+      "violation": 5.329070518200751e-15,
+      "knee_acceleration_radps2": 0.01290887987424949,
+      "foot_acceleration_mps2": [
+        -0.802199177976502,
+        -0.20748259259486018,
+        -0.7891804548253157
+      ],
+      "foot_linear_error": 6.652412665118987,
+      "foot_angular_error": 28.607241805060845,
+      "torque_trace_max_abs_error_Nm": 1.1065265447656785
+    },
+    {
+      "mode": "original_nominal",
+      "force_weight": 10.0,
+      "swing_orientation_weight": 6.0,
+      "valid": true,
+      "violation": 5.684341886080802e-14,
+      "knee_acceleration_radps2": 0.01290887987424949,
+      "foot_acceleration_mps2": [
+        -1.3575547161638715,
+        -0.3967979016249289,
+        -1.6977304970270763
+      ],
+      "foot_linear_error": 7.733821915186512,
+      "foot_angular_error": 8.384659992916658,
+      "torque_trace_max_abs_error_Nm": 1.6726691559680695
+    },
+    {
+      "mode": "original_nominal",
+      "force_weight": 10.0,
+      "swing_orientation_weight": 12.0,
+      "valid": true,
+      "violation": 5.485019236427398e-15,
+      "knee_acceleration_radps2": 0.01290887987424949,
+      "foot_acceleration_mps2": [
+        -1.5276570646859648,
+        -0.4548101331419928,
+        -1.9760092019817386
+      ],
+      "foot_linear_error": 8.065058369957086,
+      "foot_angular_error": 2.190581178369316,
+      "torque_trace_max_abs_error_Nm": 1.8956288592569948
+    },
+    {
+      "mode": "original_nominal",
+      "force_weight": 10.0,
+      "swing_orientation_weight": 25.0,
+      "valid": true,
+      "violation": 5.684341886080802e-14,
+      "knee_acceleration_radps2": 0.01290887987424949,
+      "foot_acceleration_mps2": [
+        -1.5737924426135235,
+        -0.4705460417326565,
+        -2.051483956370723
+      ],
+      "foot_linear_error": 8.154897193603073,
+      "foot_angular_error": 0.5106101114602708,
+      "torque_trace_max_abs_error_Nm": 1.9561290247715917
+    }
+  ]
+}

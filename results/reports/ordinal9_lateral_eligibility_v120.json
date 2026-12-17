@@ -1,0 +1,46 @@
+{
+  "scope": "Ordinal-9 lateral camera/encoder qualification record, post-exit only.",
+  "run": "results/runs/descent_progressive_v120",
+  "event": 21,
+  "descending_ordinal": 9,
+  "landing_window_s": [
+    33.54,
+    33.69
+  ],
+  "paired_measurement_status": "No qualified bilateral section at the ordinal-9 tread x interval and height in the same loaded frames. Other lateral edge segments exist but belong to other x spans/heights; no XY residual is reported.",
+  "samples": [
+    {
+      "timestamp_s": 33.59999999999874,
+      "sequence": 421,
+      "terrain_lateral_edge_segments": 15,
+      "target_x_height_pair_found": false
+    },
+    {
+      "timestamp_s": 33.67999999999878,
+      "sequence": 422,
+      "terrain_lateral_edge_segments": 14,
+      "target_x_height_pair_found": false
+    }
+  ],
+  "prior_bracket": {
+    "flat_loaded_y_trim_m": 0.019013479189736587,
+    "nonflat_y_trim_m": 0.01829038545520769,
+    "next_midpoint_y_trim_m": 0.01865193232247214,
+    "x_trim_m": 0.11074994612590014
+  },
+  "decision": "The ninth tread was FLAT_LOADED_SOLE_MEASURED and the physical trajectory/proprioception match v106 exactly; the original source tilt stop occurs at 34.035s, before the floor-collect event starts. Do not use scene-evaluator actual sole errors for calibration. Probe the midpoint between the v106 flat-loaded Y and v111 nonflat Y, changing only ordinal 9.",
+  "sha256": {
+    "planning.json": "b8e569c479f9553b01eff115eba9b68178778d7d00254737ec8b4de0a37b9ecc",
+    "control.json": "6515a025cad8ff72bcf4e14d53510339182ff3f9a479acfc1335fd3d12af0775",
+    "vision/trace.json": "8e3df2cdc4f7201da5c749c4f5b83128ecf322f401b5730c4cc14135a930201e",
+    "head_rgb.bin": "b992f465c2ad0b6b7c513f1eecd7336aa715a54c8ef1d67ee8a284a6611bb983",
+    "head_depth.bin": "4ab51e4c433556b9b6f56fe63075a7411cc90b36fa6ecd4e7b93cca4af66043d"
+  },
+  "simulated_seconds": 34.03499999999896,
+  "controller_declared_complete": false,
+  "target_same_tread_case_x_interval_m": [
+    6.556716419501105,
+    6.853790946277894
+  ],
+  "target_height_case_m": 0.1478742361068726
+}

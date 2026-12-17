@@ -1,0 +1,65 @@
+{
+  "scope": "Offline mathematical feasibility only. Group-removal probes do not modify online constraints, commands or original trial outcomes.",
+  "problem": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/whole_body_source_visual_ten_stairs_seed702_v11/failed_wbc_problem.npz",
+  "problem_sha256": "b62c9c6d781e0405c1a690a2faecc86ddc97750fba4213ba5277fd58324c89cb",
+  "constraint_rows": 634,
+  "variables": 47,
+  "coordinate_bound_conflicts": [],
+  "group_removal_probes": [
+    {
+      "removed_group": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "floating_dynamics",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "contact_kinematics",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)"
+    },
+    {
+      "removed_group": "contact_force_reference",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "removed_group": "centroidal_moment_reference",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "removed_group": "actuator_limits",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "removed_group": "joint_position",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "joint_velocity",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "joint_barrier",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "friction",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "self_separation",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "Own CAD model validation only; same named encoders and base pose, independent imported robot snapshot. No episode/world state enters online control.",
+  "configurations": [
+    {
+      "configuration": 0,
+      "max_body_position_error_m": 2.8506869378538226e-07,
+      "max_body_rotation_matrix_error": 2.022887484274297e-06,
+      "mass_matrix_relative_error": 8.858778608006861e-08,
+      "mass_matrix_max_abs_error": 1.5400161350598296e-06,
+      "max_gravity_bias_error": 1.434386354048911e-05
+    },
+    {
+      "configuration": 1,
+      "max_body_position_error_m": 3.5295103376717593e-07,
+      "max_body_rotation_matrix_error": 2.021587738400249e-06,
+      "mass_matrix_relative_error": 6.918236823731084e-08,
+      "mass_matrix_max_abs_error": 1.113405263986067e-06,
+      "max_gravity_bias_error": 1.434386354048911e-05
+    },
+    {
+      "configuration": 2,
+      "max_body_position_error_m": 2.8966043799232494e-07,
+      "max_body_rotation_matrix_error": 2.0049910104679515e-06,
+      "mass_matrix_relative_error": 8.370081886110136e-08,
+      "mass_matrix_max_abs_error": 1.4628031785868245e-06,
+      "max_gravity_bias_error": 1.434386354048911e-05
+    },
+    {
+      "configuration": 3,
+      "max_body_position_error_m": 3.244838783071319e-07,
+      "max_body_rotation_matrix_error": 2.0227711444626594e-06,
+      "mass_matrix_relative_error": 1.009443268416612e-07,
+      "mass_matrix_max_abs_error": 1.7514447629984886e-06,
+      "max_gravity_bias_error": 1.434386354048911e-05
+    },
+    {
+      "configuration": 4,
+      "max_body_position_error_m": 2.7518091784092954e-07,
+      "max_body_rotation_matrix_error": 2.022880050983956e-06,
+      "mass_matrix_relative_error": 9.56839602828377e-08,
+      "mass_matrix_max_abs_error": 1.540491923801568e-06,
+      "max_gravity_bias_error": 1.434386354048911e-05
+    },
+    {
+      "configuration": 5,
+      "max_body_position_error_m": 3.2194726891632213e-07,
+      "max_body_rotation_matrix_error": 2.0123939305591262e-06,
+      "mass_matrix_relative_error": 1.1129967142032892e-07,
+      "mass_matrix_max_abs_error": 1.8468337867894036e-06,
+      "max_gravity_bias_error": 1.434386354048911e-05
+    }
+  ],
+  "all_positions_within_3um": true,
+  "all_mass_matrices_relative_error_below_1e-5": true
+}

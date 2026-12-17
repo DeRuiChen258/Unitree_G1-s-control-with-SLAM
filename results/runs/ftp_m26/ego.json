@@ -1,0 +1,13 @@
+{
+  "task": "task05",
+  "seed": 702,
+  "run_id": "ftp_m26",
+  "started_utc": "2026-12-17T02:42:07.778531+00:00",
+  "ended_utc": "2026-12-17T02:45:20.515340+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": null,
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

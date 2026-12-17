@@ -1,0 +1,80 @@
+{
+  "scope": "Measure the entrance pair from recorded RGB-D edges and own sole kinematics.\n\nNo scene or physics inputs. Each run receives one vote per entrance tread.\n",
+  "method": "TERRAIN_TRANSITION_CAMERA_ENCODER_REQUIRED_REFERENCE",
+  "direction": "ORIGINAL_SOURCE_DESCENT_ONLY",
+  "entry_only": true,
+  "forward_offset_m": 0.0,
+  "vertical_offset_m": 0.0,
+  "terrain_transition_offsets_m": {
+    "CREST_DESCENT": 0.04207945568767246,
+    "CONTINUED_DESCENT": 0.11587834160718002
+  },
+  "lateral_reference_offsets_by_side_m": [
+    0.03436418553502235,
+    -0.004493803002377804
+  ],
+  "sources": [
+    {
+      "run": "entry_pair_source_course_seed702_v55",
+      "records": [
+        {
+          "event": 13,
+          "side": 1,
+          "prior_m": [
+            0.04583638393762235,
+            -0.012876162552749752
+          ],
+          "residual_m": [
+            -0.003756928249949887,
+            0.008382359550371948
+          ],
+          "samples": [
+            [
+              20.88000000000013,
+              -0.003756928249949887,
+              0.008382359550371948
+            ]
+          ],
+          "required_m": [
+            0.04207945568767246,
+            -0.004493803002377804
+          ]
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "prior_m": [
+            0.10556676212311111,
+            0.03148686575052871
+          ],
+          "residual_m": [
+            0.010311579484068911,
+            0.00287731978449364
+          ],
+          "samples": [
+            [
+              22.399999999999828,
+              0.010814250556727245,
+              0.003901251713991652
+            ],
+            [
+              22.479999999999812,
+              0.009808908411410577,
+              0.0018533878549956279
+            ]
+          ],
+          "required_m": [
+            0.11587834160718002,
+            0.03436418553502235
+          ]
+        }
+      ],
+      "sha256": {
+        "planning.json": "730aa92fff64ad8dbb63154c49763180620c6dedc639783f632c352456c9b2cd",
+        "control.json": "469003415eceb1957afbfce1b6db26705bcd5caf4dbe58a87c095241ee2fd7c6",
+        "vision/trace.json": "258ffc0b32aa3154072b0527208393cec83dbe6e7d37109ddb74f47e5cb20375",
+        "source_case_profile.json": "76c66d794d559e5803bc056eb5a4043de7342fa6184c2755f2e317dcacc595d1"
+      }
+    }
+  ]
+}

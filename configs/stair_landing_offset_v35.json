@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "scope": "Calibrate landing position from recorded camera edges and own encoders.\n\nNo simulator state, course layout or evaluator truth is read. A measured\ncurrent far edge and previously observed tread width locate the tread centre\nat landing. Missing observations are rejected, not filled into an actor map.\n",
+  "source_run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/pitch_pixel_edges_source_course_seed702_v34",
+  "method": "MEDIAN_CURRENT_CAMERA_EDGE_CENTRE_MINUS_MEASURED_SOLE_X",
+  "source_record_sha256": {
+    "control.json": "d9207c52720c8afbbb1fd5ef4867fcaf9d4e4c91ed9583a21e63916b7caa5115",
+    "planning.json": "cc618a57135ecac9976aa7d3b83bf586a24a124c6555c5b98a1bdb84feac0d40",
+    "vision/trace.json": "df03272b6263c8bc8b65e141e27d04dcb15241a2d83862d9b42b570f10d0b164",
+    "source_case_profile.json": "ae6628a04b32581ba66bbabea657fd40a5325e495c38a7b36b3518e2cbf4ae36"
+  },
+  "forward_offset_m": 0.0525937430222323,
+  "direction": "ORIGINAL_SOURCE_DESCENT_ONLY",
+  "lateral_offset_m": 0.0,
+  "vertical_offset_m": 0.0,
+  "records": [
+    {
+      "source_event_index": 13,
+      "side": 1,
+      "offset_m": 0.043454797119820476,
+      "observations": [
+        {
+          "timestamp_s": 20.88000000000013,
+          "foot_case_x_m": 4.169684224511207,
+          "far_edge_case_x_m": 4.362931873764559,
+          "observed_tread_width_m": 0.2995857042670629,
+          "centre_minus_foot_x_m": 0.043454797119820476,
+          "edge_bracket_m": 0.011798468733988215
+        }
+      ]
+    },
+    {
+      "source_event_index": 14,
+      "side": 0,
+      "offset_m": 0.06173268892464412,
+      "observations": [
+        {
+          "timestamp_s": 22.479999999999812,
+          "foot_case_x_m": 4.462948159246775,
+          "far_edge_case_x_m": 4.677179609646009,
+          "observed_tread_width_m": 0.29982577943013666,
+          "centre_minus_foot_x_m": 0.06431856068416586,
+          "edge_bracket_m": 0.01170040666705124
+        },
+        {
+          "timestamp_s": 22.559999999999796,
+          "foot_case_x_m": 4.466476983498582,
+          "far_edge_case_x_m": 4.675536690378773,
+          "observed_tread_width_m": 0.29982577943013666,
+          "centre_minus_foot_x_m": 0.05914681716512238,
+          "edge_bracket_m": 0.011958130404901311
+        }
+      ]
+    },
+    {
+      "source_event_index": 15,
+      "side": 1,
+      "offset_m": 0.06750141330946091,
+      "observations": [
+        {
+          "timestamp_s": 24.079999999999494,
+          "foot_case_x_m": 4.780057585367794,
+          "far_edge_case_x_m": 4.997346424044668,
+          "observed_tread_width_m": 0.29962405332036823,
+          "centre_minus_foot_x_m": 0.06747681201669042,
+          "edge_bracket_m": 0.01163015104974042
+        },
+        {
+          "timestamp_s": 24.159999999999478,
+          "foot_case_x_m": 4.778886352855343,
+          "far_edge_case_x_m": 4.996224394117759,
+          "observed_tread_width_m": 0.29962405332036823,
+          "centre_minus_foot_x_m": 0.0675260146022314,
+          "edge_bracket_m": 0.011494871446043792
+        }
+      ]
+    },
+    {
+      "source_event_index": 16,
+      "side": 0,
+      "offset_m": 0.03842185255860997,
+      "observations": [
+        {
+          "timestamp_s": 25.679999999999175,
+          "foot_case_x_m": 5.129948003364742,
+          "far_edge_case_x_m": 5.323325965282723,
+          "observed_tread_width_m": 0.2996866773500164,
+          "centre_minus_foot_x_m": 0.04353462324297297,
+          "edge_bracket_m": 0.01165419052509536
+        },
+        {
+          "timestamp_s": 25.75999999999916,
+          "foot_case_x_m": 5.129883621139848,
+          "far_edge_case_x_m": 5.313036041689103,
+          "observed_tread_width_m": 0.2996866773500164,
+          "centre_minus_foot_x_m": 0.03330908187424697,
+          "edge_bracket_m": 0.008745464348203016
+        }
+      ]
+    }
+  ],
+  "per_side_diagnostic_m": {
+    "0": 0.050077270741627045,
+    "1": 0.055478105214640694
+  },
+  "runtime_geometric_support_required": true,
+  "controller_functions_and_parameters_changed": false,
+  "user_authorization": "\u6839\u636e\u7ed3\u679c\u76f4\u63a5\u4fee\u6b63\u843d\u6b63\u843d\u811a\u504f\u79fb\u91cf",
+  "motion_acceptance": false
+}

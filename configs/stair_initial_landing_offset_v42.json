@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "scope": "Calibrate first left/right descents from synchronized camera/encoder data.\n\nOnly the first qualified descent for each foot defines its initial bias.\nLater descents remain online dynamic estimates, not a memorized course table.\nNo scene, simulator pose, evaluator report or physical truth is read.\n",
+  "source_run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/calibrated_common_landing_source_course_seed702_v41",
+  "method": "FIRST_DESCENDING_CAMERA_ENCODER_REQUIRED_REFERENCE_PER_FOOT",
+  "direction": "ORIGINAL_SOURCE_DESCENT_ONLY",
+  "forward_offset_m": 0.06796402377840693,
+  "per_side_diagnostic_m": {
+    "0": 0.08860965369739815,
+    "1": 0.04731839385941572
+  },
+  "lateral_offset_m": 0.0,
+  "vertical_offset_m": 0.0,
+  "records": [
+    {
+      "side": 0,
+      "source_event_index": 14,
+      "offset_m": 0.08860965369739815,
+      "samples": [
+        {
+          "timestamp_s": 22.479999999999812,
+          "applied_reference_offset_m": 0.0431400335780594,
+          "visual_centre_minus_sole_m": 0.04546962011933875,
+          "required_reference_offset_m": 0.08860965369739815,
+          "edge_bracket_m": 0.011095967980508947
+        }
+      ]
+    },
+    {
+      "side": 1,
+      "source_event_index": 13,
+      "offset_m": 0.04731839385941572,
+      "samples": [
+        {
+          "timestamp_s": 20.800000000000146,
+          "applied_reference_offset_m": 0.055478105214640694,
+          "visual_centre_minus_sole_m": -0.006937237163567644,
+          "required_reference_offset_m": 0.04854086805107305,
+          "edge_bracket_m": 0.011528414136168615
+        },
+        {
+          "timestamp_s": 20.88000000000013,
+          "applied_reference_offset_m": 0.055478105214640694,
+          "visual_centre_minus_sole_m": -0.009382185546882305,
+          "required_reference_offset_m": 0.04609591966775839,
+          "edge_bracket_m": 0.011342631121111911
+        }
+      ]
+    }
+  ],
+  "source_record_sha256": {
+    "control.json": "5ccb4d42c05c920d3a82f7effe1ee9782658dc4318b6c1af54ae5398b691a664",
+    "planning.json": "22a0834799dcc3720da41c2b5d259da6d3c8c99b8a8096eac0752a31ca482071",
+    "vision/trace.json": "a17a50e64ad0c6173482b4c6360acc187ff7d400cae4cef6bbad0a4e67960d16",
+    "source_case_profile.json": "27fdf775a299aa31ea65f65bcb14d8f0338b28a6ecdf27854b9bdcc74fcd528b"
+  },
+  "paired_camera_encoder_frames": 314,
+  "unpaired_frames": 0,
+  "runtime_geometric_support_required": true,
+  "controller_functions_and_parameters_changed": false,
+  "user_authorization": "\u6839\u636e\u7ed3\u679c\u76f4\u63a5\u4fee\u6b63\u843d\u6b63\u843d\u811a\u504f\u79fb\u91cf\uff1b\u91c7\u7528\u504f\u79fb\u89c6\u89c9\u7b97\u6cd5\u52a8\u6001\u8865\u507f\u4f4d\u7f6e",
+  "motion_acceptance": false
+}

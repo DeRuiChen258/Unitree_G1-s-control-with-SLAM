@@ -1,0 +1,20 @@
+{
+  "scope": "Review per-stage own-CAD material geometry in centroidal MPC",
+  "changed_file": "src/centroidal.cpp",
+  "sha256": "d0e90115e1c6b7333027375e3c355d1807db7a71ab8300eaa1f8b18256910ac4",
+  "checks": [
+    "Accept exactly two static or two-per-stage 4x3 finite material sets; all relative norms remain bounded to .3m",
+    "Stage k selects one immutable vector-owned matrix by const reference; no reference escapes solve or outlives its argument",
+    "Terminal capture uses last-stage geometry; condensed moment dynamics and returned corner-force moments use the matching stage",
+    "Point-contact path never calls material accessor; legacy two-matrix indexing is unchanged",
+    "Force-variable dimension, friction, actual contact gating, mass/state bounds, capture reserve and angular momentum limits unchanged",
+    "No new private raw model access, external state handle, heap ownership or threading shared state"
+  ],
+  "validation": [
+    "Normal and ASan/UBSan builds exit0",
+    "Full Python regression177 PASS",
+    "Two native tests PASS",
+    "Source7 ASan/UBSan PASS, session21742 actual exit0"
+  ],
+  "finding": "No unresolved C++ defect found in this change; actual ten-riser motion remains unaccepted. Recorded v4 terminal failure remains infeasible even with forecast; changing that failure test to PASS was rejected."
+}

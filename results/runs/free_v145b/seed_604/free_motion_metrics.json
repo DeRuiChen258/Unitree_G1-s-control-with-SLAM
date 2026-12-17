@@ -1,0 +1,190 @@
+{
+  "scope": "Independent free-motion diagnostic; actor baseline cannot pass full MPC/WBC architecture",
+  "window_s": [
+    2.0,
+    5.0
+  ],
+  "actual_forward_speed_mps": 1.0417012077025356,
+  "minimum_required_speed_mps": 1.0,
+  "speed_greater_than_1_mps": true,
+  "max_tilt_rad": 0.12884452939033508,
+  "min_base_height_m": 0.737282931804657,
+  "alternating_step_lengths_m": [
+    0.501133373662537,
+    0.38180236342983465,
+    0.5599227192877785,
+    0.4578326277254767,
+    0.5650857369580868,
+    0.46801520094198157,
+    0.563511502470524,
+    0.46157327902561995,
+    0.4820855781004818,
+    0.49055306619651606,
+    0.5256888284502246
+  ],
+  "same_foot_strides_m": [
+    0.8829357370923716,
+    0.9417250827176131,
+    1.0177553470132552,
+    1.0229183646835636,
+    1.0331009379000684,
+    1.0315267034125055,
+    1.025084781496144,
+    0.9436588571261018,
+    0.9726386442969979,
+    1.0162418946467406
+  ],
+  "mean_alternating_step_m": 0.4961094796590056,
+  "mean_same_foot_stride_m": 0.9887586350385362,
+  "touchdown_events": [
+    {
+      "timestamp": 0.965,
+      "side": 0,
+      "position_world": [
+        0.5097583264155503,
+        -0.11198491470706916,
+        0.02642257370977793
+      ],
+      "forward_placement_m": 0.5081744638952368,
+      "preceding_swing_clearance_m": 0.04140184850091668
+    },
+    {
+      "timestamp": 1.455,
+      "side": 1,
+      "position_world": [
+        0.9586897042286113,
+        -0.299498835437606,
+        0.027463678278309978
+      ],
+      "forward_placement_m": 0.9544917922789822,
+      "preceding_swing_clearance_m": 0.049431456020932296
+    },
+    {
+      "timestamp": 1.95,
+      "side": 0,
+      "position_world": [
+        1.4590697594065054,
+        -0.24114209669800443,
+        0.03200339503638793
+      ],
+      "forward_placement_m": 1.4556251659415191,
+      "preceding_swing_clearance_m": 0.04623726684066019
+    },
+    {
+      "timestamp": 2.415,
+      "side": 1,
+      "position_world": [
+        1.8442512285973907,
+        -0.48487416022268137,
+        0.029733195238123362
+      ],
+      "forward_placement_m": 1.8374275293713538,
+      "preceding_swing_clearance_m": 0.03546123839054221
+    },
+    {
+      "timestamp": 2.8850000000000002,
+      "side": 0,
+      "position_world": [
+        2.403523582407114,
+        -0.43361993397304227,
+        0.032211179075982414
+      ],
+      "forward_placement_m": 2.3973502486591323,
+      "preceding_swing_clearance_m": 0.04712927741567115
+    },
+    {
+      "timestamp": 3.37,
+      "side": 1,
+      "position_world": [
+        2.864503459038565,
+        -0.6599272795383206,
+        0.031350548636058274
+      ],
+      "forward_placement_m": 2.855182876384609,
+      "preceding_swing_clearance_m": 0.03984033766536477
+    },
+    {
+      "timestamp": 3.845,
+      "side": 0,
+      "position_world": [
+        3.4285970993300703,
+        -0.5837240604764331,
+        0.033360484832764256
+      ],
+      "forward_placement_m": 3.420268613342696,
+      "preceding_swing_clearance_m": 0.043871010639069216
+    },
+    {
+      "timestamp": 4.325,
+      "side": 1,
+      "position_world": [
+        3.8998227168649673,
+        -0.8145667535543303,
+        0.0317247161633032
+      ],
+      "forward_placement_m": 3.8882838142846774,
+      "preceding_swing_clearance_m": 0.03786702078202411
+    },
+    {
+      "timestamp": 4.805,
+      "side": 0,
+      "position_world": [
+        4.462074671939582,
+        -0.7188760914980665,
+        0.03067942933427252
+      ],
+      "forward_placement_m": 4.451795316755201,
+      "preceding_swing_clearance_m": 0.04244116928265715
+    },
+    {
+      "timestamp": 5.28,
+      "side": 1,
+      "position_world": [
+        4.926709105153537,
+        -0.9388811307681646,
+        0.0312515301806431
+      ],
+      "forward_placement_m": 4.913368595780821,
+      "preceding_swing_clearance_m": 0.04034949491210359
+    },
+    {
+      "timestamp": 5.76,
+      "side": 0,
+      "position_world": [
+        5.406594280900065,
+        -0.7751567592982656,
+        0.030224592132532507
+      ],
+      "forward_placement_m": 5.395454173881303,
+      "preceding_swing_clearance_m": 0.04172400617579738
+    },
+    {
+      "timestamp": 6.2250000000000005,
+      "side": 1,
+      "position_world": [
+        5.900049405763631,
+        -0.9833643484548409,
+        0.031141034858145088
+      ],
+      "forward_placement_m": 5.886007240077819,
+      "preceding_swing_clearance_m": 0.041311140221345126
+    },
+    {
+      "timestamp": 6.7250000000000005,
+      "side": 0,
+      "position_world": [
+        6.423963680252574,
+        -0.8503870145056747,
+        0.030974588374711474
+      ],
+      "forward_placement_m": 6.411696068528044,
+      "preceding_swing_clearance_m": 0.04835737370112455
+    }
+  ],
+  "same_foot_measurement_gaps": [],
+  "maximum_single_stride_interval_s": 1.5,
+  "run_failure": null,
+  "unallowed_contact_steps": 0,
+  "full_architecture_pass": false,
+  "method": "True base displacement along initial horizontal heading in preselected [2,5]s. Strides from actual foot poses and pressure contact, with swing clearance/duration to reject contact chatter."
+}

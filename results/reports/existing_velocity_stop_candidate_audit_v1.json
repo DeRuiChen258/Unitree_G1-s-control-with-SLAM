@@ -1,0 +1,67 @@
+{
+  "scope": "Read-only existing velocity actor candidate audit. Standing training coverage and input schema only; no physical stand/stop proof. No original files modified.",
+  "model_path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Action/Unitree_rl/logs/rsl_rl/unitree_g1_29dof_velocity/2026-11-21_09-40-59_exp06_g1_forward/exported/policy.onnx",
+  "model_sha256": "7eddbca16a1710b7e7677b3c0773a8d0d890f7adadb3fa6e8ab65300eb4af7d3",
+  "env_params_sha256": "45e9a73503a6e01c4ce6b9c9a3118028faf2d34194b77d0b9fab0764a9972e87",
+  "agent_params_sha256": "fa29b742f04e84224fb42b71c82e97361c6c43d11d753c7e151556d321547d7f",
+  "onnx_input": [
+    "obs",
+    [
+      1,
+      480
+    ],
+    "float32"
+  ],
+  "onnx_output": [
+    "actions",
+    [
+      1,
+      29
+    ],
+    "float32"
+  ],
+  "history_length": "5",
+  "history_order": "term",
+  "actor_terms": [
+    "base_ang_vel",
+    "projected_gravity",
+    "velocity_commands",
+    "joint_pos_rel",
+    "joint_vel_rel",
+    "last_action"
+  ],
+  "critic_only_base_linear_velocity": true,
+  "rel_standing_envs": "0.02",
+  "forward_command_range": [
+    "0.2",
+    "0.65"
+  ],
+  "joint_defaults": {
+    "left_hip_pitch_joint": "-0.1",
+    "right_hip_pitch_joint": "-0.1",
+    ".*_knee_joint": "0.3",
+    ".*_ankle_pitch_joint": "-0.2",
+    ".*_shoulder_pitch_joint": "0.3",
+    "left_shoulder_roll_joint": "0.25",
+    "right_shoulder_roll_joint": "-0.25",
+    ".*_elbow_joint": "0.97",
+    "left_wrist_roll_joint": "0.15",
+    "right_wrist_roll_joint": "-0.15"
+  },
+  "action": {
+    "JointPositionAction": {
+      "class_type": "isaaclab.envs.mdp.actions.joint_actions:JointPositionAction",
+      "asset_name": "robot",
+      "debug_vis": "false",
+      "clip": "null",
+      "joint_names": [
+        ".*"
+      ],
+      "scale": "0.25",
+      "offset": "0.0",
+      "preserve_order": "false",
+      "use_default_offset": "true"
+    }
+  },
+  "interpretation": "Unlike FastWalk, this saved configuration samples standing environments2%. Candidate for separate real stop validation, not evidence of successful stopping or permission to replace the actor without regression."
+}

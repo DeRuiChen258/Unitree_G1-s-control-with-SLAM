@@ -1,0 +1,376 @@
+{
+  "scope": "Offline true geometry decomposition, never an actor input",
+  "records": [
+    {
+      "event": 2,
+      "timestamp": 0.02,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.005009637765326866,
+        -2.97528495414472e-10,
+        0.0005374458555151285
+      ]
+    },
+    {
+      "event": 2,
+      "timestamp": 3.8699999999999397,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.005703291592423498,
+        0.001255539259003062,
+        0.000703506980233054
+      ]
+    },
+    {
+      "event": 3,
+      "timestamp": 4.124999999999934,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.00569393590255407,
+        0.0014443318909801643,
+        0.0007073988101201079
+      ]
+    },
+    {
+      "event": 4,
+      "timestamp": 4.124999999999934,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.015693935902554523,
+        0.0014443318909801643,
+        0.0016201183495229698
+      ]
+    },
+    {
+      "event": 5,
+      "timestamp": 4.124999999999934,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.030693935902554426,
+        0.0014443318909801643,
+        0.001967492582772179
+      ]
+    },
+    {
+      "event": 6,
+      "timestamp": 4.124999999999934,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.01069393590255463,
+        0.0014443318909801643,
+        0.0022326368246922135
+      ]
+    },
+    {
+      "event": 3,
+      "timestamp": 5.314999999999909,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.006282539010793009,
+        -0.0010414459893275593,
+        0.0006234067839913648
+      ]
+    },
+    {
+      "event": 7,
+      "timestamp": 5.654999999999902,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        -0.013621616293741035,
+        -0.001302449067827307,
+        0.0017067813586312264
+      ]
+    },
+    {
+      "event": 8,
+      "timestamp": 6.5049999999998835,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        -0.022945351399737413,
+        -0.003311249490762787,
+        0.0029383408061319782
+      ]
+    },
+    {
+      "event": 4,
+      "timestamp": 6.67499999999988,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.0014085927473507232,
+        -0.0020121485261917274,
+        -0.0001760744725228247
+      ]
+    },
+    {
+      "event": 5,
+      "timestamp": 8.109999999999868,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        -0.003004701222195205,
+        -0.0005717631369983149,
+        0.0007768852037143281
+      ]
+    },
+    {
+      "event": 9,
+      "timestamp": 8.18999999999988,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        -0.00796362795104999,
+        -0.00011217747121690033,
+        0.0018566205684669157
+      ]
+    },
+    {
+      "event": 6,
+      "timestamp": 9.47000000000008,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        -0.00801909845241,
+        -9.659959705927978e-06,
+        -0.0003465485781175559
+      ]
+    },
+    {
+      "event": 10,
+      "timestamp": 9.950000000000156,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        -0.013072888048793585,
+        7.121378141783374e-05,
+        0.0012351820770934996
+      ]
+    },
+    {
+      "event": 7,
+      "timestamp": 10.830000000000293,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        -0.012017037416541365,
+        0.002849072517335835,
+        0.0006631526042004676
+      ]
+    },
+    {
+      "event": 11,
+      "timestamp": 10.910000000000306,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        -0.019898611103566832,
+        0.0018059688123430936,
+        0.0019830594636913723
+      ]
+    },
+    {
+      "event": 8,
+      "timestamp": 12.270000000000518,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.003439640095916907,
+        0.0015322719515034194,
+        -0.00011871356133297262
+      ]
+    },
+    {
+      "event": 12,
+      "timestamp": 13.550000000000718,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        -0.01771319894519907,
+        0.0035218635740150023,
+        0.002246758204494048
+      ]
+    },
+    {
+      "event": 9,
+      "timestamp": 13.63000000000073,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.009240193497656257,
+        0.003407584087637916,
+        0.0008099383305009145
+      ]
+    },
+    {
+      "event": 10,
+      "timestamp": 15.070000000000956,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.0027957853132929422,
+        0.0004660375475759801,
+        -0.00012684594412015748
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp": 17.900000000000723,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.022229940322943786,
+        0.0031904601632623576,
+        -0.000193179461944748
+      ]
+    },
+    {
+      "event": 12,
+      "timestamp": 17.900000000000723,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.017229940322950554,
+        0.0031904601632623576,
+        -0.00038341432118937924
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp": 18.495000000000605,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.018651330288228074,
+        0.006106585974823116,
+        0.0008008813720317143
+      ]
+    },
+    {
+      "event": 13,
+      "timestamp": 19.260000000000453,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.018334441554057168,
+        0.007129876166162667,
+        -3.0985520495852015e-05
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp": 19.43000000000042,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.017805591877480875,
+        0.005764115842671735,
+        0.002512743432613096
+      ]
+    },
+    {
+      "event": 16,
+      "timestamp": 20.195000000000267,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.018820323906488134,
+        0.007421609791242206,
+        0.0019516392339272715
+      ]
+    },
+    {
+      "event": 14,
+      "timestamp": 20.79000000000015,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.005309700504946946,
+        0.016661932432902392,
+        -0.0018811231025077646
+      ]
+    },
+    {
+      "event": 17,
+      "timestamp": 22.319999999999844,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.01670322732503582,
+        -0.02205642561587938,
+        0.004248991693326265
+      ]
+    },
+    {
+      "event": 15,
+      "timestamp": 22.404999999999827,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.006124251717865903,
+        -0.022577170785183263,
+        -0.002652538229461543
+      ]
+    },
+    {
+      "event": 18,
+      "timestamp": 23.84999999999954,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.01684618921767811,
+        -0.01681208729597241,
+        -0.009023914853222181
+      ]
+    },
+    {
+      "event": 16,
+      "timestamp": 24.019999999999506,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.011863566406123738,
+        -0.017728701591144674,
+        -0.002156844668023905
+      ]
+    },
+    {
+      "event": 19,
+      "timestamp": 25.46499999999922,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.024133406801084334,
+        -0.0498538493411941,
+        -0.0038319813959348803
+      ]
+    },
+    {
+      "event": 17,
+      "timestamp": 25.634999999999184,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.014452426838775345,
+        -0.05102635741368348,
+        -0.00020724010213823973
+      ]
+    },
+    {
+      "event": 20,
+      "timestamp": 26.229999999999066,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.02495585269577827,
+        -0.03976405785799787,
+        0.0021482273602582147
+      ]
+    },
+    {
+      "event": 18,
+      "timestamp": 27.16499999999888,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.0033301361154949305,
+        -0.018505360069427684,
+        0.0021391931813942167
+      ]
+    },
+    {
+      "event": 21,
+      "timestamp": 27.334999999998846,
+      "component": "original_case_visual_goal",
+      "sensor_position_error_m": [
+        0.01824000770577694,
+        -0.02563660222691161,
+        0.002860403740248374
+      ]
+    },
+    {
+      "event": 19,
+      "timestamp": 28.864999999998542,
+      "component": "original_case_visual_position_update",
+      "sensor_position_error_m": [
+        0.017305432685723154,
+        -0.06961966378469436,
+        0.002709384887105315
+      ]
+    }
+  ],
+  "full_system_acceptance": false
+}

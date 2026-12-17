@@ -1,0 +1,13 @@
+{
+  "shape": [
+    240,
+    320
+  ],
+  "dtype": "<f4",
+  "units": "optical_depth_m",
+  "frames": 750,
+  "header": "<dQ: float64 canonical physics timestamp, uint64 sensor sequence",
+  "header_bytes": 16,
+  "frame_bytes": 307216,
+  "data": "Raw real camera samples, including invalid values"
+}

@@ -1,0 +1,17 @@
+{
+  "task": "task04",
+  "seed": 702,
+  "run_id": "terrain_slope_v171_702",
+  "started_utc": "2026-12-17T06:52:15.164977+00:00",
+  "ended_utc": "2026-12-17T06:52:39.921514+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Fusion selector latched safe stop: estimated tilt outside recoverable envelope",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 416, in main\n    try:command,row=controller.update(packet)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fusion.py\", line 377, in update\n    if self.selection.safe_stop:raise RuntimeError('Fusion selector latched safe stop: '+self.selection.reason)\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Fusion selector latched safe stop: estimated tilt outside recoverable envelope\n"
+  },
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

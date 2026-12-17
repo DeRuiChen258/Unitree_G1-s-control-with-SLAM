@@ -1,0 +1,9 @@
+{
+  "joints": 53,
+  "mimics": 12,
+  "shapes": 189,
+  "peak_position_m": 2.7740284735955356e-07,
+  "peak_rotation_rad": 0.0013810679083690047,
+  "worst": "right_ring_2_joint",
+  "dof": 59
+}

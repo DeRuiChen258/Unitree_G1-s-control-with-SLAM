@@ -1,0 +1,20 @@
+{
+  "scope": "Original case execution parity on identical sensor-derived own-model inputs; no simulated movement claim",
+  "source_files_unchanged_against_user_project": [
+    "alternating_stairs.py",
+    "inverse_dynamics.py",
+    "robot.py",
+    "complex_terrain.yaml"
+  ],
+  "execution": "Original step -> original InverseDynamics.solve -> original ankle residual -> original Robot.apply -> outer command gate. Native replacement controller is not used in this profile.",
+  "checks": [
+    "9 local times include active swing and double support; applied torque matches direct original case within1e-7Nm",
+    "Original case FK versus own native model below1e-6m",
+    "Extra ground_truth packet field rejected",
+    "All original gait settings preserved; pending camera/map inputs only change position coordinates",
+    "Native motion files retain frozen original_case_gait_lock hashes"
+  ],
+  "tests": "logs/test_original_case_execution_v15.log2 PASS; full183 PASS; ASan original-execution2 PASS; previous exact-visual-position ASan2 PASS",
+  "privilege_review": "PASS with26 reviewed private own-model scan occurrences,0 unreviewed; no simulator/course/surface handles",
+  "acceptance": "Reference case with source preview only; no native rolling-MPC full-system acceptance claim"
+}

@@ -1,0 +1,17 @@
+{
+  "task": "task04",
+  "seed": 702,
+  "run_id": "terrain_narrow_v171_702",
+  "started_utc": "2026-12-17T06:47:10.526711+00:00",
+  "ended_utc": "2026-12-17T06:47:49.570200+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Hiking centroidal MPC failed: Initial QP could not be solved due to infeasibility!",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 416, in main\n    try:command,row=controller.update(packet)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fusion.py\", line 539, in update\n    command,extra=FastWbcAdapter.filter_reference(self,position,desired,q,dq,state,raw,loads,now)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fast_policy.py\", line 195, in filter_reference\n    acceleration,mpc_info=self.centroidal_reference(state,planned,now)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fusion.py\", line 189, in centroidal_reference\n    return HikingWbc.centroidal_reference(self,state,contacts,now)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/hiking_policy.py\", line 377, in centroidal_reference\n    raise RuntimeError(\"Hiking centroidal MPC failed: \"+result.qp.status)\nRuntimeError: Hiking centroidal MPC failed: Initial QP could not be solved due to infeasibility!\n"
+  },
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "Three actual recorded 640x480 terrain frames, real compiled CPU/CUDA projection agreement; not motion acceptance",
+  "samples": [
+    {
+      "timestamp": 0.0,
+      "shape": [
+        480,
+        640
+      ],
+      "finite_coordinates": 921600,
+      "max_absolute_difference_m": 1.1920928955078125e-07,
+      "status": "PASS"
+    },
+    {
+      "timestamp": 12.240000000000514,
+      "shape": [
+        480,
+        640
+      ],
+      "finite_coordinates": 921600,
+      "max_absolute_difference_m": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "timestamp": 24.39999999999943,
+      "shape": [
+        480,
+        640
+      ],
+      "finite_coordinates": 921600,
+      "max_absolute_difference_m": 4.76837158203125e-07,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

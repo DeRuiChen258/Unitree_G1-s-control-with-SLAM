@@ -1,0 +1,27 @@
+{
+  "scope": "Gait/control immutability before vision-only tread-centre experiment",
+  "checks": {
+    "src/control.cpp": true,
+    "src/centroidal.cpp": true,
+    "src/control_fast.cpp": true,
+    "src/gait.cpp": true,
+    "src/reference.cpp": true,
+    "include/visual/control.hpp": true,
+    "bindings/control_module.cpp": true,
+    "original:quintic": true,
+    "original:plan": true,
+    "original:build_preview": true,
+    "original:step": true,
+    "original:inverse_dynamics.py:rotation_error": true,
+    "original:inverse_dynamics.py:InverseDynamics.__init__": true,
+    "original:inverse_dynamics.py:InverseDynamics.solve": true,
+    "original:robot.py:Robot.apply": true,
+    "original:robot.py:Robot.sole": true,
+    "original:robot.py:Robot.jac": true,
+    "user_reference:alternating_stairs.py": true,
+    "user_reference:inverse_dynamics.py": true,
+    "user_reference:robot.py": true,
+    "user_reference:complex_terrain.yaml": true
+  },
+  "pass": true
+}

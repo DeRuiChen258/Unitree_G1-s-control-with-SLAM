@@ -1,0 +1,17 @@
+{
+  "backup": "results/repro/withdrawn_control_coupling_v12_20261206.zip",
+  "reason": "User explicitly requires original case gait functions and vision-position-only changes; unverified controller coupling withdrawn",
+  "restored_source": "51ee72bc32b7e0affc162f022aba8b377b91e16cc43568b8c93d08d27795e6cd",
+  "restored_files": [
+    "src/control.cpp",
+    "src/centroidal.cpp",
+    "include/visual/control.hpp",
+    "bindings/control_module.cpp",
+    "python/visual_runtime/fusion.py",
+    "python/visual_runtime/wbc_source_reference.py",
+    "tests/test_wbc_source_reference.py",
+    "tests/test_fusion.py",
+    "configs/private_model_access_review.json"
+  ],
+  "physical_task_success": false
+}

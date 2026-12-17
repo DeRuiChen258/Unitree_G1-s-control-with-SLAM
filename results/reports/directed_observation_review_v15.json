@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "scope": "Sensor-driven stationary observation direction and goal-distance gating",
+  "finding": "v78 physically completed3 steps and regained full sole contact, then held at observed goal distance.756m because observation required>.85m while arrival required<.7m. Missing near-ground side cells could not acquire new views.",
+  "changes": [
+    "Permit observation outside the same unchanged.7m arrival band, covering its boundary",
+    "Task-space scan looks down+.25rad for missing/stale ground evidence, and up-.35rad only for an explicitly unobserved body column above estimatedCOM. Developer head-space probe and legacy joint scan preserve up direction.",
+    "Target can change only while inactive; pitch range.4rad, original continuous2.4s profile, eligibility/self/COM/joint/load gates and attempt limits retained",
+    "Arrival hold clock excludes an active scan; observed_region_xy and target_pitch_rad recorded for independent raw replay"
+  ],
+  "validation": {
+    "full_tests": "143 PASS logs/test_directed_observation_v79.log",
+    "sanitizer": "18 PASS logs/test_sanitize_directed_observation_v79.log",
+    "goal_boundary_after_small_fix": "10 PASS logs/test_directed_goal_boundary_v79.log",
+    "privilege": "Qualified PASS/raw21 retained/unreviewed0",
+    "physical": "Pending v79"
+  },
+  "sha256": {
+    "python/visual_runtime/fusion.py": "0960d3bc947c4ddfc76063a83ac4e2f317f3a725d03c48fb0d857866818d8966",
+    "python/visual_runtime/observation_pose.py": "6697ebf6d62497321576054744a576d9a051d17dcdda572d04961579a26c1742",
+    "tests/test_observation_pose.py": "57cf74757f64e9fe7bd43331cbe61ce74d0359dc578c505a5fd88696d1afcce1"
+  }
+}

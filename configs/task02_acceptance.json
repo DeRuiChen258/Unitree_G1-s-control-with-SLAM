@@ -1,0 +1,10 @@
+{
+  "scope": "Task02 development acceptance frozen before v2; not full seven-task release",
+  "goal_marker_horizontal_distance_m": 0.8,
+  "final_mean_speed_window_s": 0.5,
+  "final_mean_speed_limit_mps": 0.1,
+  "minimum_passed_pillars": 3,
+  "complete_controller_required": true,
+  "seed_suite_minimum": 5,
+  "full_3d_planner_acceptance": "PENDING: current path guard is an observed full-width ground corridor; independent collision audit is not an online 3D planner."
+}

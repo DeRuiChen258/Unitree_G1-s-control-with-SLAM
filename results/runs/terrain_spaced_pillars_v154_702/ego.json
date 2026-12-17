@@ -1,0 +1,13 @@
+{
+  "task": "task04",
+  "seed": 702,
+  "run_id": "terrain_spaced_pillars_v154_702",
+  "started_utc": "2026-12-14T08:29:18.467300+00:00",
+  "ended_utc": "2026-12-14T08:30:16.697809+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": null,
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

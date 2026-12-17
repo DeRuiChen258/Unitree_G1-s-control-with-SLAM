@@ -1,0 +1,6 @@
+{
+  "scope": "Independent true-link mount and rendered optical-depth calibration; no GT actor input",
+  "samples": 264,
+  "maximum_mount_position_error_m": 3.6488923322030226e-07,
+  "maximum_mount_orientation_error_rad": 2.481160682479231e-07
+}

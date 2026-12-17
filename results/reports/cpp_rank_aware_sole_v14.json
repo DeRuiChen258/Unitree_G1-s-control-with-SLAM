@@ -1,0 +1,31 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Rank-aware hybrid sole pose and material pivot constraints",
+  "finding": "v77 all-point kinematics preserved no-slip but lost the validated pose stabilization on full flat patches; first SETTLE rocked a formerly full support to its toe and MPC became infeasible. Motion failed despite unit success.",
+  "change": "Preserve the original full6DoF pose stabilization for nondegenerate rank6 patches; opt-in material point/edge rank3/5 constraints only replace the fictitious weld on degenerate supports. Same actual CAD force geometry and all physical bounds.",
+  "checks": {
+    "flat_patch_math_matches_legacy": true,
+    "edge_and_point_no_fictitious_area_or_rotational_constraints": true,
+    "all21_original_raw_own_model_access_lines_unchanged": true,
+    "no_scene_or_GT_access": true,
+    "default_legacy_mode_unchanged": true
+  },
+  "limits": [
+    "Hybrid linearized contact model, not full complementarity/rolling-contact proof",
+    "Physical step/flatten/goal must be reverified; no task success inferred from tests"
+  ],
+  "sha256": {
+    "src/control.cpp": "b1add30eca0c8c14cc2a2b401a8914bf748e4fdf5424c1f4a355e1917a1ae04c",
+    "tests/test_material_kinematics.py": "93d2a9c262b8276b4d513a59826166f50ebab8a9c5487413ecd600891b859229"
+  },
+  "diff": "--- v77/src/control.cpp\n\n+++ current/src/control.cpp\n\n@@ -419,10 +419,14 @@\n\n         int body=m.foot(side);V3 point=state.feet.row(side);Mat J=m.jacobian(body,point),R=m.jacobian(body,point,true);\n         V3 linear=fa.row(side).transpose()+150*(feet.row(side).transpose()-point)+25*(fv.row(side).transpose()-J*velocity)-m.jacobian_dot(body,point)*velocity;\n         V3 angular=100*orientation_error(state.foot_rotation[side],rotation[side])-20*R*velocity-m.jacobian_dot(body,point,true)*velocity;\n-        if(contacts[side]&&material_kinematics){int rank=ranks[side];\n+        if(contacts[side]&&material_kinematics&&ranks[side]<6){int rank=ranks[side];\n             A.block(row,0,rank,nv)=contact_basis[side];lo.segment(row,rank)=hi.segment(row,rank)=contact_rhs[side];row+=rank;\n             task(J,linear,25.);task(R,angular,12.);\n-        }else if(contacts[side]){A.block(row,0,3,nv)=J;lo.segment<3>(row)=hi.segment<3>(row)=linear;\n+        }else if(contacts[side]){\n+            // A nondegenerate flat patch already constrains the whole sole.\n+            // Retain its validated pose stabilization; only edge/point modes\n+            // need the material pivot instead of a rigid-foot correction.\n+            A.block(row,0,3,nv)=J;lo.segment<3>(row)=hi.segment<3>(row)=linear;\n             A.block(row+3,0,3,nv)=R;lo.segment<3>(row+3)=hi.segment<3>(row+3)=angular;row+=6;}\n         else{task(J,linear,25.);task(R,angular,1.5);}\n         if(contacts[side]){",
+  "validation": {
+    "related_tests": "31 PASS logs/test_rank_aware_sole_v78.log",
+    "full_tests": "141 PASS logs/test_rank_aware_all_v78.log",
+    "sanitizer": "81 PASS logs/test_sanitize_rank_aware_v78.log",
+    "default_compatibility": "24 valid solves, max1.94e-15; native_material_wrench_default_compatibility_v6.json",
+    "privilege": "Qualified PASS raw21 retained/unreviewed0; privilege_rank_aware_v14.json",
+    "physical": "Pending v78"
+  }
+}

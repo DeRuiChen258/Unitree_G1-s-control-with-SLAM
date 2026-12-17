@@ -1,0 +1,221 @@
+{
+  "steps": 11497,
+  "maximum_penetration_m": 0.0002770419232547283,
+  "maximum_unallowed_penetration_m": 0.0,
+  "unallowed_contact_steps": 0,
+  "maximum_contacts": 22,
+  "contact_capacity_hit": false,
+  "pairs": {
+    "/World/envs/env_0/Robot/right_wrist_roll_link/collisions/right_wrist_roll_link/mesh | /World/envs/env_0/Robot/right_wrist_yaw_link/collisions/right_wrist_yaw_link/mesh": {
+      "samples": 11796,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 11796,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/left_wrist_roll_link/collisions/left_wrist_roll_link/mesh | /World/envs/env_0/Robot/left_wrist_yaw_link/collisions/left_wrist_yaw_link/mesh": {
+      "samples": 11497,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 11497,
+      "ever_disallowed": true
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_2/sphere": {
+      "samples": 10215,
+      "max_penetration": 0.00024239718914031982,
+      "max_force": 549.3265380859375,
+      "allowed": true,
+      "allowed_contact_samples": 10215,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_1/sphere": {
+      "samples": 10207,
+      "max_penetration": 0.00015302281826734543,
+      "max_force": 552.01416015625,
+      "allowed": true,
+      "allowed_contact_samples": 10207,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_5/sphere": {
+      "samples": 10224,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 10224,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_5/sphere": {
+      "samples": 10207,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 10207,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_3/sphere": {
+      "samples": 10232,
+      "max_penetration": 0.0001672143116593361,
+      "max_force": 249.30563354492188,
+      "allowed": true,
+      "allowed_contact_samples": 10232,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_1/sphere": {
+      "samples": 10176,
+      "max_penetration": 0.00027567846700549126,
+      "max_force": 106.70726013183594,
+      "allowed": true,
+      "allowed_contact_samples": 10176,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_3/sphere": {
+      "samples": 10230,
+      "max_penetration": 9.984616190195084e-05,
+      "max_force": 152.2722625732422,
+      "allowed": true,
+      "allowed_contact_samples": 10230,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_2/sphere": {
+      "samples": 10165,
+      "max_penetration": 0.0002770419232547283,
+      "max_force": 213.2409210205078,
+      "allowed": true,
+      "allowed_contact_samples": 10165,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_0/box": {
+      "samples": 14283,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 14283,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_4/sphere": {
+      "samples": 10247,
+      "max_penetration": 0.00026696082204580307,
+      "max_force": 322.1095886230469,
+      "allowed": true,
+      "allowed_contact_samples": 10247,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_4/sphere": {
+      "samples": 10211,
+      "max_penetration": 0.00013952609151601791,
+      "max_force": 205.4181671142578,
+      "allowed": true,
+      "allowed_contact_samples": 10211,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualMission/Arena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_0/box": {
+      "samples": 11088,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 11088,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/envs/env_0/Robot/left_hip_pitch_link/collisions/left_hip_pitch_link/mesh | /World/envs/env_0/Robot/left_wrist_yaw_link/collisions/left_rubber_hand/mesh": {
+      "samples": 2526,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 2526,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/left_shoulder_yaw_link/collisions/left_shoulder_yaw_link/mesh | /World/envs/env_0/Robot/torso_link/collisions/torso_link_rev_1_0/mesh": {
+      "samples": 253,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 253,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/left_hip_pitch_link/collisions/left_hip_pitch_link/mesh | /World/envs/env_0/Robot/left_wrist_yaw_link/collisions/left_wrist_yaw_link/mesh": {
+      "samples": 754,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 754,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/right_shoulder_yaw_link/collisions/right_shoulder_yaw_link/mesh | /World/envs/env_0/Robot/torso_link/collisions/torso_link_rev_1_0/mesh": {
+      "samples": 3053,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 3053,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/right_hip_yaw_link/collisions/right_hip_yaw_link/mesh | /World/envs/env_0/Robot/right_wrist_yaw_link/collisions/right_rubber_hand/mesh": {
+      "samples": 902,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 902,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/right_hip_pitch_link/collisions/right_hip_pitch_link/mesh | /World/envs/env_0/Robot/right_wrist_yaw_link/collisions/right_wrist_yaw_link/mesh": {
+      "samples": 1646,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 1646,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/right_hip_pitch_link/collisions/right_hip_pitch_link/mesh | /World/envs/env_0/Robot/right_wrist_yaw_link/collisions/right_rubber_hand/mesh": {
+      "samples": 2164,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 2164,
+      "ever_disallowed": true
+    }
+  },
+  "loaded_allowed_contact_slip_mps": {
+    "samples": 59288,
+    "mean": 0.000274043765527434,
+    "max": 0.03056063962124739
+  },
+  "scope": "Actual contact reports, not full swept-volume/tunneling proof",
+  "audit_geometry_version": 2,
+  "contact_policy_version": 3,
+  "swept_geometry": {
+    "steps": 11497,
+    "intermediate_samples": 151,
+    "coverage_gap_steps": 0,
+    "forbidden_intermediate_overlap_steps": 0,
+    "maximum_intermediate_penetration_m": 0.0001644862790084363,
+    "sample_spacing_bound_m": 0.0025,
+    "maximum_subdivisions": 64,
+    "total_wall_ms": 1121.882079038187,
+    "contact_policy_version": 3,
+    "scope": "Sampled geodesic joint-state swept collision check between actual integrator states; not a mathematical continuous-collision proof. Coverage gaps prevent acceptance.",
+    "maximum_sphere_pose_crosscheck_error_m": 7.36760064416046e-07,
+    "runtime_geometry_pose_validated": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "Offline mathematical feasibility only. Group-removal probes do not modify online constraints, commands or original trial outcomes.",
+  "problem": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/reports/source_exact_force_rejection_problem_v10.npz",
+  "problem_sha256": "d70f4e37ca8bd9b469bc16e2d4d06fb6a9fbec8634c47a55948762202b1f82e7",
+  "constraint_rows": 631,
+  "variables": 59,
+  "coordinate_bound_conflicts": [],
+  "group_removal_probes": [
+    {
+      "removed_group": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "floating_dynamics",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "contact_kinematics",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "contact_force_reference",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "removed_group": "actuator_limits",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "joint_position",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "joint_velocity",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "removed_group": "friction",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "removed_group": "self_separation",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    }
+  ]
+}

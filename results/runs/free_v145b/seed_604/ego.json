@@ -1,0 +1,13 @@
+{
+  "task": "controller_development",
+  "seed": 604,
+  "run_id": "seed_604",
+  "started_utc": "2026-12-14T03:20:24.309947+00:00",
+  "ended_utc": "2026-12-14T03:20:52.661604+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": null,
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

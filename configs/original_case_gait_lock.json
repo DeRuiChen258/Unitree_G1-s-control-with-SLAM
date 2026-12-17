@@ -1,0 +1,67 @@
+{
+  "user_constraint": "\u6b65\u6001\u51fd\u6570\u4e25\u683c\u6309\u7167\u63d0\u4f9b\u6848\u4f8b\uff1b\u4ec5\u4fee\u6b63\u89c6\u89c9\u4f4d\u59ff\u3001\u5750\u6807\u7cfb\u548c\u76ee\u6807\u4f4d\u7f6e\u6620\u5c04\u3002\u6b64\u9501\u9650\u5f53\u524d\u89c6\u89c9\u9002\u914d\u5de5\u4f5c\uff0c\u65b0\u7684\u660e\u786e\u7528\u6237\u6307\u793a\u53ef\u53d8\u66f4\u8303\u56f4\u3002",
+  "native_motion_files_sha256": {
+    "src/control.cpp": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4",
+    "src/centroidal.cpp": "d0e90115e1c6b7333027375e3c355d1807db7a71ab8300eaa1f8b18256910ac4",
+    "src/control_fast.cpp": "1a6d062945b65dc268edd020004d96f6e5f976731c42943d55f17ab9c792d7f9",
+    "src/gait.cpp": "7cb1bbb844db84cfb63c42cdd6f0aa803e4ad8c969c6e823aecd284ec30b3547",
+    "src/reference.cpp": "a21feb90d6e95d83bf1accc8c87814191202296ea7ee2bd1804638d01cd12950",
+    "include/visual/control.hpp": "606c83d621cf477c40092c149798983fd5d1f115be6f60d6ee56206fc470c598",
+    "bindings/control_module.cpp": "3b49e42896db47983013c2a2e3a2a999b80c8ba360dbd7d936bf1617eb4e9937"
+  },
+  "case_source": ".deps/whole_body_control_reference_v1/src/g1_wbc/alternating_stairs.py",
+  "case_functions_ast_sha256": {
+    "quintic": "28a065edd04acb9f1dbbeceee7f3e816acf1cf09e853279db0b2921c78daf644",
+    "plan": "b00ea058205a4415a22a90b22f115b2b4f0985adfb7a5116b82df57d1a3708fb",
+    "build_preview": "fc63e986ea5b6a27141723536d81a9f0a7d3fbe35e24534f03cc4e2b953b67ed",
+    "step": "92a9965835bc79292c254b507c98c16ca118b99a92e0f5847377e08ea74babce"
+  },
+  "case_gait_config": {
+    "step_time_s": 1.4,
+    "swing_fraction": 0.65,
+    "com_height_m": 0.68,
+    "half_width_m": 0.085,
+    "clearance_m": 0.065,
+    "arm_swing_rad": 0.25,
+    "settle_s": 1.5,
+    "com_weight": 5.0,
+    "zmp_forward_m": 0.0,
+    "upper_body_weight": 1.0,
+    "momentum_weight": 0.0,
+    "upper_stair_height_boost_m": 0.01,
+    "natural_arms": true,
+    "double_support_arm_weight": 0.85,
+    "torso_pitch_rad": 0.2,
+    "arm_elbow_rad": 1.1,
+    "arm_roll_rad": 0.25,
+    "pelvis_weight": 2.0,
+    "toe_push_off_rad": 0.35,
+    "swing_toe_pitch_rad": 0.55,
+    "ankle_kp": 180.0,
+    "ankle_kd": 55.0,
+    "ankle_cap": 9.0,
+    "descent_step_time_s": 1.6,
+    "descent_lower_start_fraction": 0.52,
+    "descent_zmp_forward_m": 0.0,
+    "descent_low_height_boost_m": 0.01,
+    "descent_horizontal_fraction": 0.72,
+    "descent_angular_feedforward": true,
+    "collect_on_ground": true
+  },
+  "allowed_changes": [
+    "vision calibration and frame transforms",
+    "observed goal position into fixed case frame",
+    "perception/replay/tests/reports"
+  ],
+  "withdrawn_experiment": "results/repro/withdrawn_control_coupling_v12_20261206.zip",
+  "case_execution_functions_ast_sha256": {
+    "inverse_dynamics.py:rotation_error": "97779ca8c8a90dae2f4dde4a256197c3d8e937782e3fc4379be1789f233c05b2",
+    "inverse_dynamics.py:InverseDynamics.__init__": "a02fd1ee8bf821382b88739b8860be73d6c36e5f97a203ee547ecc645f584661",
+    "inverse_dynamics.py:InverseDynamics.solve": "711006c52b939ae3731047172053d3c734073db91e8a8357a8f727fc60b897ba",
+    "robot.py:Robot.apply": "6f84486de6a0f5bba2b19704ace461342df5d5cd6e2bee39351ea64e196426b3",
+    "robot.py:Robot.sole": "f5f9139c60a5e5178db3d895867d0077897a2ede2b04de649fe0a1747bca779d",
+    "robot.py:Robot.jac": "b1efbc1ccfc79c4bd68c80ea47c8c211b9d05b886d5be0d59bc6306836160c85"
+  },
+  "actual_execution_adapter": "python/visual_runtime/original_case_executor.py",
+  "reference_scope": "Original case inverse dynamics, ankle residual and apply execute directly; source preview is not claimed as native full-system rolling MPC acceptance"
+}

@@ -1,0 +1,13 @@
+{
+  "task": "task02",
+  "seed": 601,
+  "run_id": "pillar_v159_601",
+  "started_utc": "2026-12-17T03:56:22.684048+00:00",
+  "ended_utc": "2026-12-17T03:57:24.926711+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": null,
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

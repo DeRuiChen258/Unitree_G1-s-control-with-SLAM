@@ -1,0 +1,85 @@
+{
+  "scope": "Read-only integration audit, 2026-12-04; not whole-system task acceptance",
+  "upstream_files": [
+    {
+      "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/MPC/Low_Level_balance/src/cb_pickup/footstep.py",
+      "sha256": "1da4802c9655d61b1614d1ef5d73ca6ef02b13c8544eba809867cc85345423b9",
+      "current_sha256": "1da4802c9655d61b1614d1ef5d73ca6ef02b13c8544eba809867cc85345423b9",
+      "unchanged_since_v1": true
+    },
+    {
+      "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/MPC/Low_Level_balance/src/cb_pickup/balance_monitor.py",
+      "sha256": "0c1b1f3fe757a4b0f9feef07a5e6e216008c135af88276bbe706e89a982bd9a6",
+      "current_sha256": "0c1b1f3fe757a4b0f9feef07a5e6e216008c135af88276bbe706e89a982bd9a6",
+      "unchanged_since_v1": true
+    },
+    {
+      "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/WBC/Whole_body_control/src/g1_wbc/dynamic_terrain.py",
+      "sha256": "96517109d92ec5fd790e104e177efb9001356c1d6f2f4a341c896116788ba5f3",
+      "current_sha256": "96517109d92ec5fd790e104e177efb9001356c1d6f2f4a341c896116788ba5f3",
+      "unchanged_since_v1": true
+    },
+    {
+      "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/WBC/Whole_body_control/src/g1_wbc/hard_locomotion.py",
+      "sha256": "a09dcbd1b827ec79e72f3ab471be969c348e5d5ecba91a4460510b963a887e75",
+      "current_sha256": "a09dcbd1b827ec79e72f3ab471be969c348e5d5ecba91a4460510b963a887e75",
+      "unchanged_since_v1": true
+    },
+    {
+      "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/configs/fastwalk_actor.json",
+      "sha256": "8f8dc1680f3c9d45e2c81f938a00da6a56132d2926b4e32eaf6942f4141d26ba",
+      "current_sha256": "8f8dc1680f3c9d45e2c81f938a00da6a56132d2926b4e32eaf6942f4141d26ba",
+      "unchanged_since_v1": true
+    },
+    {
+      "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/configs/hiking_actor.json",
+      "sha256": "287aefd55763c42386692414761cb85e0a12bbd76d92dd9a82d7872058a0da70",
+      "current_sha256": "287aefd55763c42386692414761cb85e0a12bbd76d92dd9a82d7872058a0da70",
+      "unchanged_since_v1": true
+    }
+  ],
+  "upstream_reference": {
+    "repository": "https://github.com/jie0110/hiking-in-the-wild-sim2sim",
+    "reviewed_commit": "557d07479d76a6a077b142636fba9d1de58c7e06",
+    "comparison_report": "results/reports/hiking_reference_comparison.json"
+  },
+  "reused": [
+    "Existing Unitree_rl FastWalk readonly ONNX through 490-observation pure reference engine",
+    "Existing MPC Hiking actor/encoder through corrected 8-depth-frame history and named 29-joint ABI",
+    "Capture-point footstep principle from cb_pickup/footstep.py; own estimated CoM/velocity, map-observed patches and native constrained MPC replace simulator-derived balance inputs",
+    "Existing native ContactGait geometry/FSM provides measured-contact cautious references through the same estimator, centroidal MPC, full-task WBC and command gate"
+  ],
+  "excluded": [
+    "WBC TerrainPrior.path_y/route and sections-based stop_x: seeded/known scene route is forbidden online",
+    "WBC direct robot.model/data and surface.sample calls: cannot cross the permitted observation interface",
+    "Reference hiking elastic band/hidden external forces",
+    "Existing mocked/gantry grasp as evidence of physical pickup"
+  ],
+  "validated_interfaces": [
+    "Frozen40-frame reference numerical parity remains in full test suite; fixture never regenerated",
+    "Fast490 observation/history5 and Hike896 observation/depth8[-22,-19,-16,-13,-10,-7,-4,-1]/history8",
+    "One StandingController constructor, one _observe per command, one shared MPC/WBC/gate/writer",
+    "Actual measured support pressure points shared by MPC and WBC; no scene geometry"
+  ],
+  "current_local_source_sha256": {
+    "python/visual_runtime/references.py": "47b3a9b9a7803a60a51ddd16d426c04307b1eaba7968d1b0a508ac0c0aef5a5a",
+    "python/visual_runtime/fusion.py": "54d6eaa970cc419f3ea7ca4f6fbfe4a52813b6c5533f028ae9df4e1aa500a615",
+    "python/visual_runtime/terrain_task.py": "e4c1ba2871c63fe985eda6ad7adecedb110be6e88e18bb61f741f296e86818ed",
+    "src/centroidal.cpp": "3d24c94d52abea6c210b46b42d9ea5c5d1204f860bae44b89c18d6fd7d93d475",
+    "src/gait.cpp": "8e4ade04a70e7bc1c1ecafe90b2de44262e4a79caad055c0c5843306b0d9b32e",
+    "src/control.cpp": "7a8dc60b32a1270942ee0a62bbfcbe4d834dd16dc60a73f4ad9069f16e43fd06"
+  },
+  "development_evidence": {
+    "free_motion": "results/fusion/current_source_free_motion_v63.json:1.074529m/s, step.515323m, stride1.028302m, single developer seed/older current source",
+    "measured_step": "results/fusion/measured_step_development_v66.json:first full step with all physical/integrity checks; mission timeout",
+    "observe_resume": "results/runs/fusion_seed702_measured_scan_v67:real observation and resume; later joint/contact violations, FAIL",
+    "joint_braking": "results/runs/fusion_seed702_joint_barrier_v68:actual joint/contact/sweep/penetration PASS, later MPCFAIL after visual landing anchor lifted foot",
+    "measured_goal": "results/fusion/measured_gait_goal_development_v69.json:4 full steps, actual scan/resume/goal/stop and independent physical/raw/archive/fullMP4 PASS; single developer case"
+  },
+  "pending": [
+    "Full staircase and varied developer-seed validation",
+    "Final same-source five-seed free motion >1m/s",
+    "Unseen Task01\u201307 including physical grasp and continuous combined mission",
+    "Actual episode causal ablations and runtime isolation"
+  ]
+}

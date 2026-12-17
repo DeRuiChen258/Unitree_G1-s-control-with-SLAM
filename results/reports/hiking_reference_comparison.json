@@ -1,0 +1,80 @@
+{
+  "status": "IN_PROGRESS",
+  "repository": "https://github.com/jie0110/hiking-in-the-wild-sim2sim",
+  "commit": "557d07479d76a6a077b142636fba9d1de58c7e06",
+  "reference_files_verified": 12,
+  "actor_git_blob": "4c1a8ce0cfb5909ec3c0e0a8c7a5de1c1a3dc07d",
+  "depth_encoder_git_blob": "43bff079722e03b116cdd5a08eb9295305573073",
+  "weights_match_existing": true,
+  "depth_history": {
+    "reference_policy_dt_s": 0.02,
+    "reference_indices": [
+      -22,
+      -19,
+      -16,
+      -13,
+      -10,
+      -7,
+      -4,
+      -1
+    ],
+    "reference_span_s": 0.42,
+    "previous_adapter_stride": 6,
+    "previous_span_s": 0.84,
+    "new_runtime_indices_match": true,
+    "regression": "tests/test_hiking_depth_history.py"
+  },
+  "reference_elastic_band": {
+    "config_enabled": true,
+    "object_default_enabled": true,
+    "stiffness": 200,
+    "damping": 100,
+    "anchor_m": [
+      0,
+      0,
+      3
+    ],
+    "imported_into_visual_runtime": false
+  },
+  "camera": {
+    "reference_position": [
+      0.0488,
+      0.01,
+      0.4378
+    ],
+    "current_position": [
+      0.12,
+      0.01,
+      0.4378029937970051
+    ],
+    "reason": "Real camera outside head geometry; no geometry hidden from rendering"
+  },
+  "physics_joint_stops": {
+    "reference_implicit_mujoco_solref": [
+      0.02,
+      1.0
+    ],
+    "observed_newton_right_ankle_solref": [
+      0.04848906397819519,
+      0.10154606401920319
+    ],
+    "change_made": true,
+    "scope": "Known physics transfer difference; not a real-hardware parameter claim",
+    "implementation": "simulation/joint_stops.py; --reference-joint-stops explicit flag",
+    "validation": "Per-joint plant_joint_limit_contract.json records all 29 actual Newton RAW solref values (.02,1); joint ranges/motor limits/mass/colliders unchanged"
+  },
+  "remaining": "Validate current observed-support/terrain-reference changes, then all five development and five previously unseen stair seeds; complete automatic hybrid and all seven original tasks with causal/privilege/physical evidence.",
+  "mapped_contact_support": {
+    "source": "Only real RGB-D map plus own estimated CAD sole",
+    "regressions": [
+      "tests/test_contact_support.py",
+      "tests/test_dynamic_control.py"
+    ],
+    "scope": "Estimator and WBC share one selected physical contact patch"
+  },
+  "current_development_evidence": {
+    "run": "results/runs/hiking_seed702_directional_brake_v16",
+    "motion_physics_evidence": "PASS under corrected evaluator v4; single development episode only",
+    "full_system_acceptance": false
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "scope": "Randomized flat motion only; body visibility review separate; not other task completion",
+  "all_motion_checks_pass": true,
+  "source_tree_count": 1,
+  "runs": [
+    {
+      "scope": "G1_run original policy/PD adapted to a real RGB-D flat-corridor command. Narrow simulation motion check, not official Hiking MoE or full task acceptance.",
+      "seed": 601,
+      "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/g1_run_visual_flat_seed601_v1",
+      "checks": {
+        "scope_is_g1_run": true,
+        "run_finished": true,
+        "actual_speed_above_1_mps": true,
+        "actual_touchdowns_measured": true,
+        "legs_do_not_cross": true,
+        "joint_limits": true,
+        "no_fall": true,
+        "no_forbidden_contact": true,
+        "penetration": true,
+        "sampled_sweep": true,
+        "sweep_runtime_geometry_verified": true,
+        "contact_capacity": true,
+        "real_vision_updates": true,
+        "user_source_unchanged": true,
+        "raw_source_video_integrity": true
+      },
+      "motion_checks_pass": true,
+      "actual_forward_speed_mps": 1.2187766736964558,
+      "fixed_speed_window_s": [
+        3.0,
+        7.0
+      ],
+      "mean_alternating_step_m": 0.40879023751081844,
+      "mean_same_foot_stride_m": 0.8163855982745009,
+      "touchdown_count": 21,
+      "ankle_separation_after_1s_m": {
+        "minimum": 0.05480982084936503,
+        "median": 0.1710475698427274,
+        "maximum": 0.2879975000446784,
+        "loaded_double_support_median": 0.11957801976066662
+      },
+      "maximum_penetration_m": 0.002898893319070339,
+      "max_tilt_rad": 0.07418917119503021,
+      "launch_thresholds": {
+        "status": "NOT_TESTED",
+        "penetration_m": 0.004,
+        "penetration_duration_s": 0.0,
+        "fall_tilt_rad": 0.7,
+        "joint_position_tolerance_rad": 0.001,
+        "grasp_lift_m": null,
+        "grasp_hold_s": null,
+        "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+      },
+      "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+      "user_source_unchanged": true,
+      "integrity": {
+        "raw_sensors": {
+          "pass_integrity": true,
+          "scope": "Raw recording integrity and camera acquisition pairing only",
+          "policy_depth_required": false,
+          "streams": {
+            "head_rgb": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "abb5e43d88bbb3fc651fc664ee1aaf84e6b7eab92b3cbb25b1e18743aa59ef05"
+            },
+            "head_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "db230db1dbf6267c9805472b64f1725a35ca02d17ba04f4fbb9f53526a8fb29c"
+            },
+            "terrain_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "2c49ef1e6e3ae8a2767140189198170901dd25f3265e765dae86e50caf777f96"
+            }
+          }
+        },
+        "source_archive": {
+          "pass_integrity": true,
+          "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+          "archive_sha256": "a21747769c1989870773a9cdd61a3032ebbc4a3ec0fabe3ad7a6634eb0e7c8e5",
+          "members": 171
+        },
+        "ego_video": {
+          "pass_integrity": true,
+          "sha256": "94d6f17522a4f541804df04f18927ba982e96b9488f64793b2fbc455dd4ea4f4",
+          "stream": {
+            "width": 320,
+            "height": 240,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "simulated_seconds": 8.0,
+          "scope": "Complete file decoded; integrity is separate from motion success"
+        },
+        "body_video": {
+          "pass_integrity": true,
+          "sha256": "2eba0e24d1a79d2fc344a7f439510f5cab1bd6f43845f45d9e6433350e1ec076",
+          "stream": {
+            "width": 960,
+            "height": 540,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "body_visibility": "Separate actual-frame review required"
+        }
+      },
+      "whole_body_visibility_acceptance": "PENDING_ACTUAL_FRAME_REVIEW",
+      "full_mission_tasks_01_07_pass": false,
+      "reproduction_of_official_moe": false
+    },
+    {
+      "scope": "G1_run original policy/PD adapted to a real RGB-D flat-corridor command. Narrow simulation motion check, not official Hiking MoE or full task acceptance.",
+      "seed": 602,
+      "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/g1_run_visual_flat_seed602_v1",
+      "checks": {
+        "scope_is_g1_run": true,
+        "run_finished": true,
+        "actual_speed_above_1_mps": true,
+        "actual_touchdowns_measured": true,
+        "legs_do_not_cross": true,
+        "joint_limits": true,
+        "no_fall": true,
+        "no_forbidden_contact": true,
+        "penetration": true,
+        "sampled_sweep": true,
+        "sweep_runtime_geometry_verified": true,
+        "contact_capacity": true,
+        "real_vision_updates": true,
+        "user_source_unchanged": true,
+        "raw_source_video_integrity": true
+      },
+      "motion_checks_pass": true,
+      "actual_forward_speed_mps": 1.2107953399649818,
+      "fixed_speed_window_s": [
+        3.0,
+        7.0
+      ],
+      "mean_alternating_step_m": 0.4060271225096007,
+      "mean_same_foot_stride_m": 0.8115397597366494,
+      "touchdown_count": 21,
+      "ankle_separation_after_1s_m": {
+        "minimum": 0.051916686646994226,
+        "median": 0.17026154684926098,
+        "maximum": 0.2953222620266662,
+        "loaded_double_support_median": 0.1206588959170034
+      },
+      "maximum_penetration_m": 0.002578083425760269,
+      "max_tilt_rad": 0.0749882236123085,
+      "launch_thresholds": {
+        "status": "NOT_TESTED",
+        "penetration_m": 0.004,
+        "penetration_duration_s": 0.0,
+        "fall_tilt_rad": 0.7,
+        "joint_position_tolerance_rad": 0.001,
+        "grasp_lift_m": null,
+        "grasp_hold_s": null,
+        "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+      },
+      "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+      "user_source_unchanged": true,
+      "integrity": {
+        "raw_sensors": {
+          "pass_integrity": true,
+          "scope": "Raw recording integrity and camera acquisition pairing only",
+          "policy_depth_required": false,
+          "streams": {
+            "head_rgb": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "0daf8902a0e4960aab5c57864a933a3fc7cee4f4ae529129b32b273f2051154e"
+            },
+            "head_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "985c2d73d4b2ec0cd1fd5b24a4adb6ffd56c7d934ebb9fcbdbc1b98be8e208c2"
+            },
+            "terrain_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "1c70e8189772e782173aad686b99d710e223c2dfba509008531a9623d7b67d90"
+            }
+          }
+        },
+        "source_archive": {
+          "pass_integrity": true,
+          "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+          "archive_sha256": "a21747769c1989870773a9cdd61a3032ebbc4a3ec0fabe3ad7a6634eb0e7c8e5",
+          "members": 171
+        },
+        "ego_video": {
+          "pass_integrity": true,
+          "sha256": "6b4796bfef47ab8f171dd989a7f17ffcb1a6b2758170ed83895032a67de03330",
+          "stream": {
+            "width": 320,
+            "height": 240,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "simulated_seconds": 8.0,
+          "scope": "Complete file decoded; integrity is separate from motion success"
+        },
+        "body_video": {
+          "pass_integrity": true,
+          "sha256": "d25f205d89bf5a6c4db678b7a26e17c30a4a854c8b8cfcfa00314ef75194ea4d",
+          "stream": {
+            "width": 960,
+            "height": 540,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "body_visibility": "Separate actual-frame review required"
+        }
+      },
+      "whole_body_visibility_acceptance": "PENDING_ACTUAL_FRAME_REVIEW",
+      "full_mission_tasks_01_07_pass": false,
+      "reproduction_of_official_moe": false
+    },
+    {
+      "scope": "G1_run original policy/PD adapted to a real RGB-D flat-corridor command. Narrow simulation motion check, not official Hiking MoE or full task acceptance.",
+      "seed": 603,
+      "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/g1_run_visual_flat_seed603_v1",
+      "checks": {
+        "scope_is_g1_run": true,
+        "run_finished": true,
+        "actual_speed_above_1_mps": true,
+        "actual_touchdowns_measured": true,
+        "legs_do_not_cross": true,
+        "joint_limits": true,
+        "no_fall": true,
+        "no_forbidden_contact": true,
+        "penetration": true,
+        "sampled_sweep": true,
+        "sweep_runtime_geometry_verified": true,
+        "contact_capacity": true,
+        "real_vision_updates": true,
+        "user_source_unchanged": true,
+        "raw_source_video_integrity": true
+      },
+      "motion_checks_pass": true,
+      "actual_forward_speed_mps": 1.2220765504883089,
+      "fixed_speed_window_s": [
+        3.0,
+        7.0
+      ],
+      "mean_alternating_step_m": 0.4078203340467329,
+      "mean_same_foot_stride_m": 0.8152944915393288,
+      "touchdown_count": 21,
+      "ankle_separation_after_1s_m": {
+        "minimum": 0.049872536294897074,
+        "median": 0.1701299690802216,
+        "maximum": 0.2968461149408608,
+        "loaded_double_support_median": 0.12245677911944597
+      },
+      "maximum_penetration_m": 0.0025865822099149227,
+      "max_tilt_rad": 0.07374151796102524,
+      "launch_thresholds": {
+        "status": "NOT_TESTED",
+        "penetration_m": 0.004,
+        "penetration_duration_s": 0.0,
+        "fall_tilt_rad": 0.7,
+        "joint_position_tolerance_rad": 0.001,
+        "grasp_lift_m": null,
+        "grasp_hold_s": null,
+        "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+      },
+      "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+      "user_source_unchanged": true,
+      "integrity": {
+        "raw_sensors": {
+          "pass_integrity": true,
+          "scope": "Raw recording integrity and camera acquisition pairing only",
+          "policy_depth_required": false,
+          "streams": {
+            "head_rgb": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "8d1ef0c4ebf5a6063739f8f2c2213f68d07c898fc3ada3a2e90229fd25518c46"
+            },
+            "head_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "df4d0814c3ab4db7ea3f9e49895ad53028dd728865f6fe75fc01d2b07e87fc5c"
+            },
+            "terrain_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "befb202d728ac34f85d9d2eaf98de7f598bcdf5a0ede55cbd892e04047464f0d"
+            }
+          }
+        },
+        "source_archive": {
+          "pass_integrity": true,
+          "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+          "archive_sha256": "a21747769c1989870773a9cdd61a3032ebbc4a3ec0fabe3ad7a6634eb0e7c8e5",
+          "members": 171
+        },
+        "ego_video": {
+          "pass_integrity": true,
+          "sha256": "2a026c4728d6ee61d9e92345a2a16b0c5d86136cb875a191beeb561ae34e268f",
+          "stream": {
+            "width": 320,
+            "height": 240,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "simulated_seconds": 8.0,
+          "scope": "Complete file decoded; integrity is separate from motion success"
+        },
+        "body_video": {
+          "pass_integrity": true,
+          "sha256": "f3350823a5f81c6eda118434478c7fa36ac1a3bf9e5aaa1ce4f0aab5f970f8bd",
+          "stream": {
+            "width": 960,
+            "height": 540,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "body_visibility": "Separate actual-frame review required"
+        }
+      },
+      "whole_body_visibility_acceptance": "PENDING_ACTUAL_FRAME_REVIEW",
+      "full_mission_tasks_01_07_pass": false,
+      "reproduction_of_official_moe": false
+    },
+    {
+      "scope": "G1_run original policy/PD adapted to a real RGB-D flat-corridor command. Narrow simulation motion check, not official Hiking MoE or full task acceptance.",
+      "seed": 604,
+      "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/g1_run_visual_flat_seed604_v1",
+      "checks": {
+        "scope_is_g1_run": true,
+        "run_finished": true,
+        "actual_speed_above_1_mps": true,
+        "actual_touchdowns_measured": true,
+        "legs_do_not_cross": true,
+        "joint_limits": true,
+        "no_fall": true,
+        "no_forbidden_contact": true,
+        "penetration": true,
+        "sampled_sweep": true,
+        "sweep_runtime_geometry_verified": true,
+        "contact_capacity": true,
+        "real_vision_updates": true,
+        "user_source_unchanged": true,
+        "raw_source_video_integrity": true
+      },
+      "motion_checks_pass": true,
+      "actual_forward_speed_mps": 1.1841747075535352,
+      "fixed_speed_window_s": [
+        3.0,
+        7.0
+      ],
+      "mean_alternating_step_m": 0.3953952750982601,
+      "mean_same_foot_stride_m": 0.7901952558839412,
+      "touchdown_count": 21,
+      "ankle_separation_after_1s_m": {
+        "minimum": 0.046650623192734386,
+        "median": 0.16996469362037203,
+        "maximum": 0.30049105188065717,
+        "loaded_double_support_median": 0.11488811295851775
+      },
+      "maximum_penetration_m": 0.0030763158574700356,
+      "max_tilt_rad": 0.07564017176628113,
+      "launch_thresholds": {
+        "status": "NOT_TESTED",
+        "penetration_m": 0.004,
+        "penetration_duration_s": 0.0,
+        "fall_tilt_rad": 0.7,
+        "joint_position_tolerance_rad": 0.001,
+        "grasp_lift_m": null,
+        "grasp_hold_s": null,
+        "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+      },
+      "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+      "user_source_unchanged": true,
+      "integrity": {
+        "raw_sensors": {
+          "pass_integrity": true,
+          "scope": "Raw recording integrity and camera acquisition pairing only",
+          "policy_depth_required": false,
+          "streams": {
+            "head_rgb": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "99a259f7a5204c5e08c2368dc93b06a9bd46e13a7a6d7db6fca7b9d39ea49278"
+            },
+            "head_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "14c0151196f779f1befe49e39623bbcb871ede76e88a1c536472d75a1d0345a5"
+            },
+            "terrain_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "26afff29393faa1ce96f4f7bb17a48c06e74ed2277c94960df2811fad4dc7b50"
+            }
+          }
+        },
+        "source_archive": {
+          "pass_integrity": true,
+          "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+          "archive_sha256": "a21747769c1989870773a9cdd61a3032ebbc4a3ec0fabe3ad7a6634eb0e7c8e5",
+          "members": 171
+        },
+        "ego_video": {
+          "pass_integrity": true,
+          "sha256": "0b7c1fc7d9efecbd9a2f0219ce0c4661df902e2a61b22cf89e73c797b528b05d",
+          "stream": {
+            "width": 320,
+            "height": 240,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "simulated_seconds": 8.0,
+          "scope": "Complete file decoded; integrity is separate from motion success"
+        },
+        "body_video": {
+          "pass_integrity": true,
+          "sha256": "ad95a8dad1a99885abdabbd381f22da9a5cecc812563ee6764c515e927e14c51",
+          "stream": {
+            "width": 960,
+            "height": 540,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "body_visibility": "Separate actual-frame review required"
+        }
+      },
+      "whole_body_visibility_acceptance": "PENDING_ACTUAL_FRAME_REVIEW",
+      "full_mission_tasks_01_07_pass": false,
+      "reproduction_of_official_moe": false
+    },
+    {
+      "scope": "G1_run original policy/PD adapted to a real RGB-D flat-corridor command. Narrow simulation motion check, not official Hiking MoE or full task acceptance.",
+      "seed": 605,
+      "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/g1_run_visual_flat_seed605_v1",
+      "checks": {
+        "scope_is_g1_run": true,
+        "run_finished": true,
+        "actual_speed_above_1_mps": true,
+        "actual_touchdowns_measured": true,
+        "legs_do_not_cross": true,
+        "joint_limits": true,
+        "no_fall": true,
+        "no_forbidden_contact": true,
+        "penetration": true,
+        "sampled_sweep": true,
+        "sweep_runtime_geometry_verified": true,
+        "contact_capacity": true,
+        "real_vision_updates": true,
+        "user_source_unchanged": true,
+        "raw_source_video_integrity": true
+      },
+      "motion_checks_pass": true,
+      "actual_forward_speed_mps": 1.2349540945394293,
+      "fixed_speed_window_s": [
+        3.0,
+        7.0
+      ],
+      "mean_alternating_step_m": 0.41160193783247234,
+      "mean_same_foot_stride_m": 0.8220681685889225,
+      "touchdown_count": 21,
+      "ankle_separation_after_1s_m": {
+        "minimum": 0.053495398001926375,
+        "median": 0.16997682231025735,
+        "maximum": 0.2924004460649474,
+        "loaded_double_support_median": 0.12270458078768343
+      },
+      "maximum_penetration_m": 0.0026904484257102013,
+      "max_tilt_rad": 0.07391685992479324,
+      "launch_thresholds": {
+        "status": "NOT_TESTED",
+        "penetration_m": 0.004,
+        "penetration_duration_s": 0.0,
+        "fall_tilt_rad": 0.7,
+        "joint_position_tolerance_rad": 0.001,
+        "grasp_lift_m": null,
+        "grasp_hold_s": null,
+        "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+      },
+      "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+      "user_source_unchanged": true,
+      "integrity": {
+        "raw_sensors": {
+          "pass_integrity": true,
+          "scope": "Raw recording integrity and camera acquisition pairing only",
+          "policy_depth_required": false,
+          "streams": {
+            "head_rgb": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "fda02b213ae1fe8734ae09d86615f27304a85ffd1d6a8b139d92fb143b6978d5"
+            },
+            "head_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "20ab5977c1a8568a7be670859dae3b4e30629a1ec00b69f8fb10b88b8b89da1c"
+            },
+            "terrain_depth": {
+              "frames": 100,
+              "first_timestamp": 0.0,
+              "last_timestamp": 7.92,
+              "sha256": "2de2944ac0285f0e173632affbfd684b5ba3cbc16cdda0c6f4b79719aa81d95e"
+            }
+          }
+        },
+        "source_archive": {
+          "pass_integrity": true,
+          "source_tree_sha256": "8f785009661ac128324b45cee18991271ee6d025ba0aea2ebc0231eb187a66b6",
+          "archive_sha256": "a21747769c1989870773a9cdd61a3032ebbc4a3ec0fabe3ad7a6634eb0e7c8e5",
+          "members": 171
+        },
+        "ego_video": {
+          "pass_integrity": true,
+          "sha256": "5a8a99f55472c5d47ba4e6f8324eec01cb9fda1425eaef99e8893dd7500fdbe3",
+          "stream": {
+            "width": 320,
+            "height": 240,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "simulated_seconds": 8.0,
+          "scope": "Complete file decoded; integrity is separate from motion success"
+        },
+        "body_video": {
+          "pass_integrity": true,
+          "sha256": "a153a87551eb3abd04b915163345a7fa436607ac0ab551f5feb58409afdef292",
+          "stream": {
+            "width": 960,
+            "height": 540,
+            "duration": "8.000000",
+            "nb_read_frames": "200"
+          },
+          "body_visibility": "Separate actual-frame review required"
+        }
+      },
+      "whole_body_visibility_acceptance": "PENDING_ACTUAL_FRAME_REVIEW",
+      "full_mission_tasks_01_07_pass": false,
+      "reproduction_of_official_moe": false
+    }
+  ]
+}

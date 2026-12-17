@@ -1,0 +1,253 @@
+{
+  "scope": "Static online-source candidate scan with hash-pinned review of private own-model FK/IK buffers; diagnostic scripts/tests excluded",
+  "status": "FAIL",
+  "findings": [
+    {
+      "file": "src/kinematics.cpp",
+      "line": 19,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 33,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 45,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 55,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 60,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 66,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 70,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 102,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 113,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 116,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 127,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 138,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 140,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 141,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 142,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 145,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 150,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 152,
+      "symbol": "qpos"
+    }
+  ],
+  "raw_symbol_scan_status": "FAIL",
+  "raw_symbol_findings": [
+    {
+      "file": "src/control.cpp",
+      "line": 96,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 97,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 98,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 109,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 182,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 19,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 33,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 45,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 55,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 60,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 66,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 70,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 102,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 113,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 116,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 127,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 138,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 140,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 141,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 142,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 145,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 150,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 152,
+      "symbol": "qpos"
+    }
+  ],
+  "reviewed_private_model_access": [
+    {
+      "file": "src/control.cpp",
+      "line": 96,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API.",
+      "reviewed_source_sha256": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 97,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API.",
+      "reviewed_source_sha256": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 98,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API.",
+      "reviewed_source_sha256": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 109,
+      "symbol": "xpos",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API.",
+      "reviewed_source_sha256": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 182,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API.",
+      "reviewed_source_sha256": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064"
+    }
+  ],
+  "review_file": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/configs/private_model_access_review.json",
+  "limitation": "A qualified static review, not proof of runtime isolation or mission success. Observation injection, runtime provenance and causal episode audits remain separate requirements."
+}

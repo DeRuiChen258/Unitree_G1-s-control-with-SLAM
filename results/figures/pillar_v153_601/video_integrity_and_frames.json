@@ -1,0 +1,27 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/pillar_v153_601/body.mp4",
+  "sha256": "3472f9aaf5d72266365bbd0915f41ed71e41b9706e22b0ac7c429b87088a10c9",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "25/1",
+    "duration": "18.440000",
+    "nb_read_frames": "461"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    0.9220000000000002,
+    4.2412,
+    7.5604000000000005,
+    10.879600000000002,
+    14.198800000000002,
+    17.518
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "Six process frames and last three frames inspected. Rear world camera shows G1 and ground. Foreground pillars may obscure feet or body. In 604 the stationary robot is almost completely occluded at the end.",
+  "physics_or_task_acceptance": false,
+  "terminal_image": "terminal.png",
+  "terminal_sha256": "0d07a94692bed5e873dc63714bbbf3c143e8a3631d92ecf7caa539662cea8a50",
+  "process_sha256": "90f73bb05c96aa363f382e91496c02db3d62158cacced0fc1547f1da4c1519e9"
+}

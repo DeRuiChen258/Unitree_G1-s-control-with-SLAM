@@ -1,0 +1,27 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/free_v145b/seed_603/body.mp4",
+  "sha256": "1995924b1b4c5b2ecd737832ac4225f346dfe7a879376c01dbcd42a012f8bcf8",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "25/1",
+    "duration": "7.000000",
+    "nb_read_frames": "175"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    0.35000000000000003,
+    1.6099999999999999,
+    2.8699999999999997,
+    4.130000000000001,
+    5.390000000000001,
+    6.65
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "Six process frames and last three frames inspected. G1 visible from head to feet with ground. Rear oblique view can overlap limbs.",
+  "physics_or_task_acceptance": false,
+  "terminal_image": "terminal.png",
+  "terminal_sha256": "a59d9aa89cbd104cb407c486c943f5a21a53f33c76fee8a39b9ffae13374eb53",
+  "process_sha256": "0aa74c29cdd6389104b6581c85beb9b3637784d0432ff073a64a5a1c2c5dcf18"
+}

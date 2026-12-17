@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "scope": "Owned leg IK convergence and reuse of existing flight orientation references; no physical acceptance yet",
+  "findings": [
+    {
+      "severity": "Major",
+      "location": "src/kinematics.cpp foot_ik",
+      "reason": "On recorded allowed v84 encoder/estimate inputs, native clipped DLS diverged from weighted error.00571 to1.7646 and rejected a pitch.2rad solution independently found by bounded least_squares with.059rad margin.",
+      "fix": "Bounded local joint-stepQP, monotonic backtracking, keep best result and two bent-knee private optimization seeds. Same5mm internal geometric bounds/validity tolerances. Source FK state remains const."
+    },
+    {
+      "severity": "Major",
+      "location": "cautious terrain reference",
+      "reason": "Existing MissionController swing orientation adaptation was absent from the new cautious path, leaving a locally unreachable flat-foot lift target.",
+      "fix": "Extract the original grid/slew into one pure helper shared by mission and cautious references. Legacy margin.01 preserved, cautious margin.04 matches WBC reserve. LAND returns original planned orientation and all actual clearance/contact gates unchanged."
+    },
+    {
+      "severity": "Minor",
+      "location": "ObservationPose scan target logging",
+      "reason": "Old region was an attempt-group anchor within.2m; v84 second scan replay used the old already-fresh cell and failed visibility-gain check.",
+      "fix": "Record a separate owned scan_region at each start; keep grouping/attempt limits unchanged, log both target and group anchor. Old reports retained and not rescored."
+    }
+  ],
+  "review": [
+    "IK work is unique_ptr<mjData> allocated by own model and reset by mj_copyData; all seed/backtracking writes stay in that work copy, no physical plant writes or GT/scene reads.",
+    "QP local constraints use actual own-model joint limits, fixed base,6 leg variables. Backtracking cannot accept a worse pose; failure reports best witnessed result, no global infeasibility claim.",
+    "All Eigen maps used only within owned workspace lifetime; vectors/matrices returned by value. Original joint vector copied once outside iterations, no raw ownership changes.",
+    "Sorted candidate search preserves original minimum squared tilt/tie order while stopping at first valid candidate. Only flight reference orientations changed; actual stance/force mask, MPC/WBC constraints and preload weights unchanged.",
+    "Cached orientations follow gravity-preserving odom corrections. One shared estimator/gate/writer remains.",
+    "Raw private symbol matching lines increased21 to23. PrequalificationFAIL and oldv10 qualification archived; all23 current lines individually reviewed, qualified unreviewed0. Raw status remainsFAIL."
+  ],
+  "validation": {
+    "red": "2 expected old-binary failures logs/test_foot_reachability_proven_red_v85.log; initial missing-fixture setup errors retained separately",
+    "native_related": "11 PASS logs/test_bounded_foot_ik_v85.log",
+    "reference_related": "16 PASS logs/test_swing_reuse_v85.log",
+    "full": "153 PASS logs/test_swing_reuse_exact_scan_all_v85.log",
+    "sanitizer": "92 PASS logs/test_sanitize_swing_reuse_v85.log plus15 PASS after scan logging fix logs/test_sanitize_swing_exact_scan_v85.log",
+    "default_compatibility": "24 MPC/bothWBC solves/max1.9394e-15 native_material_wrench_default_compatibility_v12.json; IK behavior intentionally improved",
+    "privilege": "qualifiedPASS/raw23 retained/unreviewed0 privilege_swing_reuse_v21.json",
+    "physical": "Pending v85"
+  },
+  "sha256": {
+    "src/kinematics.cpp": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956",
+    "python/visual_runtime/swing_orientation.py": "2f2801f4b3077030439445367a0782c511f12f6e60deee01fee1a14d32574386",
+    "python/visual_runtime/mission.py": "99ab5d85deec8449a686df06386245f092e06458034e3be687446bc0bdadb964",
+    "python/visual_runtime/terrain_task.py": "898b6e17a10268e68a0dafcbb5b0f6f0fe55416d202d2a907afb5409f18bdc3b",
+    "python/visual_runtime/fusion.py": "9151b0e92fbc97e7ce0b31f1100e4e5cd48a8d86c78358e3ca1b05022ddfe579",
+    "python/visual_runtime/controller.py": "6245966ead73f1b4b87ebf4951cc9fda83abef09fa392e1ce2a3264d2fd741da",
+    "python/visual_runtime/observation_pose.py": "6367231ff58065bd1ef32e13474725f250bce0bd7b006d464d570c193bc2b4ef",
+    "tests/test_foot_reachability.py": "2c644c7cadfb967acbce0a0abaaddb045618a6f5c0ec0f372853af4ba3e7a3dc",
+    "tests/test_swing_orientation.py": "5ea1ab317f3e55d7e77d57ba22baa4e8db4866d66f1ccc9613ea04bcddb70c32",
+    "tests/test_observation_pose.py": "5491aedad649c051596f9d9e1f81ca63f10292389cec4fac20d61bcd397c8e8f",
+    "tests/fixtures/lift_encoder_pose_v84.json": "c8cdf7df43545da6429768fa45ea9c28b4beec4a02fe70c83b443de7a25d231b"
+  }
+}

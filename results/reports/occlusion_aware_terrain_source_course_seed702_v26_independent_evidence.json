@@ -1,0 +1,152 @@
+{
+  "scope": "Independent post-run loaded-sole contacts, union by physics step and actual surface; not goal/root position proxy",
+  "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/occlusion_aware_terrain_source_course_seed702_v26",
+  "simulated_seconds": 17.125000000000878,
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Original case QP failed; its cached torque is not executed",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/scripts/run_original_case_visual.py\", line 167, in main\n    torque,row=controller.update(packet);trace.append(row)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_controller.py\", line 42, in update\n    ref,diagnostic=self.terrain_task.update(state,self.model,raw,loads,self.navigation_map,now,\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_sequence.py\", line 179, in update\n    ref=gait.update(now,state,raw,loads)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/wbc_source_reference.py\", line 173, in update\n    self.engine.step(s,0)\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/.deps/whole_body_control_reference_v1/src/g1_wbc/alternating_stairs.py\", line 288, in step\n    torque=self.solver.solve(state,target,foot_targets,contacts)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_executor.py\", line 65, in solve\n    raise RuntimeError('Original case QP failed; its cached torque is not executed')\nRuntimeError: Original case QP failed; its cached torque is not executed\n"
+  },
+  "controller_declared_complete": false,
+  "loaded_support_duration_s": {
+    "stairs_0": 2.0049999999999573,
+    "stairs_1": 1.9800000000000502,
+    "stairs_2": 2.025000000000297,
+    "stairs_3": 1.9950000000003119,
+    "stairs_4": 1.990000000000311,
+    "stairs_5": 1.9800000000003095,
+    "stairs_6": 1.8350000000002868,
+    "stairs_7": 1.9350000000000236,
+    "stairs_8": 0.8499999999998309
+  },
+  "first_last_loaded_s": {
+    "stairs_0": [
+      5.104999999999913,
+      7.12499999999987
+    ],
+    "stairs_1": [
+      6.5049999999998835,
+      8.524999999999933
+    ],
+    "stairs_2": [
+      7.889999999999854,
+      9.920000000000151
+    ],
+    "stairs_3": [
+      9.295000000000053,
+      11.32000000000037
+    ],
+    "stairs_4": [
+      10.695000000000272,
+      12.720000000000589
+    ],
+    "stairs_5": [
+      12.100000000000492,
+      14.120000000000807
+    ],
+    "stairs_6": [
+      13.50000000000071,
+      15.530000000001028
+    ],
+    "stairs_7": [
+      14.605000000000883,
+      16.930000000000916
+    ],
+    "stairs_8": [
+      16.25500000000105,
+      17.125000000000878
+    ]
+  },
+  "physics": {
+    "physics_steps": 3425,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 3425,
+      "pass_limits": false,
+      "peak_excess": {
+        "position_rad": 0.17820439736946975,
+        "velocity_radps": 14.964856636907761,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 355,
+        "velocity": 1,
+        "torque": 0
+      },
+      "first_violation": {
+        "timestamp": 1.589999999999988,
+        "violations": [
+          {
+            "quantity": "position_rad",
+            "joint": "right_ankle_roll_joint",
+            "excess": 0.007310036723247593
+          }
+        ]
+      }
+    },
+    "maximum_penetration_m": 0.014223576443364309,
+    "max_tilt_rad": 0.11767395711552757,
+    "forbidden_contact_steps": 134,
+    "self_contact_steps": 0,
+    "unreviewed_sole_contact_steps": 0,
+    "external_force_peak": 0.0,
+    "observer_state_command_unchanged": true,
+    "swept_audit": false
+  },
+  "vision": {
+    "frames": 215,
+    "tracking": 87,
+    "dropped_frames": 0,
+    "failure": null
+  },
+  "raw_recording_integrity": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": false,
+    "streams": {
+      "head_rgb": {
+        "frames": 215,
+        "first_timestamp": 0.0,
+        "last_timestamp": 17.12000000000088,
+        "sha256": "e9d960747257b2fd966860ffd11acfa98a44e74de50050fa97c0a3577f127e58"
+      },
+      "head_depth": {
+        "frames": 215,
+        "first_timestamp": 0.0,
+        "last_timestamp": 17.12000000000088,
+        "sha256": "7fac58207f4c83bffb1aeeacb43b63ecab7be3dd08ff669b04294a28667ebfbe"
+      },
+      "terrain_depth": {
+        "frames": 215,
+        "first_timestamp": 0.0,
+        "last_timestamp": 17.12000000000088,
+        "sha256": "988d3ccd231fd44fbc3fbc4758c864ae2c4d734c6f0907cb54a8d9bb6df2a291"
+      }
+    }
+  },
+  "source_archive_integrity": {
+    "pass_integrity": true,
+    "source_tree_sha256": "21592f3dcc65be854b6167568a4180c602b117645ccb413ff9299cc9e949941b",
+    "archive_sha256": "7fc4ff9652584a8279595e66129d83503996eb206fdc69baf069b107be4e03d4",
+    "members": 217
+  },
+  "ego_video_integrity": {
+    "pass_integrity": true,
+    "sha256": "7bd42c8a9f8adfe84c12dfede02fa916e05fcae0287d749d14268049d96757ce",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/2",
+      "duration": "17.200000",
+      "nb_read_frames": "215"
+    },
+    "simulated_seconds": 17.125000000000878,
+    "frame_period_s": 0.08,
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  },
+  "body_video": {
+    "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/occlusion_aware_terrain_source_course_seed702_v26/body.mp4",
+    "sha256": "c5737754fad34315c8717736284dcf561e4873b5695e30f7380b6ab23a101af7"
+  },
+  "full_system_acceptance": false
+}

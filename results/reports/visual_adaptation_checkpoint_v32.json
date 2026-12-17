@@ -1,0 +1,28 @@
+{
+  "scope": "Visual adaptation checkpoint only; complete original task remains unachieved",
+  "user_constraint": "Keep original configuration; vision fixes only",
+  "software_tests": {
+    "normal": 211,
+    "asan_interfaces": 29,
+    "native": 2,
+    "qualified_privilege": "PASS"
+  },
+  "original_motion_configuration_preserved": true,
+  "source_mpc_mathematical_rolling_qp_acceptance": false,
+  "latest_motion": {
+    "run": "owned_terrain_snapshot_source_course_seed702_v32",
+    "seconds": 24.05,
+    "result": "FAIL",
+    "actual_up_surfaces_loaded": 10,
+    "actual_down_surfaces_loaded": 2
+  },
+  "maximum_progress": {
+    "run": "fresh_next_visual_position_source_course_seed702_v30",
+    "seconds": 29.03,
+    "actual_down_surfaces_loaded": 6,
+    "last_down_support_seconds": 0.14,
+    "result": "FAIL"
+  },
+  "evidence_manifest": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/videos/source_case_motion_evidence_v25_v32.json",
+  "original_seven_tasks_complete": false
+}

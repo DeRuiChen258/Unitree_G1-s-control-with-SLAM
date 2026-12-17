@@ -1,0 +1,14 @@
+{
+  "scope": "Static original-asset camera/EGL smoke only; no physics steps, no motion or performance claim",
+  "asset": ".deps/InstinctMJ/src/instinct_mj/tasks/parkour/mjcf/g1_29dof_torsoBase_popsicle_with_shoe.xml",
+  "body": "torso_link",
+  "distance": 3.2,
+  "elevation": -15.0,
+  "azimuth": 135.0,
+  "image": "results/figures/hiking_official/original_asset_camera_preview.png",
+  "mujoco_version": "3.12.0",
+  "renderer_framebuffer": [
+    960,
+    540
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+  "trim_by_descent_ordinal_m": {},
+  "fresh_descent_geometry": true,
+  "trial": "v97 third and later targets refreshed from current RGB-D geometry after previous landing window; original entrance camera calibration retained"
+}

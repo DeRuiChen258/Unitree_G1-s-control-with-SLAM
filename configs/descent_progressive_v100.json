@@ -1,0 +1,84 @@
+{
+  "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+  "trim_by_descent_ordinal_m": {
+    "3": [
+      0.008263895752408507,
+      -0.029000863524363703
+    ]
+  },
+  "fresh_descent_geometry": true,
+  "trial": "v100 third secant correction from two current-camera residual trials",
+  "measurement_v98_third": {
+    "run": "descent_progressive_v98",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.10548502430253015,
+          -0.010223420631692263
+        ],
+        "residual_m": [
+          0.015271935129280934,
+          -0.03535149173708828
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.015271935129280934,
+            -0.03535149173708828
+          ]
+        ],
+        "required_m": [
+          0.12075695943181108,
+          -0.04557491236878054
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "9680f2116c49992a34f00fb767d378f2c1f705260367791db7991ee9721df313",
+      "control.json": "64e4827e9afd9c9442d891439d0fc4e64699c97c296a705661cdd55309739ca1",
+      "vision/trace.json": "d063e16edc5fd2eaff1453fb668ba7a0569ef1198eb78861bd86f5b343a283e2",
+      "source_case_profile.json": "d9a01925e9d3337c69a4ba2be924145611501cef1ab6bd728166526a4eff7fba"
+    }
+  },
+  "measurement_v99_third": {
+    "run": "descent_progressive_v99",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.12075695943181108,
+          -0.04557491236878054
+        ],
+        "residual_m": [
+          -0.012951073676824798,
+          0.007741292965254151
+        ],
+        "samples": [
+          [
+            23.99999999999951,
+            -0.012943042682522332,
+            0.004629910637794943
+          ],
+          [
+            24.079999999999494,
+            -0.012959104671127264,
+            0.01085267529271336
+          ]
+        ],
+        "required_m": [
+          0.10780588575498629,
+          -0.03783361940352639
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "3fa72be91336d9889ae52088a3ff08db859ca516a9028d56947b408b49ae147f",
+      "control.json": "d626a3e4c8d70190c4ad6d2f2bf49daab4244f2a254549cad7a50031411aba4e",
+      "vision/trace.json": "e2181765782cefe1d7aeee985db588d4a8ac2aa79b7cb685e4bca9ab167aaf85",
+      "source_case_profile.json": "550121b76dbf21e1c6e6baef075ffb493ee6c260c92a6aa85195844e8e2c1a7a"
+    }
+  }
+}

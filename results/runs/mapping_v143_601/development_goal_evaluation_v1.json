@@ -1,0 +1,231 @@
+{
+  "scope": "Single developer visual goal approach/stop only; not full SLAM Task01, stairs, grasp or seven-task acceptance",
+  "run_id": "mapping_v143_601",
+  "seed": 601,
+  "checks": {
+    "no_runtime_failure": true,
+    "controller_complete": true,
+    "independent_goal_distance_below_080m": true,
+    "final_025s_actual_speed_below_008mps": true,
+    "actual_joint_limits": true,
+    "no_forbidden_contact": true,
+    "penetration_below_frozen_limit": true,
+    "tilt_below_frozen_limit": true,
+    "swept_covered": true,
+    "no_forbidden_sweep": true,
+    "swept_penetration_below_frozen_limit": true,
+    "actual_mpc_active": true,
+    "all_constrained_wbc_valid": true,
+    "command_sequence_continuous": true,
+    "raw_archive_video_integrity": true
+  },
+  "failed_checks": [],
+  "development_goal_physics_pass": true,
+  "completed_native_steps": 5,
+  "phase_transitions": [
+    {
+      "timestamp": 0.0,
+      "phase": "initial_measured_balance_tasks",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 0.31,
+      "phase": "READY",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 1.315,
+      "phase": "SHIFT",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 2.31,
+      "phase": "LIFT",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 2.815,
+      "phase": "ADVANCE",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 3.515,
+      "phase": "LAND",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 4.86,
+      "phase": "LOAD_SUPPORT",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 5.665,
+      "phase": "SETTLE",
+      "completed_steps": 0
+    },
+    {
+      "timestamp": 6.665,
+      "phase": "READY",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 6.705,
+      "phase": "SHIFT",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 7.7,
+      "phase": "LIFT",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 8.21,
+      "phase": "ADVANCE",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 8.915000000000001,
+      "phase": "LAND",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 10.33,
+      "phase": "LOAD_SUPPORT",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 11.13,
+      "phase": "SETTLE",
+      "completed_steps": 1
+    },
+    {
+      "timestamp": 12.13,
+      "phase": "READY",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 12.14,
+      "phase": "SHIFT",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 13.14,
+      "phase": "LIFT",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 13.655000000000001,
+      "phase": "ADVANCE",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 14.36,
+      "phase": "LAND",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 15.705,
+      "phase": "LOAD_SUPPORT",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 16.51,
+      "phase": "SETTLE",
+      "completed_steps": 2
+    },
+    {
+      "timestamp": 17.51,
+      "phase": "READY",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 17.52,
+      "phase": "SHIFT",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 18.515,
+      "phase": "LIFT",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 19.03,
+      "phase": "ADVANCE",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 19.735,
+      "phase": "LAND",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 21.115000000000002,
+      "phase": "LOAD_SUPPORT",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 21.92,
+      "phase": "SETTLE",
+      "completed_steps": 3
+    },
+    {
+      "timestamp": 22.92,
+      "phase": "READY",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 22.93,
+      "phase": "SHIFT",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 23.925,
+      "phase": "LIFT",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 24.44,
+      "phase": "ADVANCE",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 25.145,
+      "phase": "LAND",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 26.54,
+      "phase": "LOAD_SUPPORT",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 27.34,
+      "phase": "SETTLE",
+      "completed_steps": 4
+    },
+    {
+      "timestamp": 28.34,
+      "phase": "READY",
+      "completed_steps": 5
+    }
+  ],
+  "simulated_seconds": 28.617500000000003,
+  "independent_goal_distance_m": 0.6707228503268529,
+  "last_025s_actual_speed_mps": 0.014476872906771479,
+  "max_tilt_rad": 0.0404653400182724,
+  "maximum_penetration_m": 0.0002619372680783272,
+  "mpc_active_fraction": 0.9991264849755416,
+  "source_tree_sha256": "dd1c5e2dd18e25ebcf01b3cd5ea3b55205a116e24e0cf56ba0617220d7080f3c",
+  "launch_physics_thresholds": {
+    "status": "NOT_TESTED",
+    "penetration_m": 0.004,
+    "penetration_duration_s": 0.0,
+    "fall_tilt_rad": 0.7,
+    "joint_position_tolerance_rad": 0.001,
+    "grasp_lift_m": null,
+    "grasp_hold_s": null,
+    "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+  },
+  "full_task01_slam_pass": false,
+  "full_system_acceptance": false
+}

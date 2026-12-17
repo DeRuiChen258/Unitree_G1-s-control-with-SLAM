@@ -1,0 +1,373 @@
+{
+  "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+  "trim_by_descent_ordinal_m": {
+    "3": [
+      0.0664220614948019,
+      -0.026247734674358973
+    ],
+    "4": [
+      -0.004225642306205479,
+      -0.016292990978923103
+    ],
+    "5": [
+      0.04873426830962657,
+      -0.012632193647793485
+    ],
+    "7": [
+      0.1216930958144582,
+      -0.01931897246775786
+    ],
+    "9": [
+      0.11074994612590014,
+      0.019013479189736587
+    ]
+  },
+  "measurement": {
+    "run": "entry_pair_refine_v68",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          0.049530008035344686,
+          -0.03568520232444708
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.049530008035344686,
+            -0.03568520232444708
+          ]
+        ],
+        "required_m": [
+          0.049530008035344686,
+          -0.03568520232444708
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "0fabe60986239c7c7ee66f24f6e5ab4f7cb649b453a1b8db2f9163b369355206",
+      "control.json": "6ba847a6f81c02272916249cd9288fe5694cf4f4528e79ea5194164466902648",
+      "vision/trace.json": "0722a86ca5de5bdfafc383c1ff745f4cdce8c612b9d5f20e54880f32ae488e83",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "trial": {
+    "name": "v126 controlled repeat of v125 with v68 entry calibration",
+    "source_config": "configs/descent_progressive_v106.json",
+    "single_change_from_v106": "Set observed return-plane visual target offset from 0 to +0.005 m. Launch with the exact v68 entrance calibration recorded by v106.",
+    "basis": "v125 used the v62 default entrance calibration by mistake and diverged before ordinal 9; it cannot test the exit offset. v126 corrects this protocol mismatch while leaving the visual offset under investigation unchanged.",
+    "visual_only": true,
+    "simulation_only": true
+  },
+  "measurement_v70": {
+    "run": "descent_progressive_v70",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.024765004017672343,
+          -0.01784260116222354
+        ],
+        "residual_m": [
+          0.033244849676894006,
+          -0.016006999566721622
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.033244849676894006,
+            -0.016006999566721622
+          ]
+        ],
+        "required_m": [
+          0.05800985369456635,
+          -0.03384960072894516
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "b063c0cf550f5aab78d0c7b379984b9c2d3367ca55de72bcf2b660229e7bbdea",
+      "control.json": "03376bb6216f96291f31723821375841f0843f643d600b2fbc8ced3a21a35555",
+      "vision/trace.json": "17406c517fcfa711011991c9dc65a9331966c4cc87619845ef50f8ac53d884f4",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v71": {
+    "run": "descent_progressive_v71",
+    "records": [
+      {
+        "event": 15,
+        "side": 1,
+        "prior_m": [
+          0.05800985369456635,
+          -0.03384960072894516
+        ],
+        "residual_m": [
+          0.00841220780023555,
+          0.01447723185673963
+        ],
+        "samples": [
+          [
+            24.079999999999494,
+            0.00841220780023555,
+            0.01447723185673963
+          ]
+        ],
+        "required_m": [
+          0.0664220614948019,
+          -0.01937236887220553
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "0b4ddc7cb1f88ae894d4bdc7d7407d30820b09063db4e2b22d73faa471b15c51",
+      "control.json": "ca9add9cf8e23931ee134816af034dbda375266d7c3461fac0102cb99a1a476a",
+      "vision/trace.json": "69c088059b00ab2d468388a8958d9ac35ac4e77e30094495c0cffee6b3f8beee",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v72": {
+    "run": "descent_progressive_v72",
+    "records": [
+      {
+        "event": 16,
+        "side": 0,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          -0.004225642306205479,
+          -0.016292990978923103
+        ],
+        "samples": [
+          [
+            25.679999999999175,
+            -0.004225642306205479,
+            -0.016292990978923103
+          ]
+        ],
+        "required_m": [
+          -0.004225642306205479,
+          -0.016292990978923103
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "ba012940ed228aac3151226fefce0e060156d5b78ed9890d8112f4fd336ef3a0",
+      "control.json": "855fde1a357fa1dd51e67f02103c2867b878d0eb0195b2c4268d76a4e99b9327",
+      "vision/trace.json": "3e57b222f92cc2987974f7b859eb2792fb63756eb5c89986a18b1adaa02d2371",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v73": {
+    "run": "descent_progressive_v73",
+    "records": [
+      {
+        "event": 17,
+        "side": 1,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          0.04873426830962657,
+          -0.012632193647793485
+        ],
+        "samples": [
+          [
+            27.279999999998857,
+            0.04873426830962657,
+            -0.012632193647793485
+          ]
+        ],
+        "required_m": [
+          0.04873426830962657,
+          -0.012632193647793485
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "36d68335a0b130d0f5d47638c2781cbe25f8a5cf08fae004881f5da27bd0e64c",
+      "control.json": "2f7b2a64d25c344c12630af0d20fb7ab84874c62f3187790c05226090909db5c",
+      "vision/trace.json": "f82cefef0abc81d672bc2d63e58d7b9cd19e318ffe2fc8d2818883532d7248a0",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "release_after_previous_end_s": {
+    "4": 0.35,
+    "9": 0.35
+  },
+  "measurement_seventh": {
+    "run": "descent_progressive_v76",
+    "records": [
+      {
+        "event": 19,
+        "side": 1,
+        "prior_m": [
+          0.0,
+          0.0
+        ],
+        "residual_m": [
+          0.06758800810163468,
+          0.015218184794554168
+        ],
+        "samples": [
+          [
+            30.47999999999822,
+            0.06758800810163468,
+            0.015218184794554168
+          ]
+        ],
+        "required_m": [
+          0.06758800810163468,
+          0.015218184794554168
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "0957ef83f138af405553d1b003534c5ad01cc2d04a47029e3f0c5f55421367c3",
+      "control.json": "9c2a370ca9c1f62a1371888df4103e1ed66c3a2d794c4026eb82c8a4e1d4b800",
+      "vision/trace.json": "13a180aae5f83a54915f1357f43952db64e6d21c414ca0b483acff6247f22fb5",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v80": {
+    "run": "descent_progressive_v80",
+    "records": [
+      {
+        "event": 19,
+        "side": 1,
+        "prior_m": [
+          0.06758800810163468,
+          0.015218184794554168
+        ],
+        "residual_m": [
+          0.05414845505182564,
+          -0.023146594161139213
+        ],
+        "samples": [
+          [
+            30.399999999998236,
+            0.05442369147717763,
+            -0.02596154788131802
+          ],
+          [
+            30.47999999999822,
+            0.05387321862647365,
+            -0.020331640440960405
+          ]
+        ],
+        "required_m": [
+          0.12173646315346032,
+          -0.007928409366585044
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "b8311de75bdb81ad86e89e6eb331dd60cf48df24a122a4ae44ec2f8f710b06f2",
+      "control.json": "d655fd0dc4bef991ed24af53aa0c3a9a36767fa45cafdf1c4247f655b0335133",
+      "vision/trace.json": "728cfb34ad789ce4d7f21c8552192ab94e933f12171680d416c3456c95fda4ca",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "measurement_v81": {
+    "run": "descent_progressive_v81",
+    "records": [
+      {
+        "event": 19,
+        "side": 1,
+        "prior_m": [
+          0.12173646315346032,
+          0.006036608439961596
+        ],
+        "residual_m": [
+          -4.336733900212053e-05,
+          -0.025355580907719458
+        ],
+        "samples": [
+          [
+            30.399999999998236,
+            0.00046940511923843076,
+            -0.02594507599671997
+          ],
+          [
+            30.47999999999822,
+            -0.0005561397972426718,
+            -0.024766085818718947
+          ]
+        ],
+        "required_m": [
+          0.1216930958144582,
+          -0.01931897246775786
+        ]
+      }
+    ],
+    "sha256": {
+      "planning.json": "48eeb903d4ead1879e3e24d602256c0c18d46b22242654352781bbdf025451d6",
+      "control.json": "e34c773cba4c49e6ab852abbe3aa0d1d9c01251c6f4e4eeda5168a6d7516c531",
+      "vision/trace.json": "8d6dccd3f8b04e5f1db747c5e6f352a190741dce5b3db66517d26f92585b9d31",
+      "source_case_profile.json": "e34c18631233dde286f0015a67d4c5c00731411df429d4c5c74b9549377ad816"
+    }
+  },
+  "ninth_geometric_diagnostic": {
+    "measurement": {
+      "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+      "scope": "Loaded tilted-sole geometry diagnostic; not flat-contact qualification",
+      "run": "results/runs/descent_progressive_v86",
+      "event": 21,
+      "samples": [
+        [
+          33.59999999999874,
+          0.09968940681722316,
+          0.019013479189736587,
+          0.9919396358342162,
+          236.8211723948585
+        ],
+        [
+          33.67999999999878,
+          0.09855385187467469,
+          0.02356657465707329,
+          0.9886597610116742,
+          323.154040991
+        ]
+      ],
+      "median_xy_m": [
+        0.09912162934594893,
+        0.02129002692340494
+      ]
+    },
+    "selected_sample": [
+      33.59999999999874,
+      0.09968940681722316,
+      0.019013479189736587,
+      0.9919396358342162,
+      236.8211723948585
+    ],
+    "measured_tread_width_m": 0.2970745267767896,
+    "diagnostic_xy_m": [
+      0.10115214342882836,
+      0.019013479189736587
+    ],
+    "scope": "Development geometric prior; earlier paired flat landing measurement failed"
+  },
+  "fresh_descent_geometry": false,
+  "single_change_from_v90": {
+    "ordinal": 9,
+    "axis": "x",
+    "base_m": 0.10115214342882836,
+    "camera_encoder_residual_m": 0.019195605394143556,
+    "gain": 0.5,
+    "after_m": 0.11074994612590014,
+    "y_unchanged_m": 0.019013479189736587,
+    "source_report": "results/reports/ordinal9_forward_sensor_v90.json",
+    "v105_current_sample_note": "No qualified paired landing residual; this is a half-gain of the prior valid sensor-only measurement."
+  },
+  "exit_plane_forward_offset_m": 0.005
+}

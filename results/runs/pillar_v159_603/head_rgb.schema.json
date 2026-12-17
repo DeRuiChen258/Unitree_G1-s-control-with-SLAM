@@ -1,0 +1,14 @@
+{
+  "shape": [
+    240,
+    320,
+    3
+  ],
+  "dtype": "|u1",
+  "units": "RGB8",
+  "frames": 250,
+  "header": "<dQ: float64 canonical physics timestamp, uint64 sensor sequence",
+  "header_bytes": 16,
+  "frame_bytes": 230416,
+  "data": "Raw real camera samples, including invalid values"
+}

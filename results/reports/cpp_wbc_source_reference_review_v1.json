@@ -1,0 +1,22 @@
+{
+  "scope": "WBC optional angular velocity/acceleration and posture reference plus original source reference adapter",
+  "findings": [],
+  "api": "Empty defaults preserve old target expressions; 2x3 finite angular arrays and named29 finite posture; posture inside original physical limits; world-axis feedforward alpha+20*omega enters existing angular task",
+  "ownership": "Const Eigen refs live through synchronous solve; ternary desired_nominal binds to argument or member. No new raw allocation, simulator pointer, shared writer or state access.",
+  "constraints": "Existing floating-base equality, current-contact material constraints, friction/effort/velocity/joint/barrier/self-separation constraints unchanged",
+  "source_adapter": "Only original quintic/plan/build_preview/step AST retained; original physics constructor removed. Robot proxy has joint names and discarded torque sink only, no model/data/scene/sections/surface. Goals come from existing observed-map API, state from own estimator. Original known-course baseline remains explicitly separate.",
+  "qualified_existing_raw_access_lines": 23,
+  "validation": [
+    "172 regression checks PASS: logs/test_wbc_source_all_v2.log",
+    "2 native checks PASS: logs/test_wbc_source_native_v2.log",
+    "ASan/UBSan: 2 native +24 dynamic +3 source-reference checks PASS; logs/test_wbc_source_*_v2.log",
+    "Initial Python ASan launch failed to intercept __cxa_throw until libstdc++ was preloaded alongside libasan; original v1 errors retained, no code suppression",
+    "Visual physics run pending independent evaluation"
+  ],
+  "sha256": {
+    "src/control.cpp": "d8be4831607d50757163dc6b31b66e2938b6c3c3af1d5a97b048a28fd202e713",
+    "include/visual/control.hpp": "606c83d621cf477c40092c149798983fd5d1f115be6f60d6ee56206fc470c598",
+    "bindings/control_module.cpp": "3b49e42896db47983013c2a2e3a2a999b80c8ba360dbd7d936bf1617eb4e9937",
+    "python/visual_runtime/wbc_source_reference.py": "4562019e2b8bac8e2621845da8703ebd5490b29c0db2055b90873cafcfc4bc44"
+  }
+}

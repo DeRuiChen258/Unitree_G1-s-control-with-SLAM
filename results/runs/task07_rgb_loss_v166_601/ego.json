@@ -1,0 +1,17 @@
+{
+  "task": "task07",
+  "seed": 601,
+  "run_id": "task07_rgb_loss_v166_601",
+  "started_utc": "2026-12-17T06:24:52.656078+00:00",
+  "ended_utc": "2026-12-17T06:26:51.929439+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": {
+    "type": "TimeoutError",
+    "message": "Mission task07 did not complete within 45.0 simulated seconds",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 515, in main\n    raise TimeoutError(f\"Mission {a.mission} did not complete within {a.seconds} simulated seconds\")\nTimeoutError: Mission task07 did not complete within 45.0 simulated seconds\n"
+  },
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

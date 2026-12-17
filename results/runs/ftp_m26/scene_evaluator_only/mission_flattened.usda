@@ -1,0 +1,1193 @@
+#usda 1.0
+(
+    defaultPrim = "Mission"
+    doc = """Generated from Composed Stage of root layer /home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/ftp_m26/scene_evaluator_only/mission.usda
+"""
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Mission"
+{
+    def Xform "Arena"
+    {
+        def Mesh "Floor" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/Floor/Material>
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-4, -5, 0.001), (16, -5, 0.001), (16, 5, 0.001), (-4, 5, 0.001)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/Floor/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/Floor/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/Floor/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "BackWall" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/BackWall/Material>
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(10, -5, 0), (10, 5, 0), (10, 5, 3), (10, -5, 3)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/BackWall/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/BackWall/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/BackWall/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "LeftWall" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/LeftWall/Material>
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-4, 5, 0), (-4, 5, 3), (10, 5, 3), (10, 5, 0)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/LeftWall/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/LeftWall/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/LeftWall/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "RightWall" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/RightWall/Material>
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-4, -5, 0), (10, -5, 0), (10, -5, 3), (-4, -5, 3)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/RightWall/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/RightWall/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/RightWall/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "Floor_visual" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/Floor_visual/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-4, -5, 0.001), (16, -5, 0.001), (16, 5, 0.001), (-4, 5, 0.001)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/Floor_visual/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/Floor_visual/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/Floor_visual/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "BackWall_visual" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/BackWall_visual/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(10, -5, 0), (10, 5, 0), (10, 5, 3), (10, -5, 3)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/BackWall_visual/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/BackWall_visual/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/BackWall_visual/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "LeftWall_visual" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/LeftWall_visual/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-4, 5, 0), (-4, 5, 3), (10, 5, 3), (10, 5, 0)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/LeftWall_visual/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/LeftWall_visual/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/LeftWall_visual/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "RightWall_visual" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/Arena/RightWall_visual/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-4, -5, 0), (10, -5, 0), (10, -5, 3), (-4, -5, 3)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/Arena/RightWall_visual/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/Arena/RightWall_visual/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/Arena/RightWall_visual/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+    }
+
+    def Xform "PlatformTable"
+    {
+        float xformOp:rotateZ = 0
+        double3 xformOp:translate = (1.1682573334939155, 0.10755924284684934, 0.25)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Mesh "Collision" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/PlatformTable/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.175, -0.225, -0.25), (0.175, -0.225, -0.25), (0.175, 0.225, -0.25), (-0.175, 0.225, -0.25), (-0.175, -0.225, 0.25), (0.175, -0.225, 0.25), (0.175, 0.225, 0.25), (-0.175, 0.225, 0.25)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/PlatformTable/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.52, 0.57)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+
+        def Mesh "AlbedoTop" (
+            apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </Mission/PlatformTable/AlbedoTop/Material>
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.175, -0.225, 0.25001), (0.175, -0.225, 0.25001), (0.175, 0.225, 0.25001), (-0.175, 0.225, 0.25001)]
+            texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "faceVarying"
+            )
+            uniform token subdivisionScheme = "none"
+
+            def Material "Material"
+            {
+                token outputs:surface.connect = </Mission/PlatformTable/AlbedoTop/Material/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </Mission/PlatformTable/AlbedoTop/Material/Texture.outputs:rgb>
+                    float inputs:roughness = 0.85
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/assets/generated/arena_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </Mission/PlatformTable/AlbedoTop/Material/UV.outputs:result>
+                    float3 outputs:rgb
+                }
+            }
+        }
+
+        def Mesh "Collision_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/PlatformTable/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.175, -0.225, -0.25), (0.175, -0.225, -0.25), (0.175, 0.225, -0.25), (-0.175, 0.225, -0.25), (-0.175, -0.225, 0.25), (0.175, -0.225, 0.25), (0.175, 0.225, 0.25), (-0.175, 0.225, 0.25)]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    def Xform "TargetObject" (
+        apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.2
+        bool physics:rigidBodyEnabled = 1
+        double3 xformOp:translate = (1.1682573334939155, 0.10755924284684934, 0.58)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/TargetObject/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.035, 0.025)
+                token outputs:surface
+            }
+        }
+
+        def Material "WallMaterial" (
+            apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            token outputs:surface.connect = </Mission/TargetObject/WallMaterial/Surface.outputs:surface>
+            float physics:dynamicFriction = 1000
+            float physics:restitution = 0
+            float physics:staticFriction = 1000
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.035, 0.025)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+
+        def Mesh "Base" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [24, 24, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 0, 1, 25, 24, 1, 2, 26, 25, 2, 3, 27, 26, 3, 4, 28, 27, 4, 5, 29, 28, 5, 6, 30, 29, 6, 7, 31, 30, 7, 8, 32, 31, 8, 9, 33, 32, 9, 10, 34, 33, 10, 11, 35, 34, 11, 12, 36, 35, 12, 13, 37, 36, 13, 14, 38, 37, 14, 15, 39, 38, 15, 16, 40, 39, 16, 17, 41, 40, 17, 18, 42, 41, 18, 19, 43, 42, 19, 20, 44, 43, 20, 21, 45, 44, 21, 22, 46, 45, 22, 23, 47, 46, 23, 0, 24, 47]
+            rel material:binding = </Mission/TargetObject/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.05, 0, -0.07), (0.04829629, 0.012940953, -0.07), (0.04330127, 0.025, -0.07), (0.03535534, 0.03535534, -0.07), (0.025, 0.04330127, -0.07), (0.012940953, 0.04829629, -0.07), (3.061617e-18, 0.05, -0.07), (-0.012940953, 0.04829629, -0.07), (-0.025, 0.04330127, -0.07), (-0.03535534, 0.03535534, -0.07), (-0.04330127, 0.025, -0.07), (-0.04829629, 0.012940953, -0.07), (-0.05, 6.123234e-18, -0.07), (-0.04829629, -0.012940953, -0.07), (-0.04330127, -0.025, -0.07), (-0.03535534, -0.03535534, -0.07), (-0.025, -0.04330127, -0.07), (-0.012940953, -0.04829629, -0.07), (-9.184851e-18, -0.05, -0.07), (0.012940953, -0.04829629, -0.07), (0.025, -0.04330127, -0.07), (0.03535534, -0.03535534, -0.07), (0.04330127, -0.025, -0.07), (0.04829629, -0.012940953, -0.07), (0.05, 0, -0.065), (0.04829629, 0.012940953, -0.065), (0.04330127, 0.025, -0.065), (0.03535534, 0.03535534, -0.065), (0.025, 0.04330127, -0.065), (0.012940953, 0.04829629, -0.065), (3.061617e-18, 0.05, -0.065), (-0.012940953, 0.04829629, -0.065), (-0.025, 0.04330127, -0.065), (-0.03535534, 0.03535534, -0.065), (-0.04330127, 0.025, -0.065), (-0.04829629, 0.012940953, -0.065), (-0.05, 6.123234e-18, -0.065), (-0.04829629, -0.012940953, -0.065), (-0.04330127, -0.025, -0.065), (-0.03535534, -0.03535534, -0.065), (-0.025, -0.04330127, -0.065), (-0.012940953, -0.04829629, -0.065), (-9.184851e-18, -0.05, -0.065), (0.012940953, -0.04829629, -0.065), (0.025, -0.04330127, -0.065), (0.03535534, -0.03535534, -0.065), (0.04330127, -0.025, -0.065), (0.04829629, -0.012940953, -0.065)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall00" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.05, 0, -0.065), (0.04829629, 0.012940953, -0.065), (0.04346666, 0.0116468575, -0.065), (0.045, 0, -0.065), (0.05, 0, 0.07), (0.04829629, 0.012940953, 0.07), (0.04346666, 0.0116468575, 0.07), (0.045, 0, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall01" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.04829629, 0.012940953, -0.065), (0.04330127, 0.025, -0.065), (0.038971145, 0.0225, -0.065), (0.04346666, 0.0116468575, -0.065), (0.04829629, 0.012940953, 0.07), (0.04330127, 0.025, 0.07), (0.038971145, 0.0225, 0.07), (0.04346666, 0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall02" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.04330127, 0.025, -0.065), (0.03535534, 0.03535534, -0.065), (0.031819806, 0.031819806, -0.065), (0.038971145, 0.0225, -0.065), (0.04330127, 0.025, 0.07), (0.03535534, 0.03535534, 0.07), (0.031819806, 0.031819806, 0.07), (0.038971145, 0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall03" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.03535534, 0.03535534, -0.065), (0.025, 0.04330127, -0.065), (0.0225, 0.038971145, -0.065), (0.031819806, 0.031819806, -0.065), (0.03535534, 0.03535534, 0.07), (0.025, 0.04330127, 0.07), (0.0225, 0.038971145, 0.07), (0.031819806, 0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall04" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.025, 0.04330127, -0.065), (0.012940953, 0.04829629, -0.065), (0.0116468575, 0.04346666, -0.065), (0.0225, 0.038971145, -0.065), (0.025, 0.04330127, 0.07), (0.012940953, 0.04829629, 0.07), (0.0116468575, 0.04346666, 0.07), (0.0225, 0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall05" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.012940953, 0.04829629, -0.065), (3.061617e-18, 0.05, -0.065), (2.7554553e-18, 0.045, -0.065), (0.0116468575, 0.04346666, -0.065), (0.012940953, 0.04829629, 0.07), (3.061617e-18, 0.05, 0.07), (2.7554553e-18, 0.045, 0.07), (0.0116468575, 0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall06" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(3.061617e-18, 0.05, -0.065), (-0.012940953, 0.04829629, -0.065), (-0.0116468575, 0.04346666, -0.065), (2.7554553e-18, 0.045, -0.065), (3.061617e-18, 0.05, 0.07), (-0.012940953, 0.04829629, 0.07), (-0.0116468575, 0.04346666, 0.07), (2.7554553e-18, 0.045, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall07" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.012940953, 0.04829629, -0.065), (-0.025, 0.04330127, -0.065), (-0.0225, 0.038971145, -0.065), (-0.0116468575, 0.04346666, -0.065), (-0.012940953, 0.04829629, 0.07), (-0.025, 0.04330127, 0.07), (-0.0225, 0.038971145, 0.07), (-0.0116468575, 0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall08" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.025, 0.04330127, -0.065), (-0.03535534, 0.03535534, -0.065), (-0.031819806, 0.031819806, -0.065), (-0.0225, 0.038971145, -0.065), (-0.025, 0.04330127, 0.07), (-0.03535534, 0.03535534, 0.07), (-0.031819806, 0.031819806, 0.07), (-0.0225, 0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall09" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.03535534, 0.03535534, -0.065), (-0.04330127, 0.025, -0.065), (-0.038971145, 0.0225, -0.065), (-0.031819806, 0.031819806, -0.065), (-0.03535534, 0.03535534, 0.07), (-0.04330127, 0.025, 0.07), (-0.038971145, 0.0225, 0.07), (-0.031819806, 0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall10" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.04330127, 0.025, -0.065), (-0.04829629, 0.012940953, -0.065), (-0.04346666, 0.0116468575, -0.065), (-0.038971145, 0.0225, -0.065), (-0.04330127, 0.025, 0.07), (-0.04829629, 0.012940953, 0.07), (-0.04346666, 0.0116468575, 0.07), (-0.038971145, 0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall11" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.04829629, 0.012940953, -0.065), (-0.05, 6.123234e-18, -0.065), (-0.045, 5.5109105e-18, -0.065), (-0.04346666, 0.0116468575, -0.065), (-0.04829629, 0.012940953, 0.07), (-0.05, 6.123234e-18, 0.07), (-0.045, 5.5109105e-18, 0.07), (-0.04346666, 0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall12" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.05, 6.123234e-18, -0.065), (-0.04829629, -0.012940953, -0.065), (-0.04346666, -0.0116468575, -0.065), (-0.045, 5.5109105e-18, -0.065), (-0.05, 6.123234e-18, 0.07), (-0.04829629, -0.012940953, 0.07), (-0.04346666, -0.0116468575, 0.07), (-0.045, 5.5109105e-18, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall13" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.04829629, -0.012940953, -0.065), (-0.04330127, -0.025, -0.065), (-0.038971145, -0.0225, -0.065), (-0.04346666, -0.0116468575, -0.065), (-0.04829629, -0.012940953, 0.07), (-0.04330127, -0.025, 0.07), (-0.038971145, -0.0225, 0.07), (-0.04346666, -0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall14" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.04330127, -0.025, -0.065), (-0.03535534, -0.03535534, -0.065), (-0.031819806, -0.031819806, -0.065), (-0.038971145, -0.0225, -0.065), (-0.04330127, -0.025, 0.07), (-0.03535534, -0.03535534, 0.07), (-0.031819806, -0.031819806, 0.07), (-0.038971145, -0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall15" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.03535534, -0.03535534, -0.065), (-0.025, -0.04330127, -0.065), (-0.0225, -0.038971145, -0.065), (-0.031819806, -0.031819806, -0.065), (-0.03535534, -0.03535534, 0.07), (-0.025, -0.04330127, 0.07), (-0.0225, -0.038971145, 0.07), (-0.031819806, -0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall16" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.025, -0.04330127, -0.065), (-0.012940953, -0.04829629, -0.065), (-0.0116468575, -0.04346666, -0.065), (-0.0225, -0.038971145, -0.065), (-0.025, -0.04330127, 0.07), (-0.012940953, -0.04829629, 0.07), (-0.0116468575, -0.04346666, 0.07), (-0.0225, -0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall17" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.012940953, -0.04829629, -0.065), (-9.184851e-18, -0.05, -0.065), (-8.266366e-18, -0.045, -0.065), (-0.0116468575, -0.04346666, -0.065), (-0.012940953, -0.04829629, 0.07), (-9.184851e-18, -0.05, 0.07), (-8.266366e-18, -0.045, 0.07), (-0.0116468575, -0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall18" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-9.184851e-18, -0.05, -0.065), (0.012940953, -0.04829629, -0.065), (0.0116468575, -0.04346666, -0.065), (-8.266366e-18, -0.045, -0.065), (-9.184851e-18, -0.05, 0.07), (0.012940953, -0.04829629, 0.07), (0.0116468575, -0.04346666, 0.07), (-8.266366e-18, -0.045, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall19" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.012940953, -0.04829629, -0.065), (0.025, -0.04330127, -0.065), (0.0225, -0.038971145, -0.065), (0.0116468575, -0.04346666, -0.065), (0.012940953, -0.04829629, 0.07), (0.025, -0.04330127, 0.07), (0.0225, -0.038971145, 0.07), (0.0116468575, -0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall20" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.025, -0.04330127, -0.065), (0.03535534, -0.03535534, -0.065), (0.031819806, -0.031819806, -0.065), (0.0225, -0.038971145, -0.065), (0.025, -0.04330127, 0.07), (0.03535534, -0.03535534, 0.07), (0.031819806, -0.031819806, 0.07), (0.0225, -0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall21" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.03535534, -0.03535534, -0.065), (0.04330127, -0.025, -0.065), (0.038971145, -0.0225, -0.065), (0.031819806, -0.031819806, -0.065), (0.03535534, -0.03535534, 0.07), (0.04330127, -0.025, 0.07), (0.038971145, -0.0225, 0.07), (0.031819806, -0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall22" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.04330127, -0.025, -0.065), (0.04829629, -0.012940953, -0.065), (0.04346666, -0.0116468575, -0.065), (0.038971145, -0.0225, -0.065), (0.04330127, -0.025, 0.07), (0.04829629, -0.012940953, 0.07), (0.04346666, -0.0116468575, 0.07), (0.038971145, -0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall23" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.04829629, -0.012940953, -0.065), (0.05, 0, -0.065), (0.045, 0, -0.065), (0.04346666, -0.0116468575, -0.065), (0.04829629, -0.012940953, 0.07), (0.05, 0, 0.07), (0.045, 0, 0.07), (0.04346666, -0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Base_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [24, 24, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 0, 1, 25, 24, 1, 2, 26, 25, 2, 3, 27, 26, 3, 4, 28, 27, 4, 5, 29, 28, 5, 6, 30, 29, 6, 7, 31, 30, 7, 8, 32, 31, 8, 9, 33, 32, 9, 10, 34, 33, 10, 11, 35, 34, 11, 12, 36, 35, 12, 13, 37, 36, 13, 14, 38, 37, 14, 15, 39, 38, 15, 16, 40, 39, 16, 17, 41, 40, 17, 18, 42, 41, 18, 19, 43, 42, 19, 20, 44, 43, 20, 21, 45, 44, 21, 22, 46, 45, 22, 23, 47, 46, 23, 0, 24, 47]
+            rel material:binding = </Mission/TargetObject/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.05, 0, -0.07), (0.04829629, 0.012940953, -0.07), (0.04330127, 0.025, -0.07), (0.03535534, 0.03535534, -0.07), (0.025, 0.04330127, -0.07), (0.012940953, 0.04829629, -0.07), (3.061617e-18, 0.05, -0.07), (-0.012940953, 0.04829629, -0.07), (-0.025, 0.04330127, -0.07), (-0.03535534, 0.03535534, -0.07), (-0.04330127, 0.025, -0.07), (-0.04829629, 0.012940953, -0.07), (-0.05, 6.123234e-18, -0.07), (-0.04829629, -0.012940953, -0.07), (-0.04330127, -0.025, -0.07), (-0.03535534, -0.03535534, -0.07), (-0.025, -0.04330127, -0.07), (-0.012940953, -0.04829629, -0.07), (-9.184851e-18, -0.05, -0.07), (0.012940953, -0.04829629, -0.07), (0.025, -0.04330127, -0.07), (0.03535534, -0.03535534, -0.07), (0.04330127, -0.025, -0.07), (0.04829629, -0.012940953, -0.07), (0.05, 0, -0.065), (0.04829629, 0.012940953, -0.065), (0.04330127, 0.025, -0.065), (0.03535534, 0.03535534, -0.065), (0.025, 0.04330127, -0.065), (0.012940953, 0.04829629, -0.065), (3.061617e-18, 0.05, -0.065), (-0.012940953, 0.04829629, -0.065), (-0.025, 0.04330127, -0.065), (-0.03535534, 0.03535534, -0.065), (-0.04330127, 0.025, -0.065), (-0.04829629, 0.012940953, -0.065), (-0.05, 6.123234e-18, -0.065), (-0.04829629, -0.012940953, -0.065), (-0.04330127, -0.025, -0.065), (-0.03535534, -0.03535534, -0.065), (-0.025, -0.04330127, -0.065), (-0.012940953, -0.04829629, -0.065), (-9.184851e-18, -0.05, -0.065), (0.012940953, -0.04829629, -0.065), (0.025, -0.04330127, -0.065), (0.03535534, -0.03535534, -0.065), (0.04330127, -0.025, -0.065), (0.04829629, -0.012940953, -0.065)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall00_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.05, 0, -0.065), (0.04829629, 0.012940953, -0.065), (0.04346666, 0.0116468575, -0.065), (0.045, 0, -0.065), (0.05, 0, 0.07), (0.04829629, 0.012940953, 0.07), (0.04346666, 0.0116468575, 0.07), (0.045, 0, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall01_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.04829629, 0.012940953, -0.065), (0.04330127, 0.025, -0.065), (0.038971145, 0.0225, -0.065), (0.04346666, 0.0116468575, -0.065), (0.04829629, 0.012940953, 0.07), (0.04330127, 0.025, 0.07), (0.038971145, 0.0225, 0.07), (0.04346666, 0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall02_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.04330127, 0.025, -0.065), (0.03535534, 0.03535534, -0.065), (0.031819806, 0.031819806, -0.065), (0.038971145, 0.0225, -0.065), (0.04330127, 0.025, 0.07), (0.03535534, 0.03535534, 0.07), (0.031819806, 0.031819806, 0.07), (0.038971145, 0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall03_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.03535534, 0.03535534, -0.065), (0.025, 0.04330127, -0.065), (0.0225, 0.038971145, -0.065), (0.031819806, 0.031819806, -0.065), (0.03535534, 0.03535534, 0.07), (0.025, 0.04330127, 0.07), (0.0225, 0.038971145, 0.07), (0.031819806, 0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall04_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.025, 0.04330127, -0.065), (0.012940953, 0.04829629, -0.065), (0.0116468575, 0.04346666, -0.065), (0.0225, 0.038971145, -0.065), (0.025, 0.04330127, 0.07), (0.012940953, 0.04829629, 0.07), (0.0116468575, 0.04346666, 0.07), (0.0225, 0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall05_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.012940953, 0.04829629, -0.065), (3.061617e-18, 0.05, -0.065), (2.7554553e-18, 0.045, -0.065), (0.0116468575, 0.04346666, -0.065), (0.012940953, 0.04829629, 0.07), (3.061617e-18, 0.05, 0.07), (2.7554553e-18, 0.045, 0.07), (0.0116468575, 0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall06_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(3.061617e-18, 0.05, -0.065), (-0.012940953, 0.04829629, -0.065), (-0.0116468575, 0.04346666, -0.065), (2.7554553e-18, 0.045, -0.065), (3.061617e-18, 0.05, 0.07), (-0.012940953, 0.04829629, 0.07), (-0.0116468575, 0.04346666, 0.07), (2.7554553e-18, 0.045, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall07_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.012940953, 0.04829629, -0.065), (-0.025, 0.04330127, -0.065), (-0.0225, 0.038971145, -0.065), (-0.0116468575, 0.04346666, -0.065), (-0.012940953, 0.04829629, 0.07), (-0.025, 0.04330127, 0.07), (-0.0225, 0.038971145, 0.07), (-0.0116468575, 0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall08_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.025, 0.04330127, -0.065), (-0.03535534, 0.03535534, -0.065), (-0.031819806, 0.031819806, -0.065), (-0.0225, 0.038971145, -0.065), (-0.025, 0.04330127, 0.07), (-0.03535534, 0.03535534, 0.07), (-0.031819806, 0.031819806, 0.07), (-0.0225, 0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall09_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.03535534, 0.03535534, -0.065), (-0.04330127, 0.025, -0.065), (-0.038971145, 0.0225, -0.065), (-0.031819806, 0.031819806, -0.065), (-0.03535534, 0.03535534, 0.07), (-0.04330127, 0.025, 0.07), (-0.038971145, 0.0225, 0.07), (-0.031819806, 0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall10_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.04330127, 0.025, -0.065), (-0.04829629, 0.012940953, -0.065), (-0.04346666, 0.0116468575, -0.065), (-0.038971145, 0.0225, -0.065), (-0.04330127, 0.025, 0.07), (-0.04829629, 0.012940953, 0.07), (-0.04346666, 0.0116468575, 0.07), (-0.038971145, 0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall11_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.04829629, 0.012940953, -0.065), (-0.05, 6.123234e-18, -0.065), (-0.045, 5.5109105e-18, -0.065), (-0.04346666, 0.0116468575, -0.065), (-0.04829629, 0.012940953, 0.07), (-0.05, 6.123234e-18, 0.07), (-0.045, 5.5109105e-18, 0.07), (-0.04346666, 0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall12_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.05, 6.123234e-18, -0.065), (-0.04829629, -0.012940953, -0.065), (-0.04346666, -0.0116468575, -0.065), (-0.045, 5.5109105e-18, -0.065), (-0.05, 6.123234e-18, 0.07), (-0.04829629, -0.012940953, 0.07), (-0.04346666, -0.0116468575, 0.07), (-0.045, 5.5109105e-18, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall13_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.04829629, -0.012940953, -0.065), (-0.04330127, -0.025, -0.065), (-0.038971145, -0.0225, -0.065), (-0.04346666, -0.0116468575, -0.065), (-0.04829629, -0.012940953, 0.07), (-0.04330127, -0.025, 0.07), (-0.038971145, -0.0225, 0.07), (-0.04346666, -0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall14_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.04330127, -0.025, -0.065), (-0.03535534, -0.03535534, -0.065), (-0.031819806, -0.031819806, -0.065), (-0.038971145, -0.0225, -0.065), (-0.04330127, -0.025, 0.07), (-0.03535534, -0.03535534, 0.07), (-0.031819806, -0.031819806, 0.07), (-0.038971145, -0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall15_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.03535534, -0.03535534, -0.065), (-0.025, -0.04330127, -0.065), (-0.0225, -0.038971145, -0.065), (-0.031819806, -0.031819806, -0.065), (-0.03535534, -0.03535534, 0.07), (-0.025, -0.04330127, 0.07), (-0.0225, -0.038971145, 0.07), (-0.031819806, -0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall16_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.025, -0.04330127, -0.065), (-0.012940953, -0.04829629, -0.065), (-0.0116468575, -0.04346666, -0.065), (-0.0225, -0.038971145, -0.065), (-0.025, -0.04330127, 0.07), (-0.012940953, -0.04829629, 0.07), (-0.0116468575, -0.04346666, 0.07), (-0.0225, -0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall17_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.012940953, -0.04829629, -0.065), (-9.184851e-18, -0.05, -0.065), (-8.266366e-18, -0.045, -0.065), (-0.0116468575, -0.04346666, -0.065), (-0.012940953, -0.04829629, 0.07), (-9.184851e-18, -0.05, 0.07), (-8.266366e-18, -0.045, 0.07), (-0.0116468575, -0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall18_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-9.184851e-18, -0.05, -0.065), (0.012940953, -0.04829629, -0.065), (0.0116468575, -0.04346666, -0.065), (-8.266366e-18, -0.045, -0.065), (-9.184851e-18, -0.05, 0.07), (0.012940953, -0.04829629, 0.07), (0.0116468575, -0.04346666, 0.07), (-8.266366e-18, -0.045, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall19_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.012940953, -0.04829629, -0.065), (0.025, -0.04330127, -0.065), (0.0225, -0.038971145, -0.065), (0.0116468575, -0.04346666, -0.065), (0.012940953, -0.04829629, 0.07), (0.025, -0.04330127, 0.07), (0.0225, -0.038971145, 0.07), (0.0116468575, -0.04346666, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall20_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.025, -0.04330127, -0.065), (0.03535534, -0.03535534, -0.065), (0.031819806, -0.031819806, -0.065), (0.0225, -0.038971145, -0.065), (0.025, -0.04330127, 0.07), (0.03535534, -0.03535534, 0.07), (0.031819806, -0.031819806, 0.07), (0.0225, -0.038971145, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall21_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.03535534, -0.03535534, -0.065), (0.04330127, -0.025, -0.065), (0.038971145, -0.0225, -0.065), (0.031819806, -0.031819806, -0.065), (0.03535534, -0.03535534, 0.07), (0.04330127, -0.025, 0.07), (0.038971145, -0.0225, 0.07), (0.031819806, -0.031819806, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall22_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.04330127, -0.025, -0.065), (0.04829629, -0.012940953, -0.065), (0.04346666, -0.0116468575, -0.065), (0.038971145, -0.0225, -0.065), (0.04330127, -0.025, 0.07), (0.04829629, -0.012940953, 0.07), (0.04346666, -0.0116468575, 0.07), (0.038971145, -0.0225, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Wall23_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/TargetObject/WallMaterial>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(0.04829629, -0.012940953, -0.065), (0.05, 0, -0.065), (0.045, 0, -0.065), (0.04346666, -0.0116468575, -0.065), (0.04829629, -0.012940953, 0.07), (0.05, 0, 0.07), (0.045, 0, 0.07), (0.04346666, -0.0116468575, 0.07)]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    def Xform "VisualGoalMarker"
+    {
+        float xformOp:rotateZ = 0
+        double3 xformOp:translate = (1.9682573334939153, 0.0147864703710327, 0.8)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Mesh "Collision" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/VisualGoalMarker/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.0125, -0.19, -0.19), (0.0125, -0.19, -0.19), (0.0125, 0.19, -0.19), (-0.0125, 0.19, -0.19), (-0.0125, -0.19, 0.19), (0.0125, -0.19, 0.19), (0.0125, 0.19, 0.19), (-0.0125, 0.19, 0.19)]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </Mission/VisualGoalMarker/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.035, 0.85, 0.025)
+                float inputs:roughness = 0.7
+                token outputs:surface
+            }
+        }
+
+        def Mesh "Collision_visual" (
+            apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </Mission/VisualGoalMarker/Material>
+            uniform token physics:approximation = "convexHull"
+            bool physics:collisionEnabled = 0
+            point3f[] points = [(-0.0125, -0.19, -0.19), (0.0125, -0.19, -0.19), (0.0125, 0.19, -0.19), (-0.0125, 0.19, -0.19), (-0.0125, -0.19, 0.19), (0.0125, -0.19, 0.19), (0.0125, 0.19, 0.19), (-0.0125, 0.19, 0.19)]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+

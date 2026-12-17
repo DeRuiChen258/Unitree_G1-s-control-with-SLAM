@@ -1,0 +1,42 @@
+# Frozen before any mission evaluation. Uncalibrated physical thresholds prevent PASS.
+version: 3
+status: PARTIAL
+minimum_seeds: 5
+free_motion:
+  status: NOT_TESTED
+  requested_speed_mps: 1.1
+  physics_dt_s: 0.0025
+  control_dt_s: 0.005
+  minimum_actual_speed_mps: 1.0
+  comparison: greater_than
+  measurement: Independent physics displacement divided by elapsed time in a stable unobstructed segment
+  minimum_stable_window_s: 3.0
+  large_stride: Record alternating touchdown length and same-foot stride; command speed alone cannot pass
+evaluation_seeds: [601, 602, 603, 604, 605]
+previous_regression_seeds: [401, 402, 403, 404, 405, 501, 502, 503, 504, 505]
+training_seeds: [110, 111, 112]
+per_task_directions:
+  stairs: [up, down]
+mandatory_for_success:
+  - semantic_goal_reached_from_egocentric_observations
+  - actual_mpc_wbc_actuation
+  - no_privileged_observations
+  - no_unallowed_collision_or_fall
+  - physical_grasp_and_hold_when_applicable
+  - video_and_logs_consistent
+  - calibrated_model_specific_tolerances
+physics_thresholds:
+  status: NOT_TESTED
+  penetration_m: 0.004
+  penetration_duration_s: 0.0
+  fall_tilt_rad: 0.7
+  joint_position_tolerance_rad: 0.001
+  grasp_lift_m: null
+  grasp_hold_s: null
+  reason: Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043–0.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS.
+numerical_tests:
+  point_atol_m: 0.000003
+  point_rtol: 0.000002
+  map_atol_m: 0.00005
+  map_rtol: 0.0001
+  purpose: CPU/CUDA floating-point equivalence only; not physical success tolerances.

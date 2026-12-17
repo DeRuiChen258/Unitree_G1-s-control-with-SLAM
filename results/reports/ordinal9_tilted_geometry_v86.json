@@ -1,0 +1,26 @@
+{
+  "source": "RGBD_ENCODER_LANDING_RESIDUAL",
+  "scope": "Loaded tilted-sole geometry diagnostic; not flat-contact qualification",
+  "run": "results/runs/descent_progressive_v86",
+  "event": 21,
+  "samples": [
+    [
+      33.59999999999874,
+      0.09968940681722316,
+      0.019013479189736587,
+      0.9919396358342162,
+      236.8211723948585
+    ],
+    [
+      33.67999999999878,
+      0.09855385187467469,
+      0.02356657465707329,
+      0.9886597610116742,
+      323.154040991
+    ]
+  ],
+  "median_xy_m": [
+    0.09912162934594893,
+    0.02129002692340494
+  ]
+}

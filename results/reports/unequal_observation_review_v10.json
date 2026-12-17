@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "scope": "Observation trigger and task-space scanning from measured unequal support; not full stairs acceptance",
+  "findings": [
+    "Legacy support guard unknown_or_rough_support returned before full-body guard, so the observation trigger missed actual unknown support",
+    "Equal-height requirement blocked scans on a stable measured stair stance"
+  ],
+  "changes": [
+    "Trigger on missing/expired legacy or full-body support evidence; known rough/obstructed valid surfaces do not become free",
+    "Task-space scan permits actual loaded support level difference<=.23m, retaining flat soles, >15%mg both feet, low speed, candidate COM actual hull25mm, self/joint checks and READY gate. Legacy joint-reference scan still requires common plane."
+  ],
+  "validation": {
+    "full_tests": "138 PASS logs/test_unequal_observation_v74.log",
+    "sanitizer": "16 PASS logs/test_sanitize_unequal_observation_v74.log",
+    "fixture": "tests/data/unequal_stance_v73.json: allowed estimates/encoders only, no GT or scene; candidate support margin test passed",
+    "privilege": "Qualified PASS/raw21 retained/unreviewed0",
+    "physical": "Pending v74"
+  },
+  "sha256": {
+    "python/visual_runtime/fusion.py": "517ef1bc6b27811991172307eed265485ba818f859939a7fb5ddd1592d920406",
+    "python/visual_runtime/observation_pose.py": "30d96b1479d3d860fdeaf51654f0c559b036e54f70b43b81c32dfaea9eea86a8",
+    "tests/data/unequal_stance_v73.json": "e7d9c3979fa36aaee67f45401b39017d2cf23b2aada91517aeabb277ed31d0ca"
+  }
+}

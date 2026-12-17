@@ -1,0 +1,20 @@
+{
+  "run": "descent_progressive_v129",
+  "ordinal9_reached": false,
+  "simulated_seconds": 32.894999999998376,
+  "completed_steps": 18,
+  "last_loaded_stair": "stairs_18",
+  "loaded_supports": 19,
+  "nine_down_surfaces_loaded": false,
+  "recorded_sources_still_frozen": true,
+  "floor_targets_queued_at_s": [
+    28.934999999998528
+  ],
+  "source_event_indices_queued": [
+    22,
+    23
+  ],
+  "reason": "The +0.015 m observed return-plane offset caused floor collection targets to enter the source preview at 28.935 s, while the robot was still descending; tilt stop followed at 32.895 s before the last two treads.",
+  "decision": "Reject +0.015 m return-plane offset; restore zero offset and exact v106 stair geometry.",
+  "video_review": "results/figures/wbc_stairs/descent_progressive_v129_frames/video_integrity_and_frames.json"
+}

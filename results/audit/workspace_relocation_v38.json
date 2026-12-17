@@ -1,0 +1,57 @@
+{
+  "scope": "Workspace relocation only; original dependency contents/hash lists unchanged",
+  "path_changes": [
+    {
+      "file": "configs/whole_body_control_source.json",
+      "old": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/WBC/Whole_body_control",
+      "new": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/WBC/Whole_body_control"
+    },
+    {
+      "file": "configs/mpc_source_control.json",
+      "old": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/MPC/Low_Level_balance",
+      "new": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/MPC/Low_Level_balance"
+    },
+    {
+      "file": "configs/g1_run_source.json",
+      "old": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Action/G1_run",
+      "new": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/Action/G1_run"
+    },
+    {
+      "file": "configs/g1_turning_walk_source.json",
+      "old": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Action/G1_Turning",
+      "new": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/Action/G1_Turning"
+    },
+    {
+      "file": "assets/generated/g1_cad_dynamics.xml",
+      "before_sha256": "3af9d46138ed098fef0d29e52d5852f120873045925d987cb8f2401c9011528c",
+      "after_sha256": "f17ebbc932984146f3c3bb1ed222ea4b4bc09f413e15dd58e7fd32b531c2e058",
+      "only_meshdir_relocated": true
+    }
+  ],
+  "elf_changes": [
+    {
+      "file": "build/visual_control.cpython-312-x86_64-linux-gnu.so",
+      "before_sha256": "899556bad70f3cf8e5378350476e059d6aa798383367b886113307ff129fcee2",
+      "after_sha256": "2aa147eb3d6b13da601182c60329ea15799f18b5c1894d24d93ad73c67787feb",
+      "operation": "DT_NEEDED/RUNPATH relocation; no native source or control equations modified"
+    },
+    {
+      "file": "build/visual_slam.cpython-312-x86_64-linux-gnu.so",
+      "before_sha256": "0d0bd6aec58935ceb356b29a1ba0e370dfbeafa383eef4fe871115e2f3c6f8ef",
+      "after_sha256": "e6c8f01b003ce902df49725e643be86744e3847d52a254f0573b895622bb1365",
+      "operation": "DT_NEEDED/RUNPATH relocation; no native source or control equations modified"
+    },
+    {
+      "file": "build/libvisual_orb_cpu.so",
+      "before_sha256": "62f09466aa5e21ea556cec4fb5dd8974a4f5a0cd6cbedb20b74849f58f84d65f",
+      "after_sha256": "a5c06174b0c36157d41f7a135d6da202437418347e5b603917fb640d43c91296",
+      "operation": "DT_NEEDED/RUNPATH relocation; no native source or control equations modified"
+    },
+    {
+      "file": "build-sanitize/visual_control.cpython-312-x86_64-linux-gnu.so",
+      "before_sha256": "f95e4c0400bdb97c88b39402a80cdb6013cf7947cda52dd7f664c02e1d5eb720",
+      "after_sha256": "151fa1b7b0de4a21eacb1cfd071efc0e2d753b41a01031511b1ec8d6636b3dc9",
+      "operation": "DT_NEEDED/RUNPATH relocation; no native source or control equations modified"
+    }
+  ]
+}

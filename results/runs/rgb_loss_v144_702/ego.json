@@ -1,0 +1,13 @@
+{
+  "task": "task01",
+  "seed": 702,
+  "run_id": "rgb_loss_v144_702",
+  "started_utc": "2026-12-13T14:09:15.106226+00:00",
+  "ended_utc": "2026-12-13T14:10:42.167554+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": null,
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

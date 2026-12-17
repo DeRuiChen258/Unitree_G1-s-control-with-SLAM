@@ -1,0 +1,37 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Opt-in full-task WBC joint position reserve and exponential acceleration barrier; source review not simulation proof",
+  "issue": {
+    "severity": "Major",
+    "location": "WholeBodyController::solve joint position endpoint",
+    "reason": "A future endpoint within limits does not prevent an interior extremum crossing a joint stop while velocity reverses",
+    "patch": "Optional internal joint reserve plus relative-degree-two position barrier acceleration rows; original dynamics/contact/torque/velocity/position and collision constraints retained. Defaults zero preserve previous QP."
+  },
+  "checks": {
+    "reserve_and_gain_finite_bounded": true,
+    "fixed_row_count_matches_optional_rows": true,
+    "no_new_privileged_access": true,
+    "all_original_raw_access_lines_byte_identical": true,
+    "Eigen_owning_ranges_and_bound_assignments": true,
+    "default_force_and_joint_physics_bounds_not_relaxed": true,
+    "barrier_is_local_model_constraint_not_integrator_proof": true
+  },
+  "default_compatibility": "24 valid solves; maximum error1.94e-15; native_material_wrench_default_compatibility_v4.json",
+  "validation": {
+    "full_tests": "135 PASS logs/test_task_barrier_ready_all_v68.log",
+    "sanitizer": "72 PASS logs/test_sanitize_task_barrier_v68.log",
+    "privilege": "PASS raw21 retained/unreviewed0",
+    "physical": "Pending v68"
+  },
+  "sha256": {
+    "src/control.cpp": "7a8dc60b32a1270942ee0a62bbfcbe4d834dd16dc60a73f4ad9069f16e43fd06",
+    "include/visual/control.hpp": "ceab466794ce901127dbe06973fdfcf230d672677f5144798a02e9175f569e59",
+    "bindings/control_module.cpp": "26477bd1e12ab4e81533e9b7f86d4ca0da0e63173b1d8c43416e2f0ecc9c264f",
+    "python/visual_runtime/fusion.py": "54d6eaa970cc419f3ea7ca4f6fbfe4a52813b6c5533f028ae9df4e1aa500a615",
+    "python/visual_runtime/terrain_task.py": "e4c1ba2871c63fe985eda6ad7adecedb110be6e88e18bb61f741f296e86818ed",
+    "src/gait.cpp": "01aac7e4485464cb482cf5440663178c523569c06c791a4b9acfdcec4726a2cc"
+  },
+  "diff_control": "--- v67/src/control.cpp\n\n+++ current/src/control.cpp\n\n@@ -359,15 +359,17 @@\n\n WbcResult WholeBodyController::solve(const V3& cref,const V3& cv,const V3& ca,const M3& torso,\n  const Eigen::Matrix<double,2,3>& feet,const Eigen::Matrix<double,2,3>& fv,const Eigen::Matrix<double,2,3>& fa,\n  const std::vector<M3>& rotation,const Eigen::Vector2i& contacts,const Eigen::Matrix<double,2,3>& normals,\n- double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference){\n+ double mu,const Mat& hands,const std::vector<std::string>& hand_bodies,const Mat& pelvis_reference,double joint_reserve,double barrier_gain){\n     require(mu>0&&mu<=2&&rotation.size()==2&&hands.rows()==int(hand_bodies.size())&&hands.cols()==3,\"WBC contact/task input\");\n     require(pelvis_reference.size()==0||(pelvis_reference.rows()==3&&pelvis_reference.cols()==3&&pelvis_reference.allFinite()),\"WBC pelvis task\");\n+    require(std::isfinite(joint_reserve)&&joint_reserve>=0.&&joint_reserve<=.15\n+        &&std::isfinite(barrier_gain)&&barrier_gain>=0.&&barrier_gain<=40.,\"WBC joint reserve/barrier gain\");\n     // Contact mode changes alter the number of physical force variables;\n     // initialize a new working set rather than carrying a stale contact set.\n     if(contacts!=previous_contacts_){solver_.reset();previous_contacts_=contacts;}\n     auto& m=model_;auto state=m.state();Mat separation=m.self_separation();\n     int active=int(contacts[0]!=0)+int(contacts[1]!=0),nf=12*active;\n-    int nv=m.nv(),nu=m.nu(),nx=nv+nf,nc=6+6*active+nu+nu+nu+20*active+int(separation.rows());\n+    int nv=m.nv(),nu=m.nu(),nx=nv+nf,nc=6+6*active+nu+nu+nu+20*active+int(separation.rows())+(barrier_gain>0.?nu:0);\n     int force_offset[2]={-1,-1},offset=0;\n     for(int side=0;side<2;++side)if(contacts[side]){force_offset[side]=offset;offset+=12;}\n     // Strict force regularization removes the nearly free corner-force null\n@@ -411,9 +413,19 @@\n\n     Mat motor(nu,nx);for(int i=0;i<nu;++i){int j=m.velocity_indices()[i];motor.row(i).head(nv)=M.row(j);motor.row(i).tail(nf)=-Jf.col(j).transpose();}\n     A.block(row,0,nu,nx)=motor;for(int i=0;i<nu;++i){lo[row+i]=actuator_limits_(i,0)-bias[m.velocity_indices()[i]];hi[row+i]=actuator_limits_(i,1)-bias[m.velocity_indices()[i]];}row+=nu;\n     Mat ranges=m.limits();Vec qp=m.joint_positions(),qv=m.joint_velocities();double horizon=.12;\n+    ranges.col(0).array()+=joint_reserve;ranges.col(1).array()-=joint_reserve;\n+    require((ranges.col(0).array()<ranges.col(1).array()).all(),\"WBC joint reserve exceeds range\");\n     A.block(row,0,nu,nv)=joint;lo.segment(row,nu)=2*(ranges.col(0)-qp-horizon*qv)/(horizon*horizon);\n     hi.segment(row,nu)=2*(ranges.col(1)-qp-horizon*qv)/(horizon*horizon);row+=nu;\n     A.block(row,0,nu,nv)=joint;lo.segment(row,nu)=(-Vec::Constant(nu,20)-qv)/horizon;hi.segment(row,nu)=(Vec::Constant(nu,20)-qv)/horizon;row+=nu;\n+    if(barrier_gain>0.){\n+        // A single future endpoint permits crossing a stop and returning\n+        // before that endpoint. Constrain the continuous model's relative\n+        // degree-two position barriers to start braking before the stop.\n+        A.block(row,0,nu,nv)=joint;\n+        lo.segment(row,nu)=-2.*barrier_gain*qv-barrier_gain*barrier_gain*(qp-ranges.col(0));\n+        hi.segment(row,nu)=-2.*barrier_gain*qv+barrier_gain*barrier_gain*(ranges.col(1)-qp);row+=nu;\n+    }\n     for(int side=0;side<2;++side)if(contacts[side]){\n         V3 normal=normals.row(side).transpose();require(normal.allFinite()&&normal.norm()>.5,\"contact normal\");normal.normalize();\n         V3 tangent=normal.unitOrthogonal(),other=normal.cross(tangent);",
+  "gait_ready_fix": "SETTLE transition returns ready=false; the next READY branch verifies full3D CoM and velocity before launch"
+}

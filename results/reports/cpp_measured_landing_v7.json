@@ -1,0 +1,30 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Measured own-CAD touchdown plane for native gait stance anchor",
+  "issue": {
+    "severity": "Major",
+    "reason": "After guarded descent, restoring visual target z instead of actual loaded support raised the landed sole by2\u20133mm and removed support in v68",
+    "patch": "Transform actual CAD sole points to foot frame, rotate to planned flat orientation, then select reference z preserving the measured lowest material height. XY remains measured, orientation remains planned."
+  },
+  "checks": {
+    "own_CAD_and_encoder_only_no_GT": true,
+    "visual_target_guides_approach_not_overrides_loaded_support": true,
+    "measured_contact_and_load_required_before_anchor": true,
+    "bounded_descent_and_height_guard_retained": true,
+    "no_actual_state_reset": true,
+    "Eigen_local_matrix_owning_no_lifetime_escape": true
+  },
+  "sha256": {
+    "src/gait.cpp": "8e4ade04a70e7bc1c1ecafe90b2de44262e4a79caad055c0c5843306b0d9b32e",
+    "tests/test_gait_feedback.cpp": "a06118aa871bc4fddd1f64f486dab9b4f7479cea48aea34f2f26e896293132bc",
+    "CMakeLists.txt": "1397d326e27e3817a89d3525f629500a061a542664463b53e1248072e61143cf"
+  },
+  "validation": {
+    "native_feedback": "PASS logs/test_gait_feedback_v69.log; flat and tilted first-touch plus next-step readiness, synthetic model-only",
+    "full_tests": "135 PASS logs/test_measured_landing_all_v69.log",
+    "sanitizer": "Native gait feedback PASS and10 Fusion/Terrain tests PASS logs/test_sanitize_landing_v69.log; prior72 full native tests PASS for unchanged control.cpp/centroidal.cpp",
+    "privilege": "PASS raw21 retained/unreviewed0",
+    "physical": "Pending v69"
+  }
+}

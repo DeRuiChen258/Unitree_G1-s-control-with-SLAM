@@ -1,0 +1,10 @@
+{
+  "scope": "Evaluator defect correction; original v3 report preserved. Physical tolerances, stair intervals, minimum support time and run data are unchanged.",
+  "cause": "v3 final descent used the height of a central virtual foot point. During toe/heel rolling it can be elevated while the real sole has loaded contact, or be low in flight without load.",
+  "corrected_evidence": "Actual allowed foot-to-original-floor contacts, force norm >5N, same x interval and 25mm contact height tolerance; >=25ms of support.",
+  "old_report": "results/runs/hiking_seed702_directional_brake_v16/stairs_evaluation.json",
+  "new_report": "results/runs/hiking_seed702_directional_brake_v16/stairs_evaluation_v4.json",
+  "old_final_descent_duration_s": 0.0010000000000000009,
+  "new_final_descent_duration_s": 0.8200000000000007,
+  "regression_tests": "tests/test_stairs_evaluation.py: loaded rolling support accepted; airborne, forbidden, non-foot, wrong location/height rejected"
+}

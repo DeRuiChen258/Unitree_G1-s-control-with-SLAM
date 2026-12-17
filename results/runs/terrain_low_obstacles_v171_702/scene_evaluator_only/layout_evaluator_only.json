@@ -1,0 +1,83 @@
+{
+  "task": "task04",
+  "seed": 702,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/terrain_low_obstacles_v171_702/scene_evaluator_only/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "terrain_low_0",
+      "center": [
+        0.7840132577786003,
+        0.0,
+        0.03247864703710327
+      ],
+      "size": [
+        0.13151184856936987,
+        1.3574403675608937,
+        0.06295729407420654
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_low_1",
+      "center": [
+        1.3891234426420396,
+        0.0,
+        0.0307499899914388
+      ],
+      "size": [
+        0.09814608860823623,
+        1.3574403675608937,
+        0.0594999799828776
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "terrain_low_2",
+      "center": [
+        2.099107918680127,
+        0.0,
+        0.03947771961709867
+      ],
+      "size": [
+        0.0992568228166368,
+        1.3574403675608937,
+        0.07695543923419734
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        3.5029575730392035,
+        -0.12314591787107473,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": "low_obstacles",
+  "target_initial_position": null,
+  "goal_marker_position": [
+    3.5029575730392035,
+    -0.12314591787107473,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

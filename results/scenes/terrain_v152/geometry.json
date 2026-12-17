@@ -1,0 +1,425 @@
+{
+  "scope": "USD geometry validation only. Actor has no layout access. No locomotion claim.",
+  "records": [
+    {
+      "profile": "uneven",
+      "seed": 601,
+      "obstacles": 5,
+      "goal": [
+        3.3806976091238097,
+        -0.014780637231648353,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/uneven_601/mission_flattened.usda",
+      "sha256": "81dd27e048ff7f24f1c96b9e9974b5361b2164d727142f7f107558f953b72f25"
+    },
+    {
+      "profile": "uneven",
+      "seed": 602,
+      "obstacles": 5,
+      "goal": [
+        3.2434459395163215,
+        -0.05595545967235957,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/uneven_602/mission_flattened.usda",
+      "sha256": "4d82d5065556a3d3fab47c3723e6feafdc8c72a58946986ce81bb45a7548d2e1"
+    },
+    {
+      "profile": "uneven",
+      "seed": 603,
+      "obstacles": 5,
+      "goal": [
+        3.1343650926334696,
+        -0.0550916727040429,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/uneven_603/mission_flattened.usda",
+      "sha256": "707369f908414242ab7f9dc5a417215302cbdf6c44c55ffa0ea1e1a8b361661f"
+    },
+    {
+      "profile": "uneven",
+      "seed": 604,
+      "obstacles": 5,
+      "goal": [
+        3.27976863002672,
+        -0.13489469799590093,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/uneven_604/mission_flattened.usda",
+      "sha256": "b06376b35ccfe3a6d301825a09f7443947bff30bbc595d77902e49e9fc445f43"
+    },
+    {
+      "profile": "uneven",
+      "seed": 605,
+      "obstacles": 5,
+      "goal": [
+        3.11982150693786,
+        -0.07834181909168021,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/uneven_605/mission_flattened.usda",
+      "sha256": "29872ff24c9c02c08045e6d330f29a1426bfeb4daf53a50f9f52fa133687efab"
+    },
+    {
+      "profile": "slope",
+      "seed": 601,
+      "obstacles": 2,
+      "goal": [
+        4.027931435699585,
+        0.03030456726359443,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/slope_601/mission_flattened.usda",
+      "sha256": "5e850ac5298358b8baead31d530af79571bfc18f9424e3dbcb482b9ada75a937"
+    },
+    {
+      "profile": "slope",
+      "seed": 602,
+      "obstacles": 2,
+      "goal": [
+        3.77052798604849,
+        0.05056147581988668,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/slope_602/mission_flattened.usda",
+      "sha256": "aff427f57acb4fbc4308ebf3391a6b02f8c76db5889feeaa0461bf7c1ad1bb71"
+    },
+    {
+      "profile": "slope",
+      "seed": 603,
+      "obstacles": 2,
+      "goal": [
+        3.656072620116689,
+        0.13344204016693775,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/slope_603/mission_flattened.usda",
+      "sha256": "58a9b0a9dd37128438795cdd21d1448ee89be05cc315e7dc7a4bb0e6bc1357db"
+    },
+    {
+      "profile": "slope",
+      "seed": 604,
+      "obstacles": 2,
+      "goal": [
+        3.5584210557774143,
+        -0.058191993625201846,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/slope_604/mission_flattened.usda",
+      "sha256": "3b22cdd0805597207795466317b9ffe1b9eb9b4601edb105b6d2fbd06b398208"
+    },
+    {
+      "profile": "slope",
+      "seed": 605,
+      "obstacles": 2,
+      "goal": [
+        3.726985989294301,
+        -0.06400749716498577,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/slope_605/mission_flattened.usda",
+      "sha256": "79a384551f19971cfe3e58c6abd03293e71b73bc2b3f7bb354cc526e15d46ea6"
+    },
+    {
+      "profile": "rubble",
+      "seed": 601,
+      "obstacles": 25,
+      "goal": [
+        3.1738193559562515,
+        -0.056118957884226106,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/rubble_601/mission_flattened.usda",
+      "sha256": "5c08dc11bc929ee7e500f461ddc20b1244e0195deadd8e9fa6f2de7e3e46c4b8"
+    },
+    {
+      "profile": "rubble",
+      "seed": 602,
+      "obstacles": 25,
+      "goal": [
+        3.0907099348677938,
+        -0.04504213400927795,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/rubble_602/mission_flattened.usda",
+      "sha256": "0aba0ebcbae71d648d2dfbb0392fb8e3ac8c50301b51182b222b40d8fc428ded"
+    },
+    {
+      "profile": "rubble",
+      "seed": 603,
+      "obstacles": 25,
+      "goal": [
+        3.0797334555785825,
+        0.0529416897787392,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/rubble_603/mission_flattened.usda",
+      "sha256": "f0b41e4d07808b4758390a7936ca5796ecfd2994e5717220ecc425889fc6cac4"
+    },
+    {
+      "profile": "rubble",
+      "seed": 604,
+      "obstacles": 25,
+      "goal": [
+        3.084801828809902,
+        -0.1161147078037455,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/rubble_604/mission_flattened.usda",
+      "sha256": "91f28b0857b6bef6b46315b1b077642934fc93764f024181c665fcfe47e7ad56"
+    },
+    {
+      "profile": "rubble",
+      "seed": 605,
+      "obstacles": 25,
+      "goal": [
+        3.066536901072471,
+        -0.025952869277208898,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/rubble_605/mission_flattened.usda",
+      "sha256": "87887d81c0f4c750dcd970a197edd011268bff106214005f50fa1750008087fa"
+    },
+    {
+      "profile": "random_steps",
+      "seed": 601,
+      "obstacles": 6,
+      "goal": [
+        4.188037529695033,
+        0.11534722117338694,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/random_steps_601/mission_flattened.usda",
+      "sha256": "ef69edd2a32b47874e81e6d01ebc3100b50c31d4ad6e493d9e20b60eeb26ef4f"
+    },
+    {
+      "profile": "random_steps",
+      "seed": 602,
+      "obstacles": 6,
+      "goal": [
+        3.9645386274173045,
+        0.03033095096856525,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/random_steps_602/mission_flattened.usda",
+      "sha256": "72602e4b56000db3948c9e5c769a533fdd2e88638da26f95d4eb7d688e9a7d5e"
+    },
+    {
+      "profile": "random_steps",
+      "seed": 603,
+      "obstacles": 6,
+      "goal": [
+        3.8795184613220917,
+        -0.06939524475596617,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/random_steps_603/mission_flattened.usda",
+      "sha256": "8d1e607fb21986f26fbb3eee8e8cae543be20cda15534d5744b0202e44d4f648"
+    },
+    {
+      "profile": "random_steps",
+      "seed": 604,
+      "obstacles": 6,
+      "goal": [
+        3.936319872737131,
+        0.07407361996378664,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/random_steps_604/mission_flattened.usda",
+      "sha256": "0a79117331008c45ad03e26d3451abeb3207cc1c696546c601d1912f8524d306"
+    },
+    {
+      "profile": "random_steps",
+      "seed": 605,
+      "obstacles": 6,
+      "goal": [
+        3.7768075084539565,
+        -0.058911435947832144,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/random_steps_605/mission_flattened.usda",
+      "sha256": "f6163762ad5288ad99e7c204347a09c757a4961657a9505859f2f2e61f03f6bd"
+    },
+    {
+      "profile": "narrow",
+      "seed": 601,
+      "obstacles": 2,
+      "goal": [
+        3.8070903042343462,
+        0.03030456726359443,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/narrow_601/mission_flattened.usda",
+      "sha256": "ec0c7fe1456fc6369739eccbc8597305afd5901d469350ff70b12eb6b984930c"
+    },
+    {
+      "profile": "narrow",
+      "seed": 602,
+      "obstacles": 2,
+      "goal": [
+        3.5247877076457317,
+        0.05056147581988668,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/narrow_602/mission_flattened.usda",
+      "sha256": "7ff8b44bd55f3980d4fa32f401414aa70833e25f8c2cbf7f2e22ebee74c96426"
+    },
+    {
+      "profile": "narrow",
+      "seed": 603,
+      "obstacles": 2,
+      "goal": [
+        3.3955496436221324,
+        0.13344204016693775,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/narrow_603/mission_flattened.usda",
+      "sha256": "061c66ca474c50b0f6aec0196b912b061f62c957ad00b4f9e5e0a88374afe383"
+    },
+    {
+      "profile": "narrow",
+      "seed": 604,
+      "obstacles": 2,
+      "goal": [
+        3.283223802487059,
+        -0.058191993625201846,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/narrow_604/mission_flattened.usda",
+      "sha256": "340c6deae834eade3a201db439ec4ebe58d86b6574144550e6f798ef1c3af425"
+    },
+    {
+      "profile": "narrow",
+      "seed": 605,
+      "obstacles": 2,
+      "goal": [
+        3.478478716183134,
+        -0.06400749716498577,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/narrow_605/mission_flattened.usda",
+      "sha256": "fb672691787e803cabdea7f0c95b50081032d75782a75fc79e8cde1b47aeeaf8"
+    },
+    {
+      "profile": "low_obstacles",
+      "seed": 601,
+      "obstacles": 3,
+      "goal": [
+        3.732589726610379,
+        0.11534722117338694,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/low_obstacles_601/mission_flattened.usda",
+      "sha256": "f1776291217aaa7429e3bbb271500101674a07e6bd2a0031f583e5a693c2aad1"
+    },
+    {
+      "profile": "low_obstacles",
+      "seed": 602,
+      "obstacles": 3,
+      "goal": [
+        3.7033936670858587,
+        0.03033095096856525,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/low_obstacles_602/mission_flattened.usda",
+      "sha256": "cf2aff763d8ea559f6b03afa673fb7f028c0174e0d01ce5a6228d4c24a3e7547"
+    },
+    {
+      "profile": "low_obstacles",
+      "seed": 603,
+      "obstacles": 3,
+      "goal": [
+        3.5926596137037823,
+        -0.06939524475596617,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/low_obstacles_603/mission_flattened.usda",
+      "sha256": "993ba73caf94a4b6ac5ec1f6368971861a102ab40c027872e654fe10e3886ea8"
+    },
+    {
+      "profile": "low_obstacles",
+      "seed": 604,
+      "obstacles": 3,
+      "goal": [
+        3.6780025693432483,
+        0.07407361996378664,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/low_obstacles_604/mission_flattened.usda",
+      "sha256": "bcb9ffdc81ebb1f934a8f622ef8fdb6204648722eec185afd90d4e67eb2e0ef2"
+    },
+    {
+      "profile": "low_obstacles",
+      "seed": 605,
+      "obstacles": 3,
+      "goal": [
+        3.4875437860377727,
+        -0.058911435947832144,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/low_obstacles_605/mission_flattened.usda",
+      "sha256": "a877903ce8934dea5e590f8553d07796416b7dbfcf2d504af685e4cfcfa6fe72"
+    },
+    {
+      "profile": "spaced_pillars",
+      "seed": 601,
+      "obstacles": 3,
+      "goal": [
+        5.797180797105262,
+        0.026110442828785108,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/spaced_pillars_601/mission_flattened.usda",
+      "sha256": "ed180640a86f34db139993877245535aef68088d33da5c4e33f80972fd6e4e09"
+    },
+    {
+      "profile": "spaced_pillars",
+      "seed": 602,
+      "obstacles": 3,
+      "goal": [
+        5.815302775080116,
+        0.03813312224676979,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/spaced_pillars_602/mission_flattened.usda",
+      "sha256": "1ce16c0bc4318888faf35727a6b8df8f6421c68d380d87077ac5a66670f507da"
+    },
+    {
+      "profile": "spaced_pillars",
+      "seed": 603,
+      "obstacles": 3,
+      "goal": [
+        5.922039661331628,
+        -0.12673236855764677,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/spaced_pillars_603/mission_flattened.usda",
+      "sha256": "e27ec60665d51512f5864c132744ccaf795b69d9b802a1538289a9d34d36fa43"
+    },
+    {
+      "profile": "spaced_pillars",
+      "seed": 604,
+      "obstacles": 3,
+      "goal": [
+        6.146912586808429,
+        0.09091044272287441,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/spaced_pillars_604/mission_flattened.usda",
+      "sha256": "d9a12a09988a58c4be6e168ddd4612f77e46d4abc0d70e473b41651f79e4d8fc"
+    },
+    {
+      "profile": "spaced_pillars",
+      "seed": 605,
+      "obstacles": 3,
+      "goal": [
+        5.92484967117317,
+        0.017861427156067117,
+        0.8
+      ],
+      "file": "results/scenes/terrain_v152/spaced_pillars_605/mission_flattened.usda",
+      "sha256": "2a653f75d043bba09fd368a724a2393b57b8af18a153a13fb8268e0c57a20bb6"
+    }
+  ]
+}

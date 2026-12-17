@@ -1,0 +1,27 @@
+{
+  "scope": "RGB-D edge plus synchronized own-CAD sole and recorded encoder/contact; no simulator state or evaluator truth used.",
+  "source_run": "results/runs/descent_progressive_v128",
+  "source_event_index": 21,
+  "descending_ordinal": 9,
+  "side": 1,
+  "timestamp_s": 33.59999999999874,
+  "foot_up_dot": 0.9904473165666828,
+  "own_foot_load_N": 151.99499312899715,
+  "camera_tread_interval_case_x_m": [
+    6.556716419501105,
+    6.853790946277894
+  ],
+  "same_tread_length_m": 0.2970745267767896,
+  "measured_edge_bracket_m": 0.012101617667557438,
+  "camera_id": 1,
+  "forward_centre_minus_foot_m": 0.021771526056904023,
+  "lateral_residual": "UNAVAILABLE: no qualified lateral section in the same frame",
+  "qualification": "Passed the existing observer gates (foot-up >= 0.99, load >= 20 N, same-tread depth edge and width). One sample only; geometry was in a marginally tilted but still qualified landing window.",
+  "decision": "Do not change ordinal-9 forward trim from this single near-threshold point: previous positive X probes from the v106 pass lost flat contact. Keep as sensor evidence and test the return-plane target separately.",
+  "sha256": {
+    "planning.json": "9532fa22991a17b6cf124b18c5744b885c875c4df158d8fc2d6181c843e19647",
+    "control.json": "f7e6a55f73ba2130b1d453aabc4f398087e6bb72fe2cb7efc224e91220ecc372",
+    "vision/trace.json": "5e50a091292b52e953543c5f578ad893c6c5c024eb19507b574b3515fe691bc7",
+    "head_depth.bin": "bb9f462cd693b5e10fb0bbc42117ecebb3ecf75afc52a182a4f146da1e1b3b27"
+  }
+}

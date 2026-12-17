@@ -1,0 +1,324 @@
+{
+  "scope": "Static online-source candidate scan with hash-pinned review of private own-model FK/IK buffers; diagnostic scripts/tests excluded",
+  "status": "PASS",
+  "findings": [],
+  "raw_symbol_scan_status": "FAIL",
+  "raw_symbol_findings": [
+    {
+      "file": "python/visual_runtime/original_case_executor.py",
+      "line": 100,
+      "symbol": "qpos"
+    },
+    {
+      "file": "python/visual_runtime/original_case_executor.py",
+      "line": 100,
+      "symbol": "qpos"
+    },
+    {
+      "file": "python/visual_runtime/original_case_executor.py",
+      "line": 101,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 96,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 97,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 98,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 109,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 182,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 19,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 33,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 45,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 55,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 60,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 66,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 70,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 102,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 113,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 116,
+      "symbol": "xpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 127,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 138,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 140,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 141,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 142,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 145,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 150,
+      "symbol": "qpos"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 152,
+      "symbol": "qpos"
+    }
+  ],
+  "reviewed_private_model_access": [
+    {
+      "file": "python/visual_runtime/original_case_executor.py",
+      "line": 100,
+      "symbol": "qpos",
+      "reason": "Writes estimated base pose/encoder joints into a privately constructed own-robot MuJoCo FK/inverse-dynamics workspace. The constructor accepts only names/limits/dt and loads the pinned own CAD XML; no simulator/scene handle or world-course query is available. Original apply writes only this private numerical ctrl sink; outer command gate owns physical actuation.",
+      "reviewed_source_sha256": "5d14c9d1af6ff6d3e814e0a861c088eba7c910619501ea0b97229451705c6050"
+    },
+    {
+      "file": "python/visual_runtime/original_case_executor.py",
+      "line": 100,
+      "symbol": "qpos",
+      "reason": "Writes estimated base pose/encoder joints into a privately constructed own-robot MuJoCo FK/inverse-dynamics workspace. The constructor accepts only names/limits/dt and loads the pinned own CAD XML; no simulator/scene handle or world-course query is available. Original apply writes only this private numerical ctrl sink; outer command gate owns physical actuation.",
+      "reviewed_source_sha256": "5d14c9d1af6ff6d3e814e0a861c088eba7c910619501ea0b97229451705c6050"
+    },
+    {
+      "file": "python/visual_runtime/original_case_executor.py",
+      "line": 101,
+      "symbol": "qpos",
+      "reason": "Writes estimated base pose/encoder joints into a privately constructed own-robot MuJoCo FK/inverse-dynamics workspace. The constructor accepts only names/limits/dt and loads the pinned own CAD XML; no simulator/scene handle or world-course query is available. Original apply writes only this private numerical ctrl sink; outer command gate owns physical actuation.",
+      "reviewed_source_sha256": "5d14c9d1af6ff6d3e814e0a861c088eba7c910619501ea0b97229451705c6050"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 96,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles.",
+      "reviewed_source_sha256": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 97,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles.",
+      "reviewed_source_sha256": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 98,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles.",
+      "reviewed_source_sha256": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 109,
+      "symbol": "xpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles.",
+      "reviewed_source_sha256": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4"
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 182,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles.",
+      "reviewed_source_sha256": "28a9f93152a8a6967dafce149427a935fc9d4bf703aea722ecc6a30e5e1e28c4"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 19,
+      "symbol": "xpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 33,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 45,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 55,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 60,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 66,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 70,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 102,
+      "symbol": "xpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 113,
+      "symbol": "xpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 116,
+      "symbol": "xpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 127,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 138,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 140,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 141,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 142,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 145,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 150,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 152,
+      "symbol": "qpos",
+      "reason": "Private own-robot mjData allocated by RigidModel, filled only from estimated pose/encoders, without scene/robot simulator handles. This d pointer is a unique_ptr-owned mj_makeData/mj_copyData IK work copy; trial seed/line-search qpos writes cannot reach the physical simulator or even mutate the source FK model. Read xmat/xpos are generated by mj_kinematics on that same private copy.",
+      "reviewed_source_sha256": "771e1afc92a2ebd143157098b4f404dc5e8fbc2b9ed6957f04bae3690b275956"
+    }
+  ],
+  "review_file": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/configs/private_model_access_review.json",
+  "limitation": "A qualified static review, not proof of runtime isolation or mission success. Observation injection, runtime provenance and causal episode audits remain separate requirements."
+}

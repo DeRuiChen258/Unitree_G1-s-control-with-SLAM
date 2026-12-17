@@ -1,0 +1,15 @@
+{
+  "scope": "Read-only binding of existing owned ModelState.sole_points value snapshot",
+  "file": "bindings/control_module.cpp",
+  "sha256": "3f245d6f894a21e8b75f24baf82e6e28dea7b42a94ab501015b7ad371f7cf440",
+  "review": [
+    "Existing ModelState owns std::vector<Mat> values generated from the own robot CAD and encoder-derived FK",
+    "No additional MuJoCo model/data handle, scene query, raw state access or actuator authority is exposed",
+    "Snapshot is returned by value by RigidModel::state; pybind readonly access retains snapshot lifetime, not a reference into simulation memory",
+    "Python helper selects/copies bottom vertices and transforms into foot-local coordinates without mutating the snapshot",
+    "Existing RigidModel.sole_candidates already exposes equivalent own-CAD geometry; this field allows the source reference adapter to remain handle-free"
+  ],
+  "unresolved_findings": [],
+  "validation": "Normal and ASan builds exit0; full180 Python tests PASS and source9 ASan/UBSan PASS; privilege PASS",
+  "current_status": "REVERTED: experimental rear-pivot gate and sole snapshot binding removed after v9 did not improve actual motion; original source pivot retained."
+}

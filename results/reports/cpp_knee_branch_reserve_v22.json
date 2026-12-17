@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "scope": "Optional conservative knee-position reserve to prevent the negative straight-leg local branch before swing",
+  "evidence": "swing_tracking_diagnosis_v1.json exactly reproduces v85 WBC baseline to8.615e-14Nm. Negative near-straight knee at-.04736rad stays at lower barrier acceleration. A positive IK witness needs knee.9126rad.",
+  "rejected_experiment": "swing_orientation_sensitivity_v2.json: increasing angular weight reduces angular error but worsens linear task and does not release knee branch. Removed that optional interface; original angular weight1.5 restored. Experimental binary/source/driver independently frozen, not used as physical success.",
+  "change": "Optional knee_position_reserve default0 tightens only the internal lower knee range to max(physicalLower+jointReserve,physicalLower+kneeReserve). Existing position preview and second-order barrier enforce it. Cautious observation and terrain use.25rad from physical lower stop (G1 about.162733rad absolute), applied beforeSHIFT/lift so the robot need not dip an airborne foot to cross a straight knee. Other joints retain.04reserve, all physical hard ranges unchanged. Swing IK candidates must meet the same knee floor.",
+  "review": [
+    "No changes to physical model/stops/evaluator criteria or torque/friction/contact/dynamics/self constraints. This is a stricter planned posture branch; zero default preserves prior numerical path.",
+    "Finite knee reserve restricted0\u2013.5; lower<upper checked with all original internal joint ranges. Both knees selected by own-model joint names.",
+    "Original COM30/moment0, actual-contactMPCpreload and WBC force coefficient10 retained. Pure shared swing orientation helper retains1.2rad/s, actual-clearance and contact FSM gates unchanged.",
+    "All23 private model raw line hashes unchanged sincev11; source hash qualificationv12 updated, raw findings retained. No scene/GT/physical state writer.",
+    "Single-state air-only reserve sensitivity is numerical evidence of feasible corrective acceleration, not physical success. Applying the reserve before release is a design choice requiring real closed-loop validation."
+  ],
+  "validation": {
+    "related": "23 PASS logs/test_knee_branch_reserve_v86.log",
+    "full": "154 PASS logs/test_knee_branch_reserve_all_v86.log",
+    "sanitizer": "94 PASS logs/test_sanitize_knee_branch_reserve_v86.log",
+    "default_compatibility": "24MPC/bothWBC solves max1.9394e-15 native_material_wrench_default_compatibility_v13.json",
+    "privilege": "qualifiedPASS/raw23 retained/unreviewed0 privilege_knee_branch_reserve_v22.json",
+    "physical": "Pending v86"
+  },
+  "sha256": {
+    "src/control.cpp": "16f4548db9874aea2301bc1a5471c47030dfcfc75dac63071189151fd4ace5c3",
+    "include/visual/control.hpp": "e22057b0d1c6573390b81b1052f8e5c804ac7bd6fcd8d80a38897560a3c0b253",
+    "bindings/control_module.cpp": "8017e979ceee35ee944fdc2bd3f2e1b67aa78083b1694a0fea7c57f7678cb86f",
+    "python/visual_runtime/fusion.py": "a64005687860d48a28b3abef540147829ba1bc7ba970e35c115ef7ab42ffd29f",
+    "python/visual_runtime/swing_orientation.py": "9be89da9763d1b8a692f533f54576b763ee255e4700fe65341d2cb0296b1689c",
+    "python/visual_runtime/terrain_task.py": "51a66e403a2061d4d698ea60fac648f2b77905d04eace49417b0572385ec4768",
+    "tests/test_material_kinematics.py": "099bf3aa8045584d5eda6345584bdf296e76533f8faa23b050f9e9150009ed4b",
+    "tests/test_swing_orientation.py": "b3e071b48ff03c3899183574be0a2e1558812d59fc207bdd7d0c49b4043c116a"
+  }
+}

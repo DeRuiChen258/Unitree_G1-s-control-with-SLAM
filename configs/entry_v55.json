@@ -1,0 +1,152 @@
+{
+  "scope": "Measure the entrance pair from recorded RGB-D edges and own sole kinematics.\n\nNo scene or physics inputs. Each run receives one vote per entrance tread.\n",
+  "method": "TERRAIN_TRANSITION_CAMERA_ENCODER_REQUIRED_REFERENCE",
+  "direction": "ORIGINAL_SOURCE_DESCENT_ONLY",
+  "entry_only": true,
+  "forward_offset_m": 0.0,
+  "vertical_offset_m": 0.0,
+  "terrain_transition_offsets_m": {
+    "CREST_DESCENT": 0.04583638393762235,
+    "CONTINUED_DESCENT": 0.10556676212311111
+  },
+  "lateral_reference_offsets_by_side_m": [
+    0.03148686575052871,
+    -0.012876162552749752
+  ],
+  "sources": [
+    {
+      "run": "same_foot_lane_source_course_seed702_v50",
+      "records": [
+        {
+          "event": 13,
+          "side": 1,
+          "prior_m": [
+            0.04731839385941572,
+            -0.022583650306421628
+          ],
+          "residual_m": [
+            0.001470247273034353,
+            0.012144437037825973
+          ],
+          "samples": [
+            [
+              20.800000000000146,
+              0.0034618521815765746,
+              0.00999901394055476
+            ],
+            [
+              20.88000000000013,
+              -0.0005213576355078686,
+              0.014289860135097185
+            ]
+          ],
+          "required_m": [
+            0.04878864113245007,
+            -0.010439213268595655
+          ]
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "prior_m": [
+            0.09903325659429485,
+            0.019489155286088036
+          ],
+          "residual_m": [
+            0.006273711268113491,
+            0.0024441297143969754
+          ],
+          "samples": [
+            [
+              22.399999999999828,
+              0.006636721488248121,
+              0.0036385494388745804
+            ],
+            [
+              22.479999999999812,
+              0.005910701047978861,
+              0.0012497099899193703
+            ]
+          ],
+          "required_m": [
+            0.10530696786240834,
+            0.02193328500048501
+          ]
+        }
+      ],
+      "sha256": {
+        "planning.json": "92ea6b3882f15c128ae320c6b855b0584d405dd63372f897351e701d40aee9db",
+        "control.json": "5503bb15f3e81c0bb4134be0aab4bf47f87c432db26efdd58300fa38812c14ac",
+        "vision/trace.json": "82bf9c870996a90ff19ad7cdbdbbb0ecb8588f67fb828d57243a6cacbc3b256a",
+        "source_case_profile.json": "16150ec1ced22bb03e0080262893e08d8bd7f636c235aa747a3120bc521da408"
+      }
+    },
+    {
+      "run": "same_foot_repeat_source_course_seed702_v53",
+      "records": [
+        {
+          "event": 13,
+          "side": 1,
+          "prior_m": [
+            0.04731839385941572,
+            -0.022583650306421628
+          ],
+          "residual_m": [
+            -0.004434267116621093,
+            0.007270538469517779
+          ],
+          "samples": [
+            [
+              20.800000000000146,
+              -0.0047906236479784425,
+              0.008053535511120702
+            ],
+            [
+              20.88000000000013,
+              -0.004077910585263744,
+              0.006487541427914856
+            ]
+          ],
+          "required_m": [
+            0.042884126742794626,
+            -0.015313111836903849
+          ]
+        },
+        {
+          "event": 14,
+          "side": 0,
+          "prior_m": [
+            0.09903325659429485,
+            0.019489155286088036
+          ],
+          "residual_m": [
+            0.006793299789519036,
+            0.021551291214484375
+          ],
+          "samples": [
+            [
+              22.399999999999828,
+              0.007260408663236184,
+              0.022762403033190312
+            ],
+            [
+              22.479999999999812,
+              0.006326190915801888,
+              0.020340179395778438
+            ]
+          ],
+          "required_m": [
+            0.10582655638381389,
+            0.04104044650057241
+          ]
+        }
+      ],
+      "sha256": {
+        "planning.json": "c5fc31f9dba97c0019f990c919c77c605d22825c39e213f3909012739dbe818a",
+        "control.json": "1c96ad4ba098b2f3fced986a9ef2a9c55726d87d81d560a229c8116a50fba9be",
+        "vision/trace.json": "5a9c3550bc5c6f7bba4959c14c27a6b66f3808438b88dea305b41bf49594033f",
+        "source_case_profile.json": "16150ec1ced22bb03e0080262893e08d8bd7f636c235aa747a3120bc521da408"
+      }
+    }
+  ]
+}

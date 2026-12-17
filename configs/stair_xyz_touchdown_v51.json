@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "scope": "Numeric reference-bias calibration from synchronized camera/encoder landings, grouped by already observed crest-to-descent versus continued descent. Equal weight per landing event; no course/world position table, evaluator truth or controller change.",
+  "source_run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/calibrated_common_landing_source_course_seed702_v41",
+  "method": "TERRAIN_TRANSITION_CAMERA_ENCODER_REQUIRED_REFERENCE",
+  "direction": "ORIGINAL_SOURCE_DESCENT_ONLY",
+  "forward_offset_m": 0.07317582522685528,
+  "terrain_transition_offsets_m": {
+    "CREST_DESCENT": 0.04731839385941572,
+    "CONTINUED_DESCENT": 0.09903325659429485
+  },
+  "lateral_offset_m": 0.0,
+  "vertical_offset_m": -0.021624838355732513,
+  "records": [
+    {
+      "source_event_index": 13,
+      "side": 1,
+      "offset_context": "CREST_DESCENT",
+      "samples": [
+        {
+          "timestamp_s": 20.800000000000146,
+          "applied_reference_offset_m": 0.055478105214640694,
+          "visual_centre_minus_sole_m": -0.006937237163567644,
+          "required_reference_offset_m": 0.04854086805107305
+        },
+        {
+          "timestamp_s": 20.88000000000013,
+          "applied_reference_offset_m": 0.055478105214640694,
+          "visual_centre_minus_sole_m": -0.009382185546882305,
+          "required_reference_offset_m": 0.04609591966775839
+        }
+      ],
+      "offset_m": 0.04731839385941572
+    },
+    {
+      "source_event_index": 14,
+      "side": 0,
+      "offset_context": "CONTINUED_DESCENT",
+      "samples": [
+        {
+          "timestamp_s": 22.479999999999812,
+          "applied_reference_offset_m": 0.0431400335780594,
+          "visual_centre_minus_sole_m": 0.04546962011933875,
+          "required_reference_offset_m": 0.08860965369739815
+        }
+      ],
+      "offset_m": 0.08860965369739815
+    },
+    {
+      "source_event_index": 15,
+      "side": 1,
+      "offset_context": "CONTINUED_DESCENT",
+      "samples": [
+        {
+          "timestamp_s": 23.99999999999951,
+          "applied_reference_offset_m": 0.0940104881704118,
+          "visual_centre_minus_sole_m": 0.015437594863486837,
+          "required_reference_offset_m": 0.10944808303389864
+        },
+        {
+          "timestamp_s": 24.079999999999494,
+          "applied_reference_offset_m": 0.0940104881704118,
+          "visual_centre_minus_sole_m": 0.015455147778072664,
+          "required_reference_offset_m": 0.10946563594848446
+        }
+      ],
+      "offset_m": 0.10945685949119155
+    }
+  ],
+  "source_record_sha256": {
+    "control.json": "5ccb4d42c05c920d3a82f7effe1ee9782658dc4318b6c1af54ae5398b691a664",
+    "planning.json": "22a0834799dcc3720da41c2b5d259da6d3c8c99b8a8096eac0752a31ca482071",
+    "vision/trace.json": "a17a50e64ad0c6173482b4c6360acc187ff7d400cae4cef6bbad0a4e67960d16",
+    "source_case_profile.json": "27fdf775a299aa31ea65f65bcb14d8f0338b28a6ecdf27854b9bdcc74fcd528b"
+  },
+  "paired_camera_encoder_frames": 314,
+  "unpaired_frames": 0,
+  "runtime_geometric_support_required": true,
+  "controller_functions_and_parameters_changed": false,
+  "user_authorization": "\u6839\u636e\u7ed3\u679c\u76f4\u63a5\u4fee\u6b63\u843d\u6b63\u843d\u811a\u504f\u79fb\u91cf\uff1b\u91c7\u7528\u504f\u79fb\u89c6\u89c9\u7b97\u6cd5\u52a8\u6001\u8865\u507f\u4f4d\u7f6e",
+  "motion_acceptance": false,
+  "lateral_reference_offsets_by_side_m": [
+    0.019489155286088036,
+    -0.022583650306421628
+  ],
+  "lateral_position_calibration": {
+    "scope": "Lateral bias from recorded paired camera sides and same-frame own CAD.\n\nThe independent physical evaluator and course layout are never read.\n",
+    "source_run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/lateral_midline_landing_source_course_seed702_v45",
+    "method": "PER_EVENT_THEN_PER_FOOT_MEDIAN_CAMERA_SIDE_MIDLINE_MINUS_OWN_SOLE_PLUS_APPLIED_REFERENCE",
+    "records": [
+      {
+        "source_event_index": 13,
+        "side": 1,
+        "required_reference_bias_m": -0.014165188226769196,
+        "samples": [
+          {
+            "timestamp_s": 20.800000000000146,
+            "foot_case_y_m": -0.08674408386153,
+            "measured_midline_case_y_m": -0.016315306282441377,
+            "original_signed_lane_m": -0.085,
+            "desired_minus_foot_m": -0.014571222420911384,
+            "uncertainty_m": 0.009165489320018129,
+            "applied_reference_bias_m": 0.0,
+            "required_reference_bias_m": -0.014571222420911384
+          },
+          {
+            "timestamp_s": 20.88000000000013,
+            "foot_case_y_m": -0.08783369576508125,
+            "measured_midline_case_y_m": -0.016592849797708253,
+            "original_signed_lane_m": -0.085,
+            "desired_minus_foot_m": -0.013759154032627008,
+            "uncertainty_m": 0.00939467985464142,
+            "applied_reference_bias_m": 0.0,
+            "required_reference_bias_m": -0.013759154032627008
+          }
+        ]
+      },
+      {
+        "source_event_index": 14,
+        "side": 0,
+        "required_reference_bias_m": 0.019489155286088036,
+        "samples": [
+          {
+            "timestamp_s": 22.479999999999812,
+            "foot_case_y_m": 0.06568167760572899,
+            "measured_midline_case_y_m": 0.00017083289181701877,
+            "original_signed_lane_m": 0.085,
+            "desired_minus_foot_m": 0.019489155286088036,
+            "uncertainty_m": 0.008771157182920321,
+            "applied_reference_bias_m": 0.0,
+            "required_reference_bias_m": 0.019489155286088036
+          }
+        ]
+      },
+      {
+        "source_event_index": 15,
+        "side": 1,
+        "required_reference_bias_m": -0.03100211238607406,
+        "samples": [
+          {
+            "timestamp_s": 23.99999999999951,
+            "foot_case_y_m": -0.07926990492973772,
+            "measured_midline_case_y_m": -0.026949146115688827,
+            "original_signed_lane_m": -0.085,
+            "desired_minus_foot_m": -0.03267924118595111,
+            "uncertainty_m": 0.009127096690557402,
+            "applied_reference_bias_m": 0.0,
+            "required_reference_bias_m": -0.03267924118595111
+          },
+          {
+            "timestamp_s": 24.079999999999494,
+            "foot_case_y_m": -0.08233124878741448,
+            "measured_midline_case_y_m": -0.026656232373611477,
+            "original_signed_lane_m": -0.085,
+            "desired_minus_foot_m": -0.029324983586197007,
+            "uncertainty_m": 0.008845863406021563,
+            "applied_reference_bias_m": 0.0,
+            "required_reference_bias_m": -0.029324983586197007
+          }
+        ]
+      }
+    ],
+    "source_record_sha256": {
+      "control.json": "5a9e753a92aadd2909c12eaa9a14312b7548a3a811c09c5fa0ef481c9bfe46ee",
+      "planning.json": "316dd2da0accd4a4989e478c5c455be95e98201d944297a62e3631f6802a003b",
+      "vision/trace.json": "ef144b76ae63862b8b5a12aae2f343c475e44bb294a3256056d2b866f0f7da67",
+      "source_case_profile.json": "ade34278f897592bcb30e4dab58e0eccdbdbd6300fb7fa80c9924427fe6952ec"
+    },
+    "motion_acceptance": false
+  },
+  "touchdown_calibration": {
+    "scope": "Calibrate the command height residual from camera edges and sole FK only.",
+    "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/same_foot_lane_source_course_seed702_v50",
+    "samples": [
+      {
+        "event": 13,
+        "side": 1,
+        "end_s": 20.74,
+        "bracket": [
+          [
+            20.720000000000162,
+            0.025840292174982737
+          ],
+          [
+            20.800000000000146,
+            0.004454391112941769
+          ]
+        ],
+        "estimated_end_gap_m": 0.020493816909515232
+      },
+      {
+        "event": 14,
+        "side": 0,
+        "end_s": 22.34,
+        "bracket": [
+          [
+            22.319999999999844,
+            0.028641315073298257
+          ],
+          [
+            22.399999999999828,
+            0.0005754082032596308
+          ]
+        ],
+        "estimated_end_gap_m": 0.021624838355732513
+      },
+      {
+        "event": 15,
+        "side": 1,
+        "end_s": 23.94,
+        "bracket": [
+          [
+            23.919999999999526,
+            0.029220385685158057
+          ],
+          [
+            23.99999999999951,
+            -0.00039989359913783495
+          ]
+        ],
+        "estimated_end_gap_m": 0.021815315863906504
+      }
+    ],
+    "vertical_offset_m": -0.021624838355732513,
+    "sha256": {
+      "control.json": "5503bb15f3e81c0bb4134be0aab4bf47f87c432db26efdd58300fa38812c14ac",
+      "planning.json": "92ea6b3882f15c128ae320c6b855b0584d405dd63372f897351e701d40aee9db",
+      "vision/trace.json": "82bf9c870996a90ff19ad7cdbdbbb0ecb8588f67fb828d57243a6cacbc3b256a"
+    }
+  }
+}

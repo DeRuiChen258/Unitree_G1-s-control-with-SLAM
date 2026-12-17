@@ -1,0 +1,177 @@
+{
+  "scope": "Independent post-run loaded-sole contacts, union by physics step and actual surface; not goal/root position proxy",
+  "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/current_plane_high_camera_source_course_seed702_v28",
+  "simulated_seconds": 24.934999999999324,
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Original case estimated tilt stop",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/scripts/run_original_case_visual.py\", line 169, in main\n    torque,row=controller.update(packet);trace.append(row)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_controller.py\", line 35, in update\n    if yaw[2,2]<np.cos(.7):raise RuntimeError('Original case estimated tilt stop')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Original case estimated tilt stop\n"
+  },
+  "controller_declared_complete": false,
+  "loaded_support_duration_s": {
+    "stairs_0": 2.009999999999957,
+    "stairs_1": 1.9950000000000516,
+    "stairs_2": 1.9950000000002959,
+    "stairs_3": 1.9850000000003103,
+    "stairs_4": 2.0000000000003126,
+    "stairs_5": 1.9800000000003095,
+    "stairs_6": 1.9550000000003056,
+    "stairs_7": 1.9549999999999752,
+    "stairs_8": 1.95999999999961,
+    "stairs_9": 2.034999999999595,
+    "stairs_10": 2.1549999999995713,
+    "stairs_11": 2.1499999999995723,
+    "stairs_12": 2.2849999999995454,
+    "stairs_13": 0.8349999999998339
+  },
+  "first_last_loaded_s": {
+    "stairs_0": [
+      5.114999999999913,
+      7.13499999999987
+    ],
+    "stairs_1": [
+      6.509999999999883,
+      8.534999999999934
+    ],
+    "stairs_2": [
+      7.904999999999854,
+      9.930000000000152
+    ],
+    "stairs_3": [
+      9.310000000000056,
+      11.330000000000371
+    ],
+    "stairs_4": [
+      10.705000000000274,
+      12.73000000000059
+    ],
+    "stairs_5": [
+      12.110000000000493,
+      14.130000000000809
+    ],
+    "stairs_6": [
+      13.520000000000714,
+      15.530000000001028
+    ],
+    "stairs_7": [
+      14.925000000000933,
+      16.935000000000915
+    ],
+    "stairs_8": [
+      16.330000000001036,
+      18.340000000000636
+    ],
+    "stairs_9": [
+      17.730000000000757,
+      20.765000000000153
+    ],
+    "stairs_10": [
+      19.240000000000457,
+      21.405000000000026
+    ],
+    "stairs_11": [
+      20.79000000000015,
+      23.009999999999707
+    ],
+    "stairs_12": [
+      22.38499999999983,
+      24.789999999999353
+    ],
+    "stairs_13": [
+      24.0549999999995,
+      24.934999999999324
+    ]
+  },
+  "physics": {
+    "physics_steps": 4987,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 4987,
+      "pass_limits": false,
+      "peak_excess": {
+        "position_rad": 0.12827001143114275,
+        "velocity_radps": 2.5206759483136736,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 503,
+        "velocity": 6,
+        "torque": 0
+      },
+      "first_violation": {
+        "timestamp": 1.5999999999999879,
+        "violations": [
+          {
+            "quantity": "position_rad",
+            "joint": "right_ankle_roll_joint",
+            "excess": 0.007316600339170531
+          }
+        ]
+      }
+    },
+    "maximum_penetration_m": 0.021478063681175056,
+    "max_tilt_rad": 0.7000739859396963,
+    "forbidden_contact_steps": 279,
+    "self_contact_steps": 12,
+    "unreviewed_sole_contact_steps": 0,
+    "external_force_peak": 0.0,
+    "observer_state_command_unchanged": true,
+    "swept_audit": false
+  },
+  "vision": {
+    "frames": 312,
+    "tracking": 86,
+    "dropped_frames": 0,
+    "failure": "ORB worker exited -11; see /home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/current_plane_high_camera_source_course_seed702_v28/vision/slam/worker.log"
+  },
+  "raw_recording_integrity": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": false,
+    "streams": {
+      "head_rgb": {
+        "frames": 312,
+        "first_timestamp": 0.0,
+        "last_timestamp": 24.879999999999335,
+        "sha256": "be5692f73543cbe88b3add88ee9ef29129735517b1124467c3cf3703cc68fbf1"
+      },
+      "head_depth": {
+        "frames": 312,
+        "first_timestamp": 0.0,
+        "last_timestamp": 24.879999999999335,
+        "sha256": "de1f0620229c2108bcf0eb67d120e247600abf506bed8ec8dca8abbc9b637b90"
+      },
+      "terrain_depth": {
+        "frames": 312,
+        "first_timestamp": 0.0,
+        "last_timestamp": 24.879999999999335,
+        "sha256": "935bc355887113aab9d765cba846e35f234856d97fa663a8102642f8eca31247"
+      }
+    }
+  },
+  "source_archive_integrity": {
+    "pass_integrity": true,
+    "source_tree_sha256": "1d1fe5a64ff0ee1cd748b1a88ffee30632d155fca674844fb094f2131c878eea",
+    "archive_sha256": "23d30d87eb75a10b85cbcc09b2bdc418de0df63ff23cf6e004397a5e8d168d77",
+    "members": 217
+  },
+  "ego_video_integrity": {
+    "pass_integrity": true,
+    "sha256": "2db980fe5a9b17ae272f8ef6d4921a295e8be1053d1891d582e9f905cc32fd64",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/2",
+      "duration": "24.960000",
+      "nb_read_frames": "312"
+    },
+    "simulated_seconds": 24.934999999999324,
+    "frame_period_s": 0.08,
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  },
+  "body_video": {
+    "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/current_plane_high_camera_source_course_seed702_v28/body.mp4",
+    "sha256": "215938083fda4ee40ec88503f843f6d139c3e37a23a6d18e7fdf72a0692241e8"
+  },
+  "full_system_acceptance": false
+}

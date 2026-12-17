@@ -1,0 +1,61 @@
+{
+  "scope": "Actual encoder-derived own CAD versus issued stance task at first control tick after observed step acceptance; no simulation truth",
+  "events": [
+    {
+      "version": 5,
+      "time": 0.465,
+      "stance_side": 1,
+      "yaw_jump_rad": 0.047289361227599566,
+      "measured_contact": [
+        1,
+        1
+      ],
+      "loads_N": [
+        165.8304443359375,
+        165.9669647216797
+      ]
+    },
+    {
+      "version": 5,
+      "time": 4.39,
+      "stance_side": 0,
+      "yaw_jump_rad": 0.22598484141849148,
+      "measured_contact": [
+        1,
+        1
+      ],
+      "loads_N": [
+        165.4180450439453,
+        163.32237243652344
+      ]
+    },
+    {
+      "version": 6,
+      "time": 0.465,
+      "stance_side": 1,
+      "yaw_jump_rad": -0.04926772816126365,
+      "measured_contact": [
+        1,
+        1
+      ],
+      "loads_N": [
+        160.69125366210938,
+        160.4814910888672
+      ]
+    },
+    {
+      "version": 6,
+      "time": 4.39,
+      "stance_side": 0,
+      "yaw_jump_rad": 0.1405790055448562,
+      "measured_contact": [
+        1,
+        1
+      ],
+      "loads_N": [
+        163.53330993652344,
+        160.92401123046875
+      ]
+    }
+  ]
+}

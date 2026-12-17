@@ -1,0 +1,254 @@
+{
+  "schema_version": 4,
+  "evaluator_sha256": "a62c46ad0affa3929506f7c41f6a230c883359bbc967bb74ebe5feacdfba0b22",
+  "final_descent_evidence": "Actual allowed loaded sole-floor contacts in the same frozen interval/height tolerance; no mid-foot height proxy",
+  "scope": "Independent development motion/physics evaluation; full acceptance additionally requires five held-out seeds, video decode and privilege/causal audits",
+  "run_id": "original_case_continuous_normal_ten_stairs_seed702_v17",
+  "seed": 702,
+  "checks": {
+    "audit_geometry_version_valid": true,
+    "sole_contact_geometry_policy_valid": true,
+    "no_runtime_failure": false,
+    "all_up_levels": false,
+    "all_down_levels": false,
+    "both_feet_supported_on_top": false,
+    "independent_goal_reached": false,
+    "controller_declared_complete": false,
+    "actual_mpc_active": false,
+    "actual_constrained_wbc": false,
+    "no_fall": false,
+    "independent_joint_limits": false,
+    "penetration_within_frozen_limit": true,
+    "no_unallowed_contact": false,
+    "no_contact_capacity_exhaustion": true,
+    "swept_audit_covered": true,
+    "swept_contact_features_classified": true,
+    "no_swept_forbidden_overlap": false,
+    "swept_penetration_within_frozen_limit": true
+  },
+  "motion_physics_pass": false,
+  "failed_checks": [
+    "no_runtime_failure",
+    "all_up_levels",
+    "all_down_levels",
+    "both_feet_supported_on_top",
+    "independent_goal_reached",
+    "controller_declared_complete",
+    "actual_mpc_active",
+    "actual_constrained_wbc",
+    "no_fall",
+    "independent_joint_limits",
+    "no_unallowed_contact",
+    "no_swept_forbidden_overlap"
+  ],
+  "stairs": [
+    {
+      "direction": "up",
+      "top_m": 0.151,
+      "x_interval": [
+        0.7182573334939154,
+        1.1411838739683904
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 0.301,
+      "x_interval": [
+        1.1411838739683902,
+        1.564110414442865
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 0.45099999999999996,
+      "x_interval": [
+        1.564110414442865,
+        1.98703695491734
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 0.601,
+      "x_interval": [
+        1.98703695491734,
+        2.409963495391815
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 0.751,
+      "x_interval": [
+        2.409963495391815,
+        2.8328900358662894
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 0.9009999999999999,
+      "x_interval": [
+        2.8328900358662894,
+        3.2558165763407647
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 1.051,
+      "x_interval": [
+        3.2558165763407647,
+        3.678743116815239
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 1.2009999999999998,
+      "x_interval": [
+        3.678743116815239,
+        4.101669657289714
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 1.3509999999999998,
+      "x_interval": [
+        4.101669657289714,
+        4.524596197764189
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "up",
+      "top_m": 1.501,
+      "x_interval": [
+        4.52459619776419,
+        4.947522738238664
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 1.3509999999999998,
+      "x_interval": [
+        5.747522738238664,
+        6.170449278713138
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 1.2009999999999998,
+      "x_interval": [
+        6.170449278713139,
+        6.593375819187614
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 1.051,
+      "x_interval": [
+        6.593375819187614,
+        7.016302359662088
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.9009999999999999,
+      "x_interval": [
+        7.016302359662088,
+        7.439228900136563
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.751,
+      "x_interval": [
+        7.439228900136563,
+        7.862155440611037
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.601,
+      "x_interval": [
+        7.862155440611037,
+        8.285081981085511
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.45099999999999996,
+      "x_interval": [
+        8.285081981085511,
+        8.708008521559986
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.301,
+      "x_interval": [
+        8.708008521559986,
+        9.13093506203446
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.151,
+      "x_interval": [
+        9.13093506203446,
+        9.553861602508935
+      ],
+      "support_duration_s": 0,
+      "visited": false
+    },
+    {
+      "direction": "down",
+      "top_m": 0.001,
+      "x_interval": [
+        9.553861602508935,
+        9.976788142983409
+      ],
+      "support_duration_s": 0.0,
+      "visited": false
+    }
+  ],
+  "goal_distance_m": 10.050285985935096,
+  "mpc_active_fraction": 0.0,
+  "top_double_support_s": 0.0,
+  "maximum_top_double_support_interval_s": 0.0,
+  "maximum_penetration_m": 0.0006454829126596451,
+  "unallowed_contact_steps": 89,
+  "threshold_file": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/configs/acceptance.yaml",
+  "physics_dt_s": 0.0024999999999999467
+}

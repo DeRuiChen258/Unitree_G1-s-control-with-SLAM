@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "native_motion_files_unchanged": 7,
+  "original_wbc_function_asts_unchanged": 4,
+  "source_wbc_manifest_verified": true,
+  "source_mpc_manifest_verified": true,
+  "joint_limit_constraint_enabled": false,
+  "user_control_configuration_preserved": true
+}

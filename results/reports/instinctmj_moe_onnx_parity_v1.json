@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "scope": "Original author ONNX encoder+MoE and exported empirical normalization against 40 actual original Torch/CUDA policy frames; no regenerated golden observations",
+  "frames": 40,
+  "max_absolute_action_error": 1.1920928955078125e-06,
+  "mean_absolute_action_error": 1.4524208324928622e-07,
+  "absolute_tolerance": 0.0001,
+  "relative_tolerance": 0.0001,
+  "source_golden_sha256": "1f73d9fe03319316bd5e859abfb5f5340fa472b7e570df1050da6238a74043ad",
+  "exported_files_sha256": {
+    "actor.onnx": "729d52069cc6035a43a7d03d0b7cbe18e06d6b50b26c0eb7ec7ee31698d60392",
+    "metadata.json": "9bac13ff13d45d2c7944a0a6637c4d9c613d08a03ed9f77b7f2f5173f1812683",
+    "actor.onnx.data": "96ea0342f2b14f9faf3f8e99fdee210eff784988d9f2b564ada40b9f490c97d1",
+    "policy_normalizer.npz": "9ad23ba5e6c16ca0a0d5ae334fef5ec4c06832a8d40b0a03a98443a1ea607df8",
+    "0-depth_encoder.onnx": "9be69e0699468ee6e687d05b3dad9b0d4f511deb46a7e88bf284f4792a139cb4"
+  }
+}

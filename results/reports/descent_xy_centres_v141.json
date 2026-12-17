@@ -1,0 +1,1987 @@
+{
+  "scope": "Post-exit source-case tread-centre audit. Never imported by an actor.\n\nScene geometry and physical root pose are evaluator-only. Score visual goals\nat execution and actual flat loaded sole centres separately.\n",
+  "run": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v141",
+  "source": "Every recorded physical step, actual own-CAD sole FK and loaded sole contacts",
+  "centre_definition": "Original function (front + back)/2 in travel direction; source left/right lanes preserved",
+  "diagnostic_tolerances_m": {
+    "visual_goal_x": 0.01,
+    "actual_flat_loaded_sole_x": 0.02
+  },
+  "records": [
+    {
+      "event": 2,
+      "side": 0,
+      "surface": "stairs_0",
+      "front_world_x_m": 0.7,
+      "back_world_x_m": 1.0,
+      "centre_world_x_m": 0.85,
+      "height_m": 0.15,
+      "start_s": 4.3,
+      "end_s": 5.21,
+      "visual_goal_timestamp_s": 3.84999999999994,
+      "goal_odom_m": [
+        0.8550000000000006,
+        0.085,
+        0.1481415495291668
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.005652378862812002,
+      "visual_goal_world_y_error_at_start_m": 0.0015318656570795647,
+      "visual_geometric_centre_world_x_error_at_start_m": 0.005652378862812002,
+      "visual_geometric_lane_world_y_error_at_start_m": 0.0015318656570795647,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          0.8550000000000006,
+          0.085,
+          0.15214195847511292
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        0.8498445679800044,
+        0.08699651897783367,
+        0.14936323792616085
+      ],
+      "actual_sole_world_x_error_m": -0.00015543201999557166,
+      "actual_tread_fraction": 0.4994818932666814,
+      "actual_sole_world_y_error_m": 0.001996518977833664,
+      "commanded_foot_reference_world_m": [
+        0.8564337088090903,
+        0.0839343904163302,
+        0.1446624156169634
+      ],
+      "commanded_reference_world_x_error_m": 0.006433708809090333,
+      "measured_sole_minus_reference_world_m": [
+        -0.006589140829085904,
+        0.003062128561503466,
+        0.004700822309197439
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        5.224999999999911,
+        5.359999999999908
+      ]
+    },
+    {
+      "event": 3,
+      "side": 1,
+      "surface": "stairs_1",
+      "front_world_x_m": 1.0,
+      "back_world_x_m": 1.2999999999999998,
+      "centre_world_x_m": 1.15,
+      "height_m": 0.3,
+      "start_s": 5.699999999999999,
+      "end_s": 6.609999999999999,
+      "visual_goal_timestamp_s": 5.3799999999999075,
+      "goal_odom_m": [
+        1.1450000000000007,
+        -0.085,
+        0.2986929788382237
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": -0.003533239143356681,
+      "visual_goal_world_y_error_at_start_m": -0.0014042646891977845,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.003533239143356681,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0014042646891977845,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          1.1450000000000007,
+          -0.085,
+          0.30270829796791077
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        1.1355290130394877,
+        -0.09014183641250632,
+        0.2994832851318408
+      ],
+      "actual_sole_world_x_error_m": -0.014470986960512189,
+      "actual_tread_fraction": 0.45176337679829265,
+      "actual_sole_world_y_error_m": -0.005141836412506318,
+      "commanded_foot_reference_world_m": [
+        1.1416054761122318,
+        -0.08800132113341584,
+        0.29397611153260195
+      ],
+      "commanded_reference_world_x_error_m": -0.008394523887768068,
+      "measured_sole_minus_reference_world_m": [
+        -0.0060764630727441205,
+        -0.0021405152790904824,
+        0.005507173599238857
+      ],
+      "sample_count": 29,
+      "sample_interval_s": [
+        6.619999999999881,
+        6.759999999999878
+      ]
+    },
+    {
+      "event": 4,
+      "side": 0,
+      "surface": "stairs_2",
+      "front_world_x_m": 1.2999999999999998,
+      "back_world_x_m": 1.5999999999999999,
+      "centre_world_x_m": 1.4499999999999997,
+      "height_m": 0.44999999999999996,
+      "start_s": 7.1,
+      "end_s": 8.01,
+      "visual_goal_timestamp_s": 6.65499999999988,
+      "goal_odom_m": [
+        1.4550000000000007,
+        0.08499999999999999,
+        0.4501462821406173
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.001838962816373746,
+      "visual_goal_world_y_error_at_start_m": -0.003038941923632063,
+      "visual_geometric_centre_world_x_error_at_start_m": 0.001838962816373746,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.003038941923632063,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          1.4550000000000007,
+          0.085,
+          0.4541458189487457
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        1.4395327878981783,
+        0.0838124778324422,
+        0.44944271433497374
+      ],
+      "actual_sole_world_x_error_m": -0.010467212101821444,
+      "actual_tread_fraction": 0.46510929299392817,
+      "actual_sole_world_y_error_m": -0.0011875221675578113,
+      "commanded_foot_reference_world_m": [
+        1.4462150913043836,
+        0.08202592621243715,
+        0.44522078911883106
+      ],
+      "commanded_reference_world_x_error_m": -0.003784908695616096,
+      "measured_sole_minus_reference_world_m": [
+        -0.006682303406205348,
+        0.0017865516200050446,
+        0.004221925216142675
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        8.024999999999855,
+        8.159999999999876
+      ]
+    },
+    {
+      "event": 5,
+      "side": 1,
+      "surface": "stairs_3",
+      "front_world_x_m": 1.5999999999999999,
+      "back_world_x_m": 1.9,
+      "centre_world_x_m": 1.75,
+      "height_m": 0.6,
+      "start_s": 8.5,
+      "end_s": 9.41,
+      "visual_goal_timestamp_s": 8.174999999999878,
+      "goal_odom_m": [
+        1.7550000000000006,
+        -0.085,
+        0.6008928704319026
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": -0.0036941536693007038,
+      "visual_goal_world_y_error_at_start_m": -0.003080710397433087,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.0036941536693007038,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.003080710397433087,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          1.7550000000000006,
+          -0.085,
+          0.6049051880836487
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        1.7343411935952697,
+        -0.09414265608631178,
+        0.5994059334406907
+      ],
+      "actual_sole_world_x_error_m": -0.015658806404730274,
+      "actual_tread_fraction": 0.44780397865089944,
+      "actual_sole_world_y_error_m": -0.009142656086311776,
+      "commanded_foot_reference_world_m": [
+        1.7411841910105672,
+        -0.09168917708508346,
+        0.5951414392164591
+      ],
+      "commanded_reference_world_x_error_m": -0.008815808989432794,
+      "measured_sole_minus_reference_world_m": [
+        -0.00684299741529748,
+        -0.0024534790012283175,
+        0.004264494224231585
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        9.420000000000073,
+        9.555000000000094
+      ]
+    },
+    {
+      "event": 6,
+      "side": 0,
+      "surface": "stairs_4",
+      "front_world_x_m": 1.9,
+      "back_world_x_m": 2.2,
+      "centre_world_x_m": 2.05,
+      "height_m": 0.75,
+      "start_s": 9.9,
+      "end_s": 10.81,
+      "visual_goal_timestamp_s": 9.53500000000009,
+      "goal_odom_m": [
+        2.0550000000000006,
+        0.085,
+        0.7515665746598755
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": -0.008555705516274603,
+      "visual_goal_world_y_error_at_start_m": -0.006934881933719758,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.008555705516274603,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.00693488193371973,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          2.0550000000000006,
+          0.085,
+          0.7555680274963379
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.028605749986026,
+        0.08171788172479415,
+        0.749429178344269
+      ],
+      "actual_sole_world_x_error_m": -0.02139425001397388,
+      "actual_tread_fraction": 0.428685833286753,
+      "actual_sole_world_y_error_m": -0.0032821182752058586,
+      "commanded_foot_reference_world_m": [
+        2.035556840745549,
+        0.08009173611787837,
+        0.7457381775064145
+      ],
+      "commanded_reference_world_x_error_m": -0.014443159254450944,
+      "measured_sole_minus_reference_world_m": [
+        -0.006951090759522938,
+        0.001626145606915777,
+        0.0036910008378545633
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        10.820000000000292,
+        10.955000000000313
+      ]
+    },
+    {
+      "event": 7,
+      "side": 1,
+      "surface": "stairs_5",
+      "front_world_x_m": 2.2,
+      "back_world_x_m": 2.5,
+      "centre_world_x_m": 2.35,
+      "height_m": 0.8999999999999999,
+      "start_s": 11.3,
+      "end_s": 12.21,
+      "visual_goal_timestamp_s": 10.81500000000029,
+      "goal_odom_m": [
+        2.3500000000000005,
+        -0.08500000000000002,
+        0.9015456272347591
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": -0.019289782283434587,
+      "visual_goal_world_y_error_at_start_m": -0.005140372942306223,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.019289782283434587,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.005140372942306196,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          2.3500000000000005,
+          -0.085,
+          0.9055449366569519
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.3183581410384404,
+        -0.09584854026422973,
+        0.8994196028864017
+      ],
+      "actual_sole_world_x_error_m": -0.03164185896155969,
+      "actual_tread_fraction": 0.394527136794801,
+      "actual_sole_world_y_error_m": -0.010848540264229725,
+      "commanded_foot_reference_world_m": [
+        2.325158880783643,
+        -0.09372877107044113,
+        0.895337867971481
+      ],
+      "commanded_reference_world_x_error_m": -0.02484111921635712,
+      "measured_sole_minus_reference_world_m": [
+        -0.006800739745202566,
+        -0.0021197691937886037,
+        0.004081734914920698
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        12.22000000000051,
+        12.355000000000532
+      ]
+    },
+    {
+      "event": 8,
+      "side": 0,
+      "surface": "stairs_6",
+      "front_world_x_m": 2.5,
+      "back_world_x_m": 2.8,
+      "centre_world_x_m": 2.65,
+      "height_m": 1.05,
+      "start_s": 12.700000000000001,
+      "end_s": 13.610000000000001,
+      "visual_goal_timestamp_s": 12.255000000000516,
+      "goal_odom_m": [
+        2.6850000000000005,
+        0.085,
+        1.0516460245748631
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.010393711855817944,
+      "visual_goal_world_y_error_at_start_m": -0.008684181313883585,
+      "visual_geometric_centre_world_x_error_at_start_m": 0.010393711855817944,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.008684181313883557,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          2.6850000000000005,
+          0.085,
+          1.0556459426879883
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.648133576736557,
+        0.08027428261185496,
+        1.0494895422143724
+      ],
+      "actual_sole_world_x_error_m": -0.0018664232634431066,
+      "actual_tread_fraction": 0.4937785891218563,
+      "actual_sole_world_y_error_m": -0.004725717388145048,
+      "commanded_foot_reference_world_m": [
+        2.6545130173024116,
+        0.08008413543233449,
+        1.0451444278824107
+      ],
+      "commanded_reference_world_x_error_m": 0.004513017302411715,
+      "measured_sole_minus_reference_world_m": [
+        -0.0063794405658548214,
+        0.00019014717952046956,
+        0.004345114331961719
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        13.62000000000073,
+        13.75500000000075
+      ]
+    },
+    {
+      "event": 9,
+      "side": 1,
+      "surface": "stairs_7",
+      "front_world_x_m": 2.8,
+      "back_world_x_m": 3.0999999999999996,
+      "centre_world_x_m": 2.9499999999999997,
+      "height_m": 1.2,
+      "start_s": 14.100000000000001,
+      "end_s": 15.010000000000002,
+      "visual_goal_timestamp_s": 13.615000000000729,
+      "goal_odom_m": [
+        2.984999999999984,
+        -0.085,
+        1.2016046830679317
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.004071459424834334,
+      "visual_goal_world_y_error_at_start_m": -0.004912015583207779,
+      "visual_geometric_centre_world_x_error_at_start_m": 0.004071459424834334,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.004912015583207779,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          2.984999999999984,
+          -0.085,
+          1.2056043148040771
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        2.9419165679976875,
+        -0.09329612746642976,
+        1.1994016645722279
+      ],
+      "actual_sole_world_x_error_m": -0.008083432002312207,
+      "actual_tread_fraction": 0.47305522665895927,
+      "actual_sole_world_y_error_m": -0.008296127466429756,
+      "commanded_foot_reference_world_m": [
+        2.948900900914155,
+        -0.0948584149141331,
+        1.1949800949818958
+      ],
+      "commanded_reference_world_x_error_m": -0.0010990990858448235,
+      "measured_sole_minus_reference_world_m": [
+        -0.006984332916467384,
+        0.0015622874477033422,
+        0.00442156959033202
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        15.020000000000948,
+        15.15500000000097
+      ]
+    },
+    {
+      "event": 10,
+      "side": 0,
+      "surface": "stairs_8",
+      "front_world_x_m": 3.0999999999999996,
+      "back_world_x_m": 3.3999999999999995,
+      "centre_world_x_m": 3.2499999999999996,
+      "height_m": 1.3499999999999999,
+      "start_s": 15.500000000000002,
+      "end_s": 16.41,
+      "visual_goal_timestamp_s": 15.055000000000954,
+      "goal_odom_m": [
+        3.2849999999999846,
+        0.085,
+        1.35172889826029
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": -0.0009397577493444054,
+      "visual_goal_world_y_error_at_start_m": -0.009088861738654377,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.0009397577493444054,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.00908886173865435,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          3.2849999999999846,
+          0.085,
+          1.3557287454605103
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        3.236473030602182,
+        0.07873187713057052,
+        1.349489685073833
+      ],
+      "actual_sole_world_x_error_m": -0.013526969397817723,
+      "actual_tread_fraction": 0.4549101020072742,
+      "actual_sole_world_y_error_m": -0.006268122869429488,
+      "commanded_foot_reference_world_m": [
+        3.24344982939777,
+        0.07897548488465561,
+        1.3463110731434522
+      ],
+      "commanded_reference_world_x_error_m": -0.00655017060222951,
+      "measured_sole_minus_reference_world_m": [
+        -0.006976798795588213,
+        -0.00024360775408509283,
+        0.0031786119303807148
+      ],
+      "sample_count": 29,
+      "sample_interval_s": [
+        16.41500000000102,
+        16.55500000000099
+      ]
+    },
+    {
+      "event": 11,
+      "side": 1,
+      "surface": "stairs_9",
+      "front_world_x_m": 3.3999999999999995,
+      "back_world_x_m": 3.7,
+      "centre_world_x_m": 3.55,
+      "height_m": 1.5,
+      "start_s": 16.900000000000002,
+      "end_s": 17.810000000000002,
+      "visual_goal_timestamp_s": 13.695000000000741,
+      "goal_odom_m": [
+        3.5840184976729654,
+        -0.085,
+        1.501575870777396
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": -0.007559150014735394,
+      "visual_goal_world_y_error_at_start_m": -0.006464841956560469,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.007559150014735394,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.006464841956560441,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          3.5840184976729654,
+          -0.085,
+          1.5055837631225586
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        3.530485306139393,
+        -0.08928227436350862,
+        1.499516117573679
+      ],
+      "actual_sole_world_x_error_m": -0.01951469386060678,
+      "actual_tread_fraction": 0.43495102046464423,
+      "actual_sole_world_y_error_m": -0.004282274363508615,
+      "commanded_foot_reference_world_m": [
+        3.5373446273033053,
+        -0.09190380728557135,
+        1.4978271033175021
+      ],
+      "commanded_reference_world_x_error_m": -0.012655372696694478,
+      "measured_sole_minus_reference_world_m": [
+        -0.006859321163912302,
+        0.0026215329220627276,
+        0.0016890142561769572
+      ],
+      "sample_count": 28,
+      "sample_interval_s": [
+        17.82000000000074,
+        17.955000000000712
+      ]
+    },
+    {
+      "event": 12,
+      "side": 0,
+      "surface": "stairs_10",
+      "front_world_x_m": 3.7,
+      "back_world_x_m": 4.0,
+      "centre_world_x_m": 3.85,
+      "height_m": 1.5,
+      "start_s": 18.3,
+      "end_s": 19.21,
+      "visual_goal_timestamp_s": 17.885000000000726,
+      "goal_odom_m": [
+        3.8967720717501235,
+        0.085,
+        1.4998066304110262
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": -8.11143765537814e-05,
+      "visual_goal_world_y_error_at_start_m": -0.0068143955952852525,
+      "visual_geometric_centre_world_x_error_at_start_m": -8.11143765537814e-05,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.006814395595285225,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          3.8967720717501235,
+          0.085,
+          1.5038066506385803
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        3.8379203977384835,
+        0.08404965538648274,
+        1.499422230571773
+      ],
+      "actual_sole_world_x_error_m": -0.012079602261516609,
+      "actual_tread_fraction": 0.45973465912827793,
+      "actual_sole_world_y_error_m": -0.0009503446135172705,
+      "commanded_foot_reference_world_m": [
+        3.8465571717874605,
+        0.08222484648316526,
+        1.4963336759524277
+      ],
+      "commanded_reference_world_x_error_m": -0.003442828212539606,
+      "measured_sole_minus_reference_world_m": [
+        -0.008636774048977003,
+        0.0018248089033174736,
+        0.0030885546193453184
+      ],
+      "sample_count": 29,
+      "sample_interval_s": [
+        19.21500000000046,
+        19.355000000000434
+      ]
+    },
+    {
+      "event": 13,
+      "side": 1,
+      "surface": "stairs_11",
+      "front_world_x_m": 4.0,
+      "back_world_x_m": 4.3,
+      "centre_world_x_m": 4.15,
+      "height_m": 1.3499999999999999,
+      "start_s": 19.7,
+      "end_s": 20.74,
+      "visual_goal_timestamp_s": 19.245000000000456,
+      "goal_odom_m": [
+        4.246009373189128,
+        -0.0927470987046306,
+        1.349567373994244
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.04565275969974181,
+      "visual_goal_world_y_error_at_start_m": -0.010677447562081152,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.0015163399782309739,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0004540269303894007,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.047169099677973086,
+        "applied_forward_m": 0.047169099677973086,
+        "geometric_centre_odom_m": [
+          4.198840273511156,
+          -0.08252367807293835,
+          1.3535671830177307
+        ],
+        "lateral_m": 0.002476321927061653,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.010223420631692263,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": "CREST_DESCENT",
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.155947825952377,
+        -0.0933883228952894,
+        1.3516314923890245
+      ],
+      "actual_sole_world_x_error_m": 0.00594782595237664,
+      "actual_tread_fraction": 0.5198260865079236,
+      "actual_sole_world_y_error_m": -0.008388322895289388,
+      "commanded_foot_reference_world_m": [
+        4.1854768196645855,
+        -0.09117752073135821,
+        1.3459103595521418
+      ],
+      "commanded_reference_world_x_error_m": 0.03547681966458516,
+      "measured_sole_minus_reference_world_m": [
+        -0.029528993712208518,
+        -0.002210802163931186,
+        0.005721132836882692
+      ],
+      "sample_count": 17,
+      "sample_interval_s": [
+        20.805000000000145,
+        20.88500000000013
+      ]
+    },
+    {
+      "event": 14,
+      "side": 0,
+      "surface": "stairs_12",
+      "front_world_x_m": 4.3,
+      "back_world_x_m": 4.6,
+      "centre_world_x_m": 4.449999999999999,
+      "height_m": 1.2,
+      "start_s": 21.3,
+      "end_s": 22.34,
+      "visual_goal_timestamp_s": 20.945000000000118,
+      "goal_odom_m": [
+        4.599742643517533,
+        0.11236756737947073,
+        1.1992009769933891
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.09013182379172058,
+      "visual_goal_world_y_error_at_start_m": 0.029114610974352653,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.00473376453558938,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0019325940613450082,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0948655883273094,
+        "applied_forward_m": 0.0948655883273094,
+        "geometric_centre_odom_m": [
+          4.504877055190223,
+          0.08132036234377281,
+          1.2032189965248108
+        ],
+        "lateral_m": -0.003679637656227197,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.031047205035697932,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": "CONTINUED_DESCENT",
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.441722590503528,
+        0.09261234981329891,
+        1.198946223727429
+      ],
+      "actual_sole_world_x_error_m": -0.008277409496471044,
+      "actual_tread_fraction": 0.47240863501176167,
+      "actual_sole_world_y_error_m": 0.007612349813298905,
+      "commanded_foot_reference_world_m": [
+        4.511047736751167,
+        0.09755531461737608,
+        1.2013323961528188
+      ],
+      "commanded_reference_world_x_error_m": 0.061047736751167925,
+      "measured_sole_minus_reference_world_m": [
+        -0.06932514624763897,
+        -0.004942964804077174,
+        -0.002386172425389743
+      ],
+      "sample_count": 19,
+      "sample_interval_s": [
+        22.399999999999828,
+        22.48999999999981
+      ]
+    },
+    {
+      "event": 15,
+      "side": 1,
+      "surface": "stairs_13",
+      "front_world_x_m": 4.6,
+      "back_world_x_m": 4.9,
+      "centre_world_x_m": 4.75,
+      "height_m": 1.05,
+      "start_s": 22.900000000000002,
+      "end_s": 23.94,
+      "visual_goal_timestamp_s": 22.559999999999796,
+      "goal_odom_m": [
+        4.966164705012334,
+        -0.11124773467435897,
+        1.0488527905004692
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.12929650264530235,
+      "visual_goal_world_y_error_at_start_m": -0.03713129941058273,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.029907983359122703,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.010883564736223941,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0664220614948019,
+        "applied_forward_m": 0.0664220614948019,
+        "geometric_centre_odom_m": [
+          4.806960219007909,
+          -0.085,
+          1.050959825515747
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.026247734674358973,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.755876174483723,
+        -0.08329201998338544,
+        1.0489787038118086
+      ],
+      "actual_sole_world_x_error_m": 0.00587617448372324,
+      "actual_tread_fraction": 0.5195872482790774,
+      "actual_sole_world_y_error_m": 0.0017079800166145687,
+      "commanded_foot_reference_world_m": [
+        4.846947191276293,
+        -0.09285111476171445,
+        1.0555459859575007
+      ],
+      "commanded_reference_world_x_error_m": 0.0969471912762927,
+      "measured_sole_minus_reference_world_m": [
+        -0.09107101679256946,
+        0.009559094778329016,
+        -0.006567282145692133
+      ],
+      "sample_count": 19,
+      "sample_interval_s": [
+        23.99999999999951,
+        24.089999999999492
+      ]
+    },
+    {
+      "event": 16,
+      "side": 0,
+      "surface": "stairs_14",
+      "front_world_x_m": 4.9,
+      "back_world_x_m": 5.2,
+      "centre_world_x_m": 5.050000000000001,
+      "height_m": 0.8999999999999999,
+      "start_s": 24.500000000000004,
+      "end_s": 25.540000000000003,
+      "visual_goal_timestamp_s": 24.34499999999944,
+      "goal_odom_m": [
+        5.195517001211327,
+        0.0687070090210769,
+        0.8985046040075493
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.030327942886234638,
+      "visual_goal_world_y_error_at_start_m": -0.001459914498999848,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.05964410073673765,
+      "visual_geometric_lane_world_y_error_at_start_m": 0.014833076479923532,
+      "landing_position_compensation": {
+        "requested_forward_m": -0.004225642306205479,
+        "applied_forward_m": -0.004225642306205479,
+        "geometric_centre_odom_m": [
+          5.1055449575883545,
+          0.085,
+          0.9010635912418365
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.016292990978923103,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.0458617475593694,
+        0.07651393838412625,
+        0.904553180680305
+      ],
+      "actual_sole_world_x_error_m": -0.004138252440631263,
+      "actual_tread_fraction": 0.4862058251978973,
+      "actual_sole_world_y_error_m": -0.008486061615873758,
+      "commanded_foot_reference_world_m": [
+        5.068317867636511,
+        0.06976140707943632,
+        0.9015615269507534
+      ],
+      "commanded_reference_world_x_error_m": 0.018317867636509888,
+      "measured_sole_minus_reference_world_m": [
+        -0.02245612007714115,
+        0.006752531304689932,
+        0.002991653729551569
+      ],
+      "sample_count": 5,
+      "sample_interval_s": [
+        25.65499999999918,
+        25.674999999999176
+      ]
+    },
+    {
+      "event": 17,
+      "side": 1,
+      "surface": "stairs_15",
+      "front_world_x_m": 5.2,
+      "back_world_x_m": 5.5,
+      "centre_world_x_m": 5.35,
+      "height_m": 0.75,
+      "start_s": 26.100000000000005,
+      "end_s": 27.140000000000004,
+      "visual_goal_timestamp_s": 25.70499999999917,
+      "goal_odom_m": [
+        5.548476911827159,
+        -0.09763219364779349,
+        0.7481564175146294
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.06887923192668488,
+      "visual_goal_world_y_error_at_start_m": -0.014049926129267434,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.05483539327012199,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0014177324814803605,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.04873426830962657,
+        "applied_forward_m": 0.04873426830962657,
+        "geometric_centre_odom_m": [
+          5.424762286630353,
+          -0.085,
+          0.7490094900131226
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.012632193647793485,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.331233552716469,
+        -0.07774969077961698,
+        0.7481646203646645
+      ],
+      "actual_sole_world_x_error_m": -0.018766447283530496,
+      "actual_tread_fraction": 0.4374451757215635,
+      "actual_sole_world_y_error_m": 0.007250309220383028,
+      "commanded_foot_reference_world_m": [
+        5.40203843941058,
+        -0.08178045170106295,
+        0.7584189058618511
+      ],
+      "commanded_reference_world_x_error_m": 0.052038439410580395,
+      "measured_sole_minus_reference_world_m": [
+        -0.07080488669411089,
+        0.004030760921445969,
+        -0.010254285497186655
+      ],
+      "sample_count": 19,
+      "sample_interval_s": [
+        27.199999999998873,
+        27.289999999998855
+      ]
+    },
+    {
+      "event": 18,
+      "side": 0,
+      "surface": "stairs_16",
+      "front_world_x_m": 5.5,
+      "back_world_x_m": 5.8,
+      "centre_world_x_m": 5.65,
+      "height_m": 0.6,
+      "start_s": 27.700000000000006,
+      "end_s": 28.740000000000006,
+      "visual_goal_timestamp_s": 22.559999999999796,
+      "goal_odom_m": [
+        5.799742643517533,
+        0.085,
+        0.5978082310217094
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.006053020701767053,
+      "visual_goal_world_y_error_at_start_m": 0.01526863061038325,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.058743066301632396,
+      "visual_geometric_lane_world_y_error_at_start_m": 0.015268630610384026,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          5.734946556514133,
+          0.085,
+          0.6007462739944458
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.587974500264052,
+        0.0690308395654688,
+        0.6024365328725785
+      ],
+      "actual_sole_world_x_error_m": -0.06202549973594795,
+      "actual_tread_fraction": 0.29324833421350815,
+      "actual_sole_world_y_error_m": -0.015969160434531213,
+      "commanded_foot_reference_world_m": [
+        5.631669079047918,
+        0.07131530858979702,
+        0.6041303907861886
+      ],
+      "commanded_reference_world_x_error_m": -0.01833092095208233,
+      "measured_sole_minus_reference_world_m": [
+        -0.04369457878386562,
+        -0.002284469024328231,
+        -0.0016938579136100973
+      ],
+      "sample_count": 15,
+      "sample_interval_s": [
+        28.81999999999855,
+        28.889999999998537
+      ]
+    },
+    {
+      "event": 19,
+      "side": 1,
+      "surface": "stairs_17",
+      "front_world_x_m": 5.8,
+      "back_world_x_m": 6.1,
+      "centre_world_x_m": 5.949999999999999,
+      "height_m": 0.44999999999999996,
+      "start_s": 29.300000000000008,
+      "end_s": 30.340000000000007,
+      "visual_goal_timestamp_s": 28.934999999998528,
+      "goal_odom_m": [
+        6.221435739331991,
+        -0.10431897246775787,
+        0.44746004452878946
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.10674572461270948,
+      "visual_goal_world_y_error_at_start_m": -0.031981100311795574,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.04855356605167849,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.012662127844038015,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.1216930958144582,
+        "applied_forward_m": 0.1216930958144582,
+        "geometric_centre_odom_m": [
+          6.066136448667603,
+          -0.085,
+          0.44623398780822754
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.01931897246775786,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.934147941793853,
+        -0.0956730880283703,
+        0.44864714391287375
+      ],
+      "actual_sole_world_x_error_m": -0.015852058206146324,
+      "actual_tread_fraction": 0.4471598059795107,
+      "actual_sole_world_y_error_m": -0.01067308802837029,
+      "commanded_foot_reference_world_m": [
+        6.015653596477456,
+        -0.10409996001316912,
+        0.460725791850867
+      ],
+      "commanded_reference_world_x_error_m": 0.06565359647745694,
+      "measured_sole_minus_reference_world_m": [
+        -0.08150565468360327,
+        0.008426871984798828,
+        -0.012078647937993237
+      ],
+      "sample_count": 20,
+      "sample_interval_s": [
+        30.394999999998237,
+        30.48999999999822
+      ]
+    },
+    {
+      "event": 20,
+      "side": 0,
+      "surface": "stairs_18",
+      "front_world_x_m": 6.1,
+      "back_world_x_m": 6.4,
+      "centre_world_x_m": 6.25,
+      "height_m": 0.3,
+      "start_s": 30.90000000000001,
+      "end_s": 31.94000000000001,
+      "visual_goal_timestamp_s": 30.719999999998173,
+      "goal_odom_m": [
+        6.409742643517532,
+        0.085,
+        0.29711185803586954
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": -0.04114646954066714,
+      "visual_goal_world_y_error_at_start_m": -0.003629341150516871,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.061334862898538844,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0036293411505168155,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.01,
+        "applied_forward_m": 0.01,
+        "geometric_centre_odom_m": [
+          6.3895542501596605,
+          0.085,
+          0.289793998003006
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "FIXED_SOURCE_COURSE"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        6.195735854054276,
+        0.06510762085439102,
+        0.296700506241373
+      ],
+      "actual_sole_world_x_error_m": -0.05426414594572382,
+      "actual_tread_fraction": 0.3191195135142544,
+      "actual_sole_world_y_error_m": -0.019892379145608985,
+      "commanded_foot_reference_world_m": [
+        6.1936200410569295,
+        0.06987957248410102,
+        0.2970519713132767
+      ],
+      "commanded_reference_world_x_error_m": -0.05637995894307046,
+      "measured_sole_minus_reference_world_m": [
+        0.0021158129973466444,
+        -0.004771951629710003,
+        -0.00035146507190370047
+      ],
+      "sample_count": 14,
+      "sample_interval_s": [
+        32.02499999999793,
+        32.089999999997964
+      ]
+    },
+    {
+      "event": 21,
+      "side": 1,
+      "surface": "stairs_19",
+      "front_world_x_m": 6.4,
+      "back_world_x_m": 6.7,
+      "centre_world_x_m": 6.550000000000001,
+      "height_m": 0.15,
+      "start_s": 32.50000000000001,
+      "end_s": 33.540000000000006,
+      "visual_goal_timestamp_s": 32.31499999999808,
+      "goal_odom_m": [
+        6.780894786946362,
+        -0.05098652081026342,
+        0.14676367154294964
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.014585360318293716,
+      "visual_goal_world_y_error_at_start_m": 0.020353763235534603,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.061055743738564594,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.013659715954210297,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.08115214342882836,
+        "applied_forward_m": 0.08115214342882836,
+        "geometric_centre_odom_m": [
+          6.7052536828894995,
+          -0.085,
+          0.14787423610687256
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.03401347918973659,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "FIXED_SOURCE_COURSE"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        6.516313734654878,
+        -0.04949525305681028,
+        0.1487482959056507
+      ],
+      "actual_sole_world_x_error_m": -0.03368626534512309,
+      "actual_tread_fraction": 0.3877124488495911,
+      "actual_sole_world_y_error_m": 0.035504746943189724,
+      "commanded_foot_reference_world_m": [
+        6.557061441189748,
+        -0.041235394142152784,
+        0.1334556015501165
+      ],
+      "commanded_reference_world_x_error_m": 0.007061441189747164,
+      "measured_sole_minus_reference_world_m": [
+        -0.040747706534870254,
+        -0.008259858914657497,
+        0.015292694355534209
+      ],
+      "sample_count": 12,
+      "sample_interval_s": [
+        33.634999999998755,
+        33.68999999999878
+      ]
+    }
+  ],
+  "descending_records": [
+    {
+      "event": 13,
+      "side": 1,
+      "surface": "stairs_11",
+      "front_world_x_m": 4.0,
+      "back_world_x_m": 4.3,
+      "centre_world_x_m": 4.15,
+      "height_m": 1.3499999999999999,
+      "start_s": 19.7,
+      "end_s": 20.74,
+      "visual_goal_timestamp_s": 19.245000000000456,
+      "goal_odom_m": [
+        4.246009373189128,
+        -0.0927470987046306,
+        1.349567373994244
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.04565275969974181,
+      "visual_goal_world_y_error_at_start_m": -0.010677447562081152,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.0015163399782309739,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0004540269303894007,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.047169099677973086,
+        "applied_forward_m": 0.047169099677973086,
+        "geometric_centre_odom_m": [
+          4.198840273511156,
+          -0.08252367807293835,
+          1.3535671830177307
+        ],
+        "lateral_m": 0.002476321927061653,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.010223420631692263,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": "CREST_DESCENT",
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.155947825952377,
+        -0.0933883228952894,
+        1.3516314923890245
+      ],
+      "actual_sole_world_x_error_m": 0.00594782595237664,
+      "actual_tread_fraction": 0.5198260865079236,
+      "actual_sole_world_y_error_m": -0.008388322895289388,
+      "commanded_foot_reference_world_m": [
+        4.1854768196645855,
+        -0.09117752073135821,
+        1.3459103595521418
+      ],
+      "commanded_reference_world_x_error_m": 0.03547681966458516,
+      "measured_sole_minus_reference_world_m": [
+        -0.029528993712208518,
+        -0.002210802163931186,
+        0.005721132836882692
+      ],
+      "sample_count": 17,
+      "sample_interval_s": [
+        20.805000000000145,
+        20.88500000000013
+      ]
+    },
+    {
+      "event": 14,
+      "side": 0,
+      "surface": "stairs_12",
+      "front_world_x_m": 4.3,
+      "back_world_x_m": 4.6,
+      "centre_world_x_m": 4.449999999999999,
+      "height_m": 1.2,
+      "start_s": 21.3,
+      "end_s": 22.34,
+      "visual_goal_timestamp_s": 20.945000000000118,
+      "goal_odom_m": [
+        4.599742643517533,
+        0.11236756737947073,
+        1.1992009769933891
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.09013182379172058,
+      "visual_goal_world_y_error_at_start_m": 0.029114610974352653,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.00473376453558938,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0019325940613450082,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0948655883273094,
+        "applied_forward_m": 0.0948655883273094,
+        "geometric_centre_odom_m": [
+          4.504877055190223,
+          0.08132036234377281,
+          1.2032189965248108
+        ],
+        "lateral_m": -0.003679637656227197,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.031047205035697932,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": true,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": "CONTINUED_DESCENT",
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "CAMERA_EDGE_AND_OWN_ENCODER_LANDING_RESIDUAL"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.441722590503528,
+        0.09261234981329891,
+        1.198946223727429
+      ],
+      "actual_sole_world_x_error_m": -0.008277409496471044,
+      "actual_tread_fraction": 0.47240863501176167,
+      "actual_sole_world_y_error_m": 0.007612349813298905,
+      "commanded_foot_reference_world_m": [
+        4.511047736751167,
+        0.09755531461737608,
+        1.2013323961528188
+      ],
+      "commanded_reference_world_x_error_m": 0.061047736751167925,
+      "measured_sole_minus_reference_world_m": [
+        -0.06932514624763897,
+        -0.004942964804077174,
+        -0.002386172425389743
+      ],
+      "sample_count": 19,
+      "sample_interval_s": [
+        22.399999999999828,
+        22.48999999999981
+      ]
+    },
+    {
+      "event": 15,
+      "side": 1,
+      "surface": "stairs_13",
+      "front_world_x_m": 4.6,
+      "back_world_x_m": 4.9,
+      "centre_world_x_m": 4.75,
+      "height_m": 1.05,
+      "start_s": 22.900000000000002,
+      "end_s": 23.94,
+      "visual_goal_timestamp_s": 22.559999999999796,
+      "goal_odom_m": [
+        4.966164705012334,
+        -0.11124773467435897,
+        1.0488527905004692
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.12929650264530235,
+      "visual_goal_world_y_error_at_start_m": -0.03713129941058273,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.029907983359122703,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.010883564736223941,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0664220614948019,
+        "applied_forward_m": 0.0664220614948019,
+        "geometric_centre_odom_m": [
+          4.806960219007909,
+          -0.085,
+          1.050959825515747
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.026247734674358973,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        4.755876174483723,
+        -0.08329201998338544,
+        1.0489787038118086
+      ],
+      "actual_sole_world_x_error_m": 0.00587617448372324,
+      "actual_tread_fraction": 0.5195872482790774,
+      "actual_sole_world_y_error_m": 0.0017079800166145687,
+      "commanded_foot_reference_world_m": [
+        4.846947191276293,
+        -0.09285111476171445,
+        1.0555459859575007
+      ],
+      "commanded_reference_world_x_error_m": 0.0969471912762927,
+      "measured_sole_minus_reference_world_m": [
+        -0.09107101679256946,
+        0.009559094778329016,
+        -0.006567282145692133
+      ],
+      "sample_count": 19,
+      "sample_interval_s": [
+        23.99999999999951,
+        24.089999999999492
+      ]
+    },
+    {
+      "event": 16,
+      "side": 0,
+      "surface": "stairs_14",
+      "front_world_x_m": 4.9,
+      "back_world_x_m": 5.2,
+      "centre_world_x_m": 5.050000000000001,
+      "height_m": 0.8999999999999999,
+      "start_s": 24.500000000000004,
+      "end_s": 25.540000000000003,
+      "visual_goal_timestamp_s": 24.34499999999944,
+      "goal_odom_m": [
+        5.195517001211327,
+        0.0687070090210769,
+        0.8985046040075493
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.030327942886234638,
+      "visual_goal_world_y_error_at_start_m": -0.001459914498999848,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.05964410073673765,
+      "visual_geometric_lane_world_y_error_at_start_m": 0.014833076479923532,
+      "landing_position_compensation": {
+        "requested_forward_m": -0.004225642306205479,
+        "applied_forward_m": -0.004225642306205479,
+        "geometric_centre_odom_m": [
+          5.1055449575883545,
+          0.085,
+          0.9010635912418365
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.016292990978923103,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.0458617475593694,
+        0.07651393838412625,
+        0.904553180680305
+      ],
+      "actual_sole_world_x_error_m": -0.004138252440631263,
+      "actual_tread_fraction": 0.4862058251978973,
+      "actual_sole_world_y_error_m": -0.008486061615873758,
+      "commanded_foot_reference_world_m": [
+        5.068317867636511,
+        0.06976140707943632,
+        0.9015615269507534
+      ],
+      "commanded_reference_world_x_error_m": 0.018317867636509888,
+      "measured_sole_minus_reference_world_m": [
+        -0.02245612007714115,
+        0.006752531304689932,
+        0.002991653729551569
+      ],
+      "sample_count": 5,
+      "sample_interval_s": [
+        25.65499999999918,
+        25.674999999999176
+      ]
+    },
+    {
+      "event": 17,
+      "side": 1,
+      "surface": "stairs_15",
+      "front_world_x_m": 5.2,
+      "back_world_x_m": 5.5,
+      "centre_world_x_m": 5.35,
+      "height_m": 0.75,
+      "start_s": 26.100000000000005,
+      "end_s": 27.140000000000004,
+      "visual_goal_timestamp_s": 25.70499999999917,
+      "goal_odom_m": [
+        5.548476911827159,
+        -0.09763219364779349,
+        0.7481564175146294
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.06887923192668488,
+      "visual_goal_world_y_error_at_start_m": -0.014049926129267434,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.05483539327012199,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0014177324814803605,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.04873426830962657,
+        "applied_forward_m": 0.04873426830962657,
+        "geometric_centre_odom_m": [
+          5.424762286630353,
+          -0.085,
+          0.7490094900131226
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.012632193647793485,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.331233552716469,
+        -0.07774969077961698,
+        0.7481646203646645
+      ],
+      "actual_sole_world_x_error_m": -0.018766447283530496,
+      "actual_tread_fraction": 0.4374451757215635,
+      "actual_sole_world_y_error_m": 0.007250309220383028,
+      "commanded_foot_reference_world_m": [
+        5.40203843941058,
+        -0.08178045170106295,
+        0.7584189058618511
+      ],
+      "commanded_reference_world_x_error_m": 0.052038439410580395,
+      "measured_sole_minus_reference_world_m": [
+        -0.07080488669411089,
+        0.004030760921445969,
+        -0.010254285497186655
+      ],
+      "sample_count": 19,
+      "sample_interval_s": [
+        27.199999999998873,
+        27.289999999998855
+      ]
+    },
+    {
+      "event": 18,
+      "side": 0,
+      "surface": "stairs_16",
+      "front_world_x_m": 5.5,
+      "back_world_x_m": 5.8,
+      "centre_world_x_m": 5.65,
+      "height_m": 0.6,
+      "start_s": 27.700000000000006,
+      "end_s": 28.740000000000006,
+      "visual_goal_timestamp_s": 22.559999999999796,
+      "goal_odom_m": [
+        5.799742643517533,
+        0.085,
+        0.5978082310217094
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": 0.006053020701767053,
+      "visual_goal_world_y_error_at_start_m": 0.01526863061038325,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.058743066301632396,
+      "visual_geometric_lane_world_y_error_at_start_m": 0.015268630610384026,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.0,
+        "applied_forward_m": 0.0,
+        "geometric_centre_odom_m": [
+          5.734946556514133,
+          0.085,
+          0.6007462739944458
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.587974500264052,
+        0.0690308395654688,
+        0.6024365328725785
+      ],
+      "actual_sole_world_x_error_m": -0.06202549973594795,
+      "actual_tread_fraction": 0.29324833421350815,
+      "actual_sole_world_y_error_m": -0.015969160434531213,
+      "commanded_foot_reference_world_m": [
+        5.631669079047918,
+        0.07131530858979702,
+        0.6041303907861886
+      ],
+      "commanded_reference_world_x_error_m": -0.01833092095208233,
+      "measured_sole_minus_reference_world_m": [
+        -0.04369457878386562,
+        -0.002284469024328231,
+        -0.0016938579136100973
+      ],
+      "sample_count": 15,
+      "sample_interval_s": [
+        28.81999999999855,
+        28.889999999998537
+      ]
+    },
+    {
+      "event": 19,
+      "side": 1,
+      "surface": "stairs_17",
+      "front_world_x_m": 5.8,
+      "back_world_x_m": 6.1,
+      "centre_world_x_m": 5.949999999999999,
+      "height_m": 0.44999999999999996,
+      "start_s": 29.300000000000008,
+      "end_s": 30.340000000000007,
+      "visual_goal_timestamp_s": 28.934999999998528,
+      "goal_odom_m": [
+        6.221435739331991,
+        -0.10431897246775787,
+        0.44746004452878946
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.10674572461270948,
+      "visual_goal_world_y_error_at_start_m": -0.031981100311795574,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.04855356605167849,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.012662127844038015,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.1216930958144582,
+        "applied_forward_m": 0.1216930958144582,
+        "geometric_centre_odom_m": [
+          6.066136448667603,
+          -0.085,
+          0.44623398780822754
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": -0.01931897246775786,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": null
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        5.934147941793853,
+        -0.0956730880283703,
+        0.44864714391287375
+      ],
+      "actual_sole_world_x_error_m": -0.015852058206146324,
+      "actual_tread_fraction": 0.4471598059795107,
+      "actual_sole_world_y_error_m": -0.01067308802837029,
+      "commanded_foot_reference_world_m": [
+        6.015653596477456,
+        -0.10409996001316912,
+        0.460725791850867
+      ],
+      "commanded_reference_world_x_error_m": 0.06565359647745694,
+      "measured_sole_minus_reference_world_m": [
+        -0.08150565468360327,
+        0.008426871984798828,
+        -0.012078647937993237
+      ],
+      "sample_count": 20,
+      "sample_interval_s": [
+        30.394999999998237,
+        30.48999999999822
+      ]
+    },
+    {
+      "event": 20,
+      "side": 0,
+      "surface": "stairs_18",
+      "front_world_x_m": 6.1,
+      "back_world_x_m": 6.4,
+      "centre_world_x_m": 6.25,
+      "height_m": 0.3,
+      "start_s": 30.90000000000001,
+      "end_s": 31.94000000000001,
+      "visual_goal_timestamp_s": 30.719999999998173,
+      "goal_odom_m": [
+        6.409742643517532,
+        0.085,
+        0.29711185803586954
+      ],
+      "original_lane_world_y_m": 0.085,
+      "visual_goal_world_x_error_at_start_m": -0.04114646954066714,
+      "visual_goal_world_y_error_at_start_m": -0.003629341150516871,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.061334862898538844,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.0036293411505168155,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.01,
+        "applied_forward_m": 0.01,
+        "geometric_centre_odom_m": [
+          6.3895542501596605,
+          0.085,
+          0.289793998003006
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.0,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "FIXED_SOURCE_COURSE"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        6.195735854054276,
+        0.06510762085439102,
+        0.296700506241373
+      ],
+      "actual_sole_world_x_error_m": -0.05426414594572382,
+      "actual_tread_fraction": 0.3191195135142544,
+      "actual_sole_world_y_error_m": -0.019892379145608985,
+      "commanded_foot_reference_world_m": [
+        6.1936200410569295,
+        0.06987957248410102,
+        0.2970519713132767
+      ],
+      "commanded_reference_world_x_error_m": -0.05637995894307046,
+      "measured_sole_minus_reference_world_m": [
+        0.0021158129973466444,
+        -0.004771951629710003,
+        -0.00035146507190370047
+      ],
+      "sample_count": 14,
+      "sample_interval_s": [
+        32.02499999999793,
+        32.089999999997964
+      ]
+    },
+    {
+      "event": 21,
+      "side": 1,
+      "surface": "stairs_19",
+      "front_world_x_m": 6.4,
+      "back_world_x_m": 6.7,
+      "centre_world_x_m": 6.550000000000001,
+      "height_m": 0.15,
+      "start_s": 32.50000000000001,
+      "end_s": 33.540000000000006,
+      "visual_goal_timestamp_s": 32.31499999999808,
+      "goal_odom_m": [
+        6.780894786946362,
+        -0.05098652081026342,
+        0.14676367154294964
+      ],
+      "original_lane_world_y_m": -0.085,
+      "visual_goal_world_x_error_at_start_m": 0.014585360318293716,
+      "visual_goal_world_y_error_at_start_m": 0.020353763235534603,
+      "visual_geometric_centre_world_x_error_at_start_m": -0.061055743738564594,
+      "visual_geometric_lane_world_y_error_at_start_m": -0.013659715954210297,
+      "landing_position_compensation": {
+        "requested_forward_m": 0.08115214342882836,
+        "applied_forward_m": 0.08115214342882836,
+        "geometric_centre_odom_m": [
+          6.7052536828894995,
+          -0.085,
+          0.14787423610687256
+        ],
+        "lateral_m": 0.0,
+        "vertical_m": 0.0,
+        "same_foot_prediction": null,
+        "lateral_reference_bias_m": 0.03401347918973659,
+        "lateral_bias_revision": 0,
+        "dynamic_enabled": false,
+        "revision": 0,
+        "side_revision": 0,
+        "offset_context": null,
+        "support_validated_at": "OBSERVED_PHYSICAL_LANDING_CENTRE",
+        "support_validated": true,
+        "calibration_source": "FIXED_SOURCE_COURSE"
+      },
+      "status": "FLAT_LOADED_SOLE_MEASURED",
+      "actual_sole_centre_world_m": [
+        6.516313734654878,
+        -0.04949525305681028,
+        0.1487482959056507
+      ],
+      "actual_sole_world_x_error_m": -0.03368626534512309,
+      "actual_tread_fraction": 0.3877124488495911,
+      "actual_sole_world_y_error_m": 0.035504746943189724,
+      "commanded_foot_reference_world_m": [
+        6.557061441189748,
+        -0.041235394142152784,
+        0.1334556015501165
+      ],
+      "commanded_reference_world_x_error_m": 0.007061441189747164,
+      "measured_sole_minus_reference_world_m": [
+        -0.040747706534870254,
+        -0.008259858914657497,
+        0.015292694355534209
+      ],
+      "sample_count": 12,
+      "sample_interval_s": [
+        33.634999999998755,
+        33.68999999999878
+      ]
+    }
+  ],
+  "full_system_acceptance": false
+}

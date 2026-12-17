@@ -1,0 +1,59 @@
+{
+  "sensors": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": true,
+    "streams": {
+      "head_rgb": {
+        "frames": 27,
+        "first_timestamp": 0.0,
+        "last_timestamp": 2.08,
+        "sha256": "0c17b9df173b68567e8e9100881e0fdac6afa2bed0b0e4924adbc02f4ba75127"
+      },
+      "head_depth": {
+        "frames": 27,
+        "first_timestamp": 0.0,
+        "last_timestamp": 2.08,
+        "sha256": "c70ddaf3c12c80586f1253bbd96c6e7510df1793c1737b82c5ba6c583c45c8be"
+      },
+      "terrain_depth": {
+        "frames": 27,
+        "first_timestamp": 0.0,
+        "last_timestamp": 2.08,
+        "sha256": "4c8d42d3aa26b7079b5bf1bb32c305289ecc7902ae1dcc1f5e9f5d468e25f885"
+      },
+      "policy_depth": {
+        "frames": 108,
+        "first_timestamp": 0.0,
+        "last_timestamp": 2.14,
+        "sha256": "6e19b257d8882ff4047923a95aed6d6c8cbaa79025a1d04856fee3c341b93c49"
+      }
+    }
+  },
+  "archive": {
+    "pass_integrity": true,
+    "source_tree_sha256": "027438e44a021590d7f5257f6b907674a2bd3b2607961f9501c14ce82ec829b4",
+    "archive_sha256": "61b87e4490f9fddd06b5f8271845d53e93b754475bb4c3a8902ab3dbc708560b",
+    "members": 421
+  },
+  "video": {
+    "pass_integrity": true,
+    "sha256": "c1b154bc06bc9193b08139a76e516295263e21acb9cbb652358ad2109703f8ec",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/1",
+      "duration": "2.160000",
+      "nb_read_frames": "54"
+    },
+    "simulated_seconds": 2.15,
+    "frame_period_s": 0.04,
+    "raw_camera_alignment": {
+      "status": "EXACT_25HZ_HOLD_REENCODE_SHA256",
+      "raw_camera_frames": 27,
+      "mp4_frames": 54,
+      "held_frames": 27
+    },
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  }
+}

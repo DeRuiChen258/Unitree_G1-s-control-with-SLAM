@@ -1,0 +1,24 @@
+{
+  "reviewer": "Codex source inspection",
+  "date": "2026-12-04",
+  "scope": "Own-CAD contact point change in full-task WBC; not a whole-runtime privilege proof",
+  "issue": "Major: full-task WBC used a fixed inset rectangle instead of reporting actual CAD lowest material points",
+  "patch": "Use own RigidModel.sole_candidates, finite/nonempty validation, repeated force variables only at the same CAD point; return owned force_positions",
+  "checks": {
+    "no_new_private_state_access": true,
+    "all_21_reviewed_access_lines_unchanged": true,
+    "api_binds_no_simulator_handle": true,
+    "owned_Eigen_values_no_dangling_views": true,
+    "bounds_and_dynamics_preserved": true,
+    "same_single_WBC_instance": true
+  },
+  "old_source_sha256": "454e87af8db767f2bac83ea3ae209fceb47b822276392397b80ae35e794db8d5",
+  "new_source_sha256": "bc3f573d7b9d244ffec03798b959a80b428c78fc4b4fa1b85f33df28b450cfe1",
+  "diff": "--- v53/src/control.cpp\n+++ current/src/control.cpp\n@@ -367,7 +367,7 @@\n     // Strict force regularization removes the nearly free corner-force null\n     // space. This improves active-set switches without relaxing constraints.\n     Mat P=Mat::Identity(nx,nx)*1e-3,A=Mat::Zero(nc,nx);Vec q=Vec::Zero(nx),lo=Vec::Constant(nc,-OSQP_INFTY),hi=Vec::Constant(nc,OSQP_INFTY);\n-    Vec velocity=m.generalized_velocity();Mat M=m.mass_matrix();Vec bias=m.bias();Mat Jf(nf,nv);\n+    Vec velocity=m.generalized_velocity();Mat M=m.mass_matrix();Vec bias=m.bias();Mat Jf(nf,nv),force_positions=Mat::Zero(8,3);\n     auto task=[&](const Mat& J,const Vec& rhs,double weight){P.topLeftCorner(nv,nv).noalias()+=weight*weight*(J.transpose()*J);q.head(nv).noalias()-=weight*weight*(J.transpose()*rhs);};\n     Mat Jcom=m.com_jacobian();V3 dJv=bias.head<3>()/M(0,0)-V3(0,0,9.81);\n     task(Jcom,ca+65*(cref-state.com)+16*(cv-state.velocity)-dJv,30.);\n@@ -393,10 +393,17 @@\n         if(contacts[side]){A.block(row,0,3,nv)=J;lo.segment<3>(row)=hi.segment<3>(row)=linear;\n             A.block(row+3,0,3,nv)=R;lo.segment<3>(row+3)=hi.segment<3>(row+3)=angular;row+=6;}\n         else{task(J,linear,25.);task(R,angular,1.5);}\n-        if(contacts[side])for(int corner=0;corner<4;++corner){\n-            double x=corner<2?-.05:.12,y=corner%2? .025:-.025;\n-            V3 location=m.body_position(body)+m.rotation(body)*V3(x,y,-.035);\n-            Jf.block(force_offset[side]+3*corner,0,3,nv)=m.jacobian(body,location);\n+        if(contacts[side]){\n+            Mat candidates=m.sole_candidates(side);\n+            require(candidates.rows()>0&&candidates.cols()==3&&candidates.allFinite(),\"WBC CAD sole points\");\n+            double bottom=candidates.col(2).minCoeff();std::vector<V3> patch;\n+            for(int c=0;c<candidates.rows();++c)if(candidates(c,2)<bottom+.00075)patch.push_back(candidates.row(c).transpose());\n+            // Match the own-CAD material patch used by project_policy. Four\n+            // force variables on one toe are summed forces, not four contacts.\n+            for(int corner=0;corner<4;++corner){\n+                V3 location=patch[corner%patch.size()];force_positions.row(4*side+corner)=location.transpose();\n+                Jf.block(force_offset[side]+3*corner,0,3,nv)=m.jacobian(body,location);\n+            }\n         }\n     }\n     for(int i=0;i<hands.rows();++i){int body=m.body_id(hand_bodies[i]);V3 p=m.body_position(body);Mat J=m.jacobian(body,p);\n@@ -422,7 +429,7 @@\n         lo.segment(row,separation.rows())=separation.col(nv);row+=separation.rows();\n     }\n     require(row==nc,\"WBC internal rows\");WbcResult out;out.qp=solver_.solve(P,q,A,lo,hi,1e-4,.02);\n-    out.torque=Vec::Zero(nu);out.acceleration=Vec::Zero(nv);out.forces.setZero();\n+    out.torque=Vec::Zero(nu);out.acceleration=Vec::Zero(nv);out.forces.setZero();out.force_positions=force_positions;\n     if(out.qp.valid){out.acceleration=out.qp.x.head(nv);\n         for(int i=0;i<nu;++i)out.torque[i]=motor.row(i).dot(out.qp.x)+bias[m.velocity_indices()[i]];\n         for(int side=0;side<2;++side)if(contacts[side])for(int corner=0;corner<4;++corner)\n",
+  "tests": {
+    "normal": "54 tests PASS logs/test_observation_cad_contact.log",
+    "sanitizer": "57 tests PASS logs/test_sanitize_observation_cad.log",
+    "qualified_privilege": "PASS, 21 raw findings retained, 0 unreviewed; results/reports/privilege_observation_cad_v2.json"
+  },
+  "whole_runtime_isolation_proven": false
+}

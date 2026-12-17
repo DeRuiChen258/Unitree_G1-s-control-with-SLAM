@@ -1,0 +1,83 @@
+{
+  "task": "task07",
+  "seed": 601,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/task07_rgb_loss_v166_601/scene_evaluator_only/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "Pillar0",
+      "center": [
+        0.8238193559562516,
+        0.5478971713369045,
+        0.65
+      ],
+      "size": [
+        0.28,
+        0.28,
+        1.3
+      ],
+      "yaw": 0.013549104569134683,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "Pillar1",
+      "center": [
+        1.6738193559562515,
+        -0.5696201369561129,
+        0.65
+      ],
+      "size": [
+        0.28,
+        0.28,
+        1.3
+      ],
+      "yaw": 0.013549104569134683,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "Pillar2",
+      "center": [
+        2.5238193559562516,
+        0.5002538060529953,
+        0.65
+      ],
+      "size": [
+        0.28,
+        0.28,
+        1.3
+      ],
+      "yaw": 0.013549104569134683,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        4.073819355956251,
+        0.026337187802418616,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": null,
+  "target_initial_position": null,
+  "goal_marker_position": [
+    4.073819355956251,
+    0.026337187802418616,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

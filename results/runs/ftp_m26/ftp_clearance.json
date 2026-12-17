@@ -1,0 +1,17 @@
+{
+  "samples": 12787,
+  "min_bore_clearance_m": [
+    0.004852657334648849,
+    0.004689189014480675,
+    0.004836555390750416,
+    0.0048539793941811075,
+    0.004937939362317744
+  ],
+  "final_pad_relative_m": [
+    -0.01732332809894843,
+    0.04511906684556258,
+    -0.08014295930330173
+  ],
+  "bore_overlap_steps": 0,
+  "scope": "Independent CAD replay of sampled configurations. Bore volume includes 165 mm above rim."
+}

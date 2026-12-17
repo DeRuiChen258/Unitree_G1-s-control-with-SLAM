@@ -1,0 +1,157 @@
+{
+  "scope": "Independent closed-run source MuJoCo audit; never imported by an actor.",
+  "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/pitch_pixel_edges_source_course_seed702_v34",
+  "source_simulator": "MuJoCo original case, not Isaac Lab mission acceptance",
+  "summary": {
+    "scope": "Original source robot/physics + sensor-only visual positions, not Isaac Lab/full system acceptance",
+    "seed": 702,
+    "simulated_seconds": 26.229999999999066,
+    "failure": {
+      "type": "RuntimeError",
+      "message": "Original case estimated tilt stop",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/scripts/run_original_case_visual.py\", line 180, in main\n    torque,row=controller.update(packet);trace.append(row)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_controller.py\", line 44, in update\n    if yaw[2,2]<np.cos(.7):raise RuntimeError('Original case estimated tilt stop')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Original case estimated tilt stop\n"
+    },
+    "controller_declared_complete": false,
+    "completed_steps": 15,
+    "physics": {
+      "physics_steps": 5246,
+      "joint_limits": {
+        "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+        "samples": 5246,
+        "pass_limits": false,
+        "peak_excess": {
+          "position_rad": 0.14784068987571553,
+          "velocity_radps": 2.5951966275928235,
+          "actuator_torque_Nm": 0.0
+        },
+        "violating_steps": {
+          "position": 692,
+          "velocity": 9,
+          "torque": 0
+        },
+        "first_violation": {
+          "timestamp": 1.594999999999988,
+          "violations": [
+            {
+              "quantity": "position_rad",
+              "joint": "right_ankle_roll_joint",
+              "excess": 0.007304767611168661
+            }
+          ]
+        }
+      },
+      "maximum_penetration_m": 0.012823247851801504,
+      "max_tilt_rad": 0.7101539141867018,
+      "forbidden_contact_steps": 418,
+      "self_contact_steps": 0,
+      "unreviewed_sole_contact_steps": 0,
+      "external_force_peak": 0.0,
+      "observer_state_command_unchanged": true,
+      "swept_audit": false
+    },
+    "body_video_frames": 656,
+    "vision_frames": 328,
+    "source_wbc_last_status": {
+      "status": "solved",
+      "status_val": 1,
+      "iterations": 75,
+      "wall_ms": 0.17346800086670555,
+      "constraint_violation": 0.028302571511138908,
+      "floating_dynamics_residual": 0.00010831421735701952
+    },
+    "full_system_acceptance": false
+  },
+  "loaded_support_duration_s": {
+    "stairs_0": 1.8899999999999597,
+    "stairs_1": 1.8999999999999595,
+    "stairs_2": 1.8949999999999596,
+    "stairs_3": 1.8949999999999596,
+    "stairs_4": 1.8949999999999596,
+    "stairs_5": 1.8949999999999596,
+    "stairs_6": 1.8949999999999596,
+    "stairs_7": 1.8949999999999596,
+    "stairs_8": 1.8949999999999596,
+    "stairs_9": 1.8949999999999596,
+    "stairs_10": 2.064999999999956,
+    "stairs_11": 2.059999999999956,
+    "stairs_12": 2.069999999999956,
+    "stairs_13": 2.164999999999954,
+    "stairs_14": 0.6299999999999866
+  },
+  "loaded_surfaces": [
+    "stairs_0",
+    "stairs_1",
+    "stairs_2",
+    "stairs_3",
+    "stairs_4",
+    "stairs_5",
+    "stairs_6",
+    "stairs_7",
+    "stairs_8",
+    "stairs_9",
+    "stairs_10",
+    "stairs_11",
+    "stairs_12",
+    "stairs_13",
+    "stairs_14"
+  ],
+  "support_rule": "Allowed sole contacts >=20N vertical load; each physical step/surface counted once; >=.025s visited",
+  "checks": {
+    "source_function_completed": false,
+    "ten_up_surfaces_loaded": true,
+    "nine_down_surfaces_loaded": false,
+    "source_joint_limits": false,
+    "penetration_4mm": false,
+    "tilt_0_7rad": false,
+    "no_forbidden_contacts": false,
+    "no_external_forces": true
+  },
+  "strict_motion_pass": false,
+  "sensors": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": false,
+    "streams": {
+      "head_rgb": {
+        "frames": 328,
+        "first_timestamp": 0.0,
+        "last_timestamp": 26.15999999999908,
+        "sha256": "0a00cf81ef0e430b43538d3d7aef9570b541c8f4b26dd87b4d376f3e0b4d8122"
+      },
+      "head_depth": {
+        "frames": 328,
+        "first_timestamp": 0.0,
+        "last_timestamp": 26.15999999999908,
+        "sha256": "d53169e303463954e1bcb74c1b06a4f8fff9716808059c637b920663cb9996f2"
+      },
+      "terrain_depth": {
+        "frames": 328,
+        "first_timestamp": 0.0,
+        "last_timestamp": 26.15999999999908,
+        "sha256": "23c0e956599d0acacb10ae7b4f01133b3a07731792d8fc601bdefb44b13b53ca"
+      }
+    }
+  },
+  "archive": {
+    "pass_integrity": true,
+    "source_tree_sha256": "83f554e706d83df5331060547bae1026267249955b2082049a40cec579bfcfdf",
+    "archive_sha256": "d2737842e1e36bc081a254a041192fbee6803ec77b21462cddbb1692ba7be8bc",
+    "members": 235
+  },
+  "ego_video": {
+    "pass_integrity": true,
+    "sha256": "381cd4404678f19de7c7b592dcf08c0aab1c5c87b80f4ec73d4180288e7d404d",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/2",
+      "duration": "26.240000",
+      "nb_read_frames": "328"
+    },
+    "simulated_seconds": 26.229999999999066,
+    "frame_period_s": 0.08,
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  },
+  "recorded_sources_still_frozen": false,
+  "full_system_acceptance": false
+}

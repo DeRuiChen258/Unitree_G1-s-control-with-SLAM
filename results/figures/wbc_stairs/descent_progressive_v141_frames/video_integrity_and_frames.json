@@ -1,0 +1,31 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/descent_progressive_v141/body.mp4",
+  "sha256": "cc9a8596e0dea81e9bc9580ce56e48fd913c814de115f138f80a63de5229d4af",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "25/1",
+    "duration": "39.240000",
+    "nb_read_frames": "981"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    1.9620000000000002,
+    9.0252,
+    16.0884,
+    23.151600000000006,
+    30.214800000000004,
+    37.278000000000006
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "G1, legs and stairs visible in six process frames and three terminal frames. V90 固定距离复跑，十上九下，地面收步站稳，原动作正常结束。严格物理仍有超限。",
+  "physics_or_task_acceptance": false,
+  "reviewed_process_frame_count": 6,
+  "reviewed_terminal_frame_timestamps_s": [
+    39.12,
+    39.16,
+    39.2
+  ],
+  "terminal_image": "terminal.png"
+}

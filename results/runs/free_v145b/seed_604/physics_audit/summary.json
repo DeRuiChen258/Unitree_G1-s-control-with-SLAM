@@ -1,0 +1,158 @@
+{
+  "steps": 2800,
+  "maximum_penetration_m": 0.0009048762731254101,
+  "maximum_unallowed_penetration_m": 0.0,
+  "unallowed_contact_steps": 0,
+  "maximum_contacts": 16,
+  "contact_capacity_hit": false,
+  "pairs": {
+    "/World/envs/env_0/Robot/left_wrist_roll_link/collisions/left_wrist_roll_link/mesh | /World/envs/env_0/Robot/left_wrist_yaw_link/collisions/left_wrist_yaw_link/mesh": {
+      "samples": 2818,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 2818,
+      "ever_disallowed": true
+    },
+    "/World/envs/env_0/Robot/right_wrist_roll_link/collisions/right_wrist_roll_link/mesh | /World/envs/env_0/Robot/right_wrist_yaw_link/collisions/right_wrist_yaw_link/mesh": {
+      "samples": 2800,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": false,
+      "allowed_contact_samples": 0,
+      "disallowed_contact_samples": 2800,
+      "ever_disallowed": true
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_3/sphere": {
+      "samples": 1604,
+      "max_penetration": 0.00027376506477594376,
+      "max_force": 1772.82275390625,
+      "allowed": true,
+      "allowed_contact_samples": 1604,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_0/box": {
+      "samples": 1939,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 1939,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_0/box": {
+      "samples": 1942,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 1942,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_2/sphere": {
+      "samples": 1650,
+      "max_penetration": 0.0009048762731254101,
+      "max_force": 3077.39306640625,
+      "allowed": true,
+      "allowed_contact_samples": 1650,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_4/sphere": {
+      "samples": 1553,
+      "max_penetration": 0.00022151926532387733,
+      "max_force": 437.7349548339844,
+      "allowed": true,
+      "allowed_contact_samples": 1553,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_3/sphere": {
+      "samples": 1829,
+      "max_penetration": 0.00019819661974906921,
+      "max_force": 206.80856323242188,
+      "allowed": true,
+      "allowed_contact_samples": 1627,
+      "disallowed_contact_samples": 202,
+      "ever_disallowed": true
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_2/sphere": {
+      "samples": 1538,
+      "max_penetration": 0.0003537149168550968,
+      "max_force": 1208.4859619140625,
+      "allowed": true,
+      "allowed_contact_samples": 1538,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_1/sphere": {
+      "samples": 1591,
+      "max_penetration": 0.000640371348708868,
+      "max_force": 2472.123046875,
+      "allowed": true,
+      "allowed_contact_samples": 1591,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_1/sphere": {
+      "samples": 1601,
+      "max_penetration": 0.00027900049462914467,
+      "max_force": 1330.6551513671875,
+      "allowed": true,
+      "allowed_contact_samples": 1601,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/left_ankle_roll_link/collisions/mesh_5/sphere": {
+      "samples": 1809,
+      "max_penetration": 0.0,
+      "max_force": 0.0,
+      "allowed": true,
+      "allowed_contact_samples": 1612,
+      "disallowed_contact_samples": 197,
+      "ever_disallowed": true
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_4/sphere": {
+      "samples": 1723,
+      "max_penetration": 0.00042532291263341904,
+      "max_force": 370.9573669433594,
+      "allowed": true,
+      "allowed_contact_samples": 1723,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    },
+    "/World/VisualArena/Floor | /World/envs/env_0/Robot/right_ankle_roll_link/collisions/mesh_5/sphere": {
+      "samples": 1729,
+      "max_penetration": 3.626476973295212e-05,
+      "max_force": 3.4774932861328125,
+      "allowed": true,
+      "allowed_contact_samples": 1729,
+      "disallowed_contact_samples": 0,
+      "ever_disallowed": false
+    }
+  },
+  "loaded_allowed_contact_slip_mps": {
+    "samples": 8137,
+    "mean": 0.002096949854700623,
+    "max": 0.0955478112100189
+  },
+  "scope": "Actual contact reports, not full swept-volume/tunneling proof",
+  "audit_geometry_version": 2,
+  "contact_policy_version": 3,
+  "swept_geometry": {
+    "steps": 2800,
+    "intermediate_samples": 5946,
+    "coverage_gap_steps": 0,
+    "forbidden_intermediate_overlap_steps": 0,
+    "maximum_intermediate_penetration_m": 0.0009122700455265476,
+    "sample_spacing_bound_m": 0.0025,
+    "maximum_subdivisions": 64,
+    "total_wall_ms": 1985.8616349997646,
+    "contact_policy_version": 3,
+    "scope": "Sampled geodesic joint-state swept collision check between actual integrator states; not a mathematical continuous-collision proof. Coverage gaps prevent acceptance.",
+    "maximum_sphere_pose_crosscheck_error_m": 1.3571905502338952e-06,
+    "runtime_geometry_pose_validated": true
+  }
+}

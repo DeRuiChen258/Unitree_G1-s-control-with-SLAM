@@ -1,5 +1,30 @@
-# Object file
+# Build & native artifacts
+build*/
+.deps/
 *.o
-
-# Ada Library Information
+*.a
+*.so
 *.ali
+
+# Python & test caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local runtime logs & agent scratch
+logs/
+.agent/
+
+# Bulky raw simulation sensor/per-step streams (videos, GIFs, and summary/eval JSONs remain tracked)
+*.bin
+*.osa
+*.mjb
+results/runs/**/control.jsonl
+results/runs/**/evaluation.jsonl
+results/runs/**/planning.jsonl
+results/runs/**/proprioception.jsonl
+results/runs/**/performance.jsonl
+results/runs/**/contacts.jsonl
+results/runs/**/physics.jsonl
+results/runs/**/observed_map.npy

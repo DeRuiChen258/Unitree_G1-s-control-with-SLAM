@@ -1,0 +1,62 @@
+{
+  "scope": "Recorded issued body references compared with accepted observed step; encoders only, no evaluator state",
+  "records": [
+    {
+      "time": 8.3,
+      "body_yaw_reference": -0.2626237527982673,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.27814483642578125,
+      "right_hip_yaw_rad": 0.2232874631881714
+    },
+    {
+      "time": 9.0,
+      "body_yaw_reference": -0.5288376485690701,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.28058740496635437,
+      "right_hip_yaw_rad": 0.45097923278808594
+    },
+    {
+      "time": 9.6,
+      "body_yaw_reference": -0.7513834539027622,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.36459237337112427,
+      "right_hip_yaw_rad": 0.42618420720100403
+    },
+    {
+      "time": 9.8,
+      "body_yaw_reference": -0.7570804317406964,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.4514865577220917,
+      "right_hip_yaw_rad": 0.47250935435295105
+    },
+    {
+      "time": 10.0,
+      "body_yaw_reference": -1.3435911041439366,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.4720325171947479,
+      "right_hip_yaw_rad": 0.7426533699035645
+    },
+    {
+      "time": 10.26,
+      "body_yaw_reference": -1.320959445915097,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.5244927406311035,
+      "right_hip_yaw_rad": 1.1192325353622437
+    },
+    {
+      "time": 10.4,
+      "body_yaw_reference": -1.393248560553527,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.5246371626853943,
+      "right_hip_yaw_rad": 1.2097673416137695
+    },
+    {
+      "time": 11.0,
+      "body_yaw_reference": -1.4395044381535556,
+      "accepted_step_heading_at_start": -0.2626237527982673,
+      "right_hip_roll_rad": 0.25769346952438354,
+      "right_hip_yaw_rad": 1.5652570724487305
+    }
+  ],
+  "finding": "Visual frontier direction replaced body target during a still-active accepted step. At10s body target -1.34359rad versus accepted -0.262624rad."
+}

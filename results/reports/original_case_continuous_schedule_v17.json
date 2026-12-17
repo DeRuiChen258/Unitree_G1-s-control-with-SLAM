@@ -1,0 +1,25 @@
+{
+  "scope": "Original normal-cadence execution after camera-confirmed first stair; physical result pending",
+  "behavior": "One epoch, original constructor event scheduling nodes, original1.4s ascent/1.6s descent selection and.65 swing fraction; no per-step settle/restart/low-velocity gate. Original initial settle and.28/.50 startup movements remain.",
+  "vision": "Only fresh map-validated observed targets are queued. Unknown future treads are not synthesized. Accepted events remain fixed in the original case frame.",
+  "source_unchanged": [
+    "quintic",
+    "plan",
+    "build_preview",
+    "step",
+    "InverseDynamics.solve",
+    "Robot.apply",
+    "original gait configuration"
+  ],
+  "tests": {
+    "original_constructor_schedule_and_sequence": 3,
+    "total": 189,
+    "asan": 8,
+    "static_privilege": "PASS",
+    "native_motion_hashes": "PASS",
+    "current_user_source_files": "MATCH"
+  },
+  "run": "results/runs/original_case_continuous_normal_ten_stairs_seed702_v17",
+  "full_system_acceptance": false,
+  "physical_result": "FAIL 4.31s/one measured preparation landing, tilt.701228rad; normal clock restored but motion not passed. Original FK/dynamics numeric pipeline exactly matches official mj_forward on7 dynamic observations."
+}

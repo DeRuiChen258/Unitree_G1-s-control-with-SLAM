@@ -1,0 +1,144 @@
+{
+  "scope": "visual_action_fusion_centroidal_mpc_wbc_closed_loop",
+  "started_utc": "2026-12-17T06:12:34.530197+00:00",
+  "ended_utc": "2026-12-17T06:14:34.519054+00:00",
+  "seed": 702,
+  "run_id": "task07_rgb_loss_v162_702",
+  "observation_probe": false,
+  "control_steps": 9000,
+  "failure": {
+    "type": "TimeoutError",
+    "message": "Mission task07 did not complete within 45.0 simulated seconds",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 515, in main\n    raise TimeoutError(f\"Mission {a.mission} did not complete within {a.seconds} simulated seconds\")\nTimeoutError: Mission task07 did not complete within 45.0 simulated seconds\n"
+  },
+  "evaluation": {
+    "samples": 18000,
+    "max_tilt_rad": 0.10100149363279343,
+    "minimum_base_height": 0.7494996190071106,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 18000,
+      "pass_limits": true,
+      "peak_excess": {
+        "position_rad": 0.0,
+        "velocity_radps": 0.0,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 0,
+        "velocity": 0,
+        "torque": 0
+      },
+      "first_violation": null
+    }
+  },
+  "vision_frames": 563,
+  "vision_updates": 555,
+  "completed_steps": 29,
+  "mission": "task07",
+  "controller_declared_complete": false,
+  "launch_provenance_sha256": "8c7c560807fb6542a38ae5f0c2230a9b693001db066e90e37ace94528063a932",
+  "performance": {
+    "scope": "Observed wall time in the instrumented simulation loop; no hard realtime claim. Includes audit/recording overhead; excludes startup and teardown.",
+    "completed_physics_steps": 18000,
+    "simulated_seconds": 45.0,
+    "loop_wall_seconds": 110.49333610699999,
+    "real_time_factor": 0.4072643797850643,
+    "configured_physics_hz": 400.0,
+    "configured_control_hz": 200.0,
+    "sample_capacity_per_stage": 18000,
+    "stages": {
+      "control_sensor_input": {
+        "samples": 9000,
+        "p50_ms": 0.20334250000075826,
+        "p95_ms": 1.0706679499890013,
+        "p99_ms": 1.5794964299976775,
+        "maximum_ms": 489.3848150000082,
+        "total_ms": 4018.493108001394,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "control_work": {
+        "samples": 9000,
+        "p50_ms": 3.3450505000018893,
+        "p95_ms": 9.737526150020415,
+        "p99_ms": 26.43418854000892,
+        "maximum_ms": 274.60831599999835,
+        "total_ms": 47082.95214300064,
+        "deadline_ms": 5.0,
+        "deadline_exceedances": 1477
+      },
+      "vision_capture_submit": {
+        "samples": 1125,
+        "p50_ms": 2.6716680000049564,
+        "p95_ms": 3.8847527999962495,
+        "p99_ms": 4.315353319998962,
+        "maximum_ms": 488.3160570000058,
+        "total_ms": 2798.6895039998244,
+        "deadline_ms": 80.0,
+        "deadline_exceedances": 1
+      },
+      "actuator_bridge": {
+        "samples": 18000,
+        "p50_ms": 0.1691959999945425,
+        "p95_ms": 0.8363050000056659,
+        "p99_ms": 1.1480416399984925,
+        "maximum_ms": 1.860710999977755,
+        "total_ms": 4796.017620999265,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "physics_and_render": {
+        "samples": 18000,
+        "p50_ms": 0.22268299998984276,
+        "p95_ms": 0.35583424998932855,
+        "p99_ms": 0.5774055999977177,
+        "maximum_ms": 895.0793110000035,
+        "total_ms": 5346.03679299937,
+        "deadline_ms": 2.5,
+        "deadline_exceedances": 2
+      },
+      "independent_evaluation": {
+        "samples": 18000,
+        "p50_ms": 2.090070999997806,
+        "p95_ms": 3.243288849995451,
+        "p99_ms": 3.809918020000963,
+        "maximum_ms": 6.1467950000064775,
+        "total_ms": 41143.48752899912,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "video_acquisition_encode": {
+        "samples": 1125,
+        "p50_ms": 3.46148899998866,
+        "p95_ms": 4.568547399998124,
+        "p99_ms": 5.023372000005111,
+        "maximum_ms": 799.5592399999936,
+        "total_ms": 4732.4713109999975,
+        "deadline_ms": 40.0,
+        "deadline_exceedances": 1
+      },
+      "physics_loop_total": {
+        "samples": 18000,
+        "p50_ms": 5.129855500001668,
+        "p95_ms": 14.456821499995694,
+        "p99_ms": 23.740285289998965,
+        "maximum_ms": 2689.2231930000034,
+        "total_ms": 110335.6013189994,
+        "deadline_ms": 2.5,
+        "deadline_exceedances": 13475
+      },
+      "control_start_interval": {
+        "samples": 8999,
+        "p50_ms": 9.467769000025328,
+        "p95_ms": 20.167220399997632,
+        "p99_ms": 35.38759203999491,
+        "maximum_ms": 2697.5467490000115,
+        "total_ms": 110484.096235,
+        "deadline_ms": 5.0,
+        "deadline_exceedances": 8999
+      }
+    }
+  },
+  "mission_tasks_01_07_pass": false
+}

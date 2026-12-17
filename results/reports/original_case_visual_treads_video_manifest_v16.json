@@ -1,0 +1,55 @@
+{
+  "scope": "Five retained actual body videos/process frames; all failed motion, no synthetic motion",
+  "records": [
+    {
+      "seed": 701,
+      "body_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/original_case_observed_tread_centres_ten_stairs_seed701_v16/body.mp4",
+      "process_image": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/figures/wbc_stairs/original_case_observed_tread_centres_seed701_v16_frames/process_frames.png",
+      "sha256": "f8a537ac87366c43fa6389bc8007c3101ef2b3d3bb341cd97db0a0746837ae38",
+      "full_decode_pass": true,
+      "body_visibility_review": "PASS sampled: six actual decoded frames inspected. Entire G1 head/hands/separate legs/feet remain in frame with stair terrain; normal self-occlusion possible. Failed motion is preserved. This is sampled framing review, not successful locomotion.",
+      "duration_s": 11.4,
+      "motion_physics_pass": false
+    },
+    {
+      "seed": 702,
+      "body_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/original_case_observed_tread_centres_ten_stairs_seed702_v16/body.mp4",
+      "process_image": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/figures/wbc_stairs/original_case_observed_tread_centres_seed702_v16_frames/process_frames.png",
+      "sha256": "2393e31a88757b8cb1bccdfb6ce7bc4ffcffe1a08e55070fd32dc50cee9b6fc6",
+      "full_decode_pass": true,
+      "body_visibility_review": "PASS sampled: six actual decoded frames inspected. Entire G1 head/hands/separate legs/feet remain in frame with stair terrain; normal self-occlusion possible. Failed motion is preserved. This is sampled framing review, not successful locomotion.",
+      "duration_s": 12.48,
+      "motion_physics_pass": false
+    },
+    {
+      "seed": 703,
+      "body_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/original_case_observed_tread_centres_ten_stairs_seed703_v16/body.mp4",
+      "process_image": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/figures/wbc_stairs/original_case_observed_tread_centres_seed703_v16_frames/process_frames.png",
+      "sha256": "9a28ddf344ee75c68e7066b95ed983e186579f3b2174419e75b5d6405ecbb10b",
+      "full_decode_pass": true,
+      "body_visibility_review": "PASS sampled: six actual decoded frames inspected. Entire G1 head/hands/separate legs/feet remain in frame with stair terrain; normal self-occlusion possible. Failed motion is preserved. This is sampled framing review, not successful locomotion.",
+      "duration_s": 13.92,
+      "motion_physics_pass": false
+    },
+    {
+      "seed": 704,
+      "body_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/original_case_observed_tread_centres_ten_stairs_seed704_v16/body.mp4",
+      "process_image": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/figures/wbc_stairs/original_case_observed_tread_centres_seed704_v16_frames/process_frames.png",
+      "sha256": "4b92f85093760b817454a1a6f282ba04fc4161279eebdb951cd63f793eca85af",
+      "full_decode_pass": true,
+      "body_visibility_review": "PASS sampled: six actual decoded frames inspected. Entire G1 head/hands/separate legs/feet remain in frame with stair terrain; normal self-occlusion possible. Failed motion is preserved. This is sampled framing review, not successful locomotion.",
+      "duration_s": 11.32,
+      "motion_physics_pass": false
+    },
+    {
+      "seed": 705,
+      "body_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/original_case_observed_tread_centres_ten_stairs_seed705_v16/body.mp4",
+      "process_image": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/figures/wbc_stairs/original_case_observed_tread_centres_seed705_v16_frames/process_frames.png",
+      "sha256": "1c7444c86e5632d366053499ff86d6a3c6a2bbb4a4880133d5a0db4715199e25",
+      "full_decode_pass": true,
+      "body_visibility_review": "PASS sampled: six actual decoded frames inspected. Entire G1 head/hands/separate legs/feet remain in frame with stair terrain; normal self-occlusion possible. Failed motion is preserved. This is sampled framing review, not successful locomotion.",
+      "duration_s": 10.4,
+      "motion_physics_pass": false
+    }
+  ]
+}

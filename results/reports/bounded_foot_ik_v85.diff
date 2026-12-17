@@ -1,0 +1,98 @@
+--- v84/kinematics.cpp
++++ v85/kinematics.cpp
+@@ -12,35 +12,69 @@
+     for(int i=0;i<nu();++i)if(names[i].find(prefix)==0&&
+         (names[i].find("hip_")!=std::string::npos||names[i].find("knee_")!=std::string::npos||names[i].find("ankle_")!=std::string::npos))leg.push_back(i);
+     if(leg.size()!=6)throw std::logic_error("G1 leg IK joint set");
+-    auto* d=work.get();int body=feet_[side];FootIkResult out;
+-    for(int iteration=0;iteration<100;++iteration){
++    auto* d=work.get();int body=feet_[side];FootIkResult out;const Vec original=joint_positions();
++    auto error=[&](V3& point,V3& linear,V3& angular){
+         mj_kinematics(model_,d);mj_comPos(model_,d);
+         M3 R=Eigen::Map<const Eigen::Matrix<double,3,3,Eigen::RowMajor>>(d->xmat+9*body);
+-        V3 point=Eigen::Map<const V3>(d->xpos+3*body)+R*V3(.035,0,-.035);
+-        V3 error=target-point;V3 angular=Eigen::AngleAxisd(desired*R.transpose()).angle()*Eigen::AngleAxisd(desired*R.transpose()).axis();
+-        out.position_error=error.norm();out.rotation_error=angular.norm();out.iterations=iteration+1;
+-        if(error.norm()<.003&&angular.norm()<.025)break;
+-        Eigen::Matrix<double,3,Eigen::Dynamic,Eigen::RowMajor> jp(3,nv()),jr(3,nv());
+-        mj_jac(model_,d,jp.data(),jr.data(),point.data(),body);
+-        Eigen::Matrix<double,6,6> J;Eigen::Matrix<double,6,1> rhs;rhs<<error,.2*angular;
+-        for(int j=0;j<6;++j){J.col(j).head<3>()=jp.col(vi_[leg[j]]);J.col(j).tail<3>()=.2*jr.col(vi_[leg[j]]);}
+-        Eigen::Matrix<double,6,1> step=J.transpose()*(J*J.transpose()+Eigen::Matrix<double,6,6>::Identity()*1e-5).ldlt().solve(rhs);
+-        if(!step.allFinite())break;double scale=std::min(1.,.12/std::max(.12,step.cwiseAbs().maxCoeff()));
+-        for(int j=0;j<6;++j){int i=leg[j],joint=joints_[i];
+-            d->qpos[qi_[i]]=std::clamp(d->qpos[qi_[i]]+scale*step[j],model_->jnt_range[2*joint]+.005,model_->jnt_range[2*joint+1]-.005);}
++        point=Eigen::Map<const V3>(d->xpos+3*body)+R*V3(.035,0,-.035);
++        linear=target-point;Eigen::AngleAxisd rotation(desired*R.transpose());angular=rotation.angle()*rotation.axis();
++        return linear.squaredNorm()+.04*angular.squaredNorm();
++    };
++    FootIkResult best;double best_merit=1e20;int total_iterations=0;
++    // A nearly straight knee can select the backward-bending local branch.
++    // Retry bounded, bent-knee seeds only inside this private FK workspace.
++    for(int attempt=0;attempt<3;++attempt){
++        mj_copyData(work.get(),model_,data_);
++        if(attempt){double bend=attempt==1?.6:1.;
++            for(int i:leg){int joint=joints_[i];double seed=original[i];
++                if(names[i].find("hip_pitch")!=std::string::npos)seed=-.5*bend;
++                if(names[i].find("knee_")!=std::string::npos)seed=bend;
++                if(names[i].find("ankle_pitch")!=std::string::npos)seed=-.5*bend;
++                d->qpos[qi_[i]]=std::clamp(seed,model_->jnt_range[2*joint]+.005,model_->jnt_range[2*joint+1]-.005);
++            }
++        }
++        ActiveSetQp bounded_step;
++        for(int iteration=0;iteration<100;++iteration){
++            ++total_iterations;V3 point,linear,angular;double merit=error(point,linear,angular);
++            if(linear.norm()<.003&&angular.norm()<.025)break;
++            Eigen::Matrix<double,3,Eigen::Dynamic,Eigen::RowMajor> jp(3,nv()),jr(3,nv());
++            mj_jac(model_,d,jp.data(),jr.data(),point.data(),body);
++            Mat J(6,6);Vec rhs(6),angles(6),lower(6),upper(6);rhs<<linear,.2*angular;
++            for(int j=0;j<6;++j){int i=leg[j],joint=joints_[i];
++                J.col(j).head<3>()=jp.col(vi_[i]);J.col(j).tail<3>()=.2*jr.col(vi_[i]);
++                angles[j]=d->qpos[qi_[i]];
++                lower[j]=std::max(-.12,model_->jnt_range[2*joint]+.005-angles[j]);
++                upper[j]=std::min(.12,model_->jnt_range[2*joint+1]-.005-angles[j]);
++            }
++            if((lower.array()>upper.array()).any())break;
++            QpResult local=bounded_step.solve(J.transpose()*J+Mat::Identity(6,6)*1e-5,-J.transpose()*rhs,
++                Mat::Identity(6,6),lower,upper,1e-8,.02);
++            if(!local.valid)break;
++            bool accepted=false;
++            for(double scale:{1.,.5,.25,.125,.0625}){
++                for(int j=0;j<6;++j)d->qpos[qi_[leg[j]]]=angles[j]+scale*local.x[j];
++                V3 p,e,a;double trial=error(p,e,a);
++                if(trial<merit-1e-12){accepted=true;break;}
++            }
++            if(!accepted){
++                for(int j=0;j<6;++j)d->qpos[qi_[leg[j]]]=angles[j];
++                break;
++            }
++        }
++        V3 point,linear,angular;double merit=error(point,linear,angular);
++        out.position_error=linear.norm();out.rotation_error=angular.norm();
++        out.base_position=Eigen::Map<const V3>(d->qpos);
++        out.pelvis=Eigen::Map<const Eigen::Matrix<double,3,3,Eigen::RowMajor>>(d->xmat+9*pelvis_);
++        out.torso=Eigen::Map<const Eigen::Matrix<double,3,3,Eigen::RowMajor>>(d->xmat+9*torso_);
++        out.joints=original;out.minimum_margin=1e20;
++        for(int i:leg){out.joints[i]=d->qpos[qi_[i]];int joint=joints_[i];
++            out.minimum_margin=std::min(out.minimum_margin,std::min(out.joints[i]-model_->jnt_range[2*joint],model_->jnt_range[2*joint+1]-out.joints[i]));}
++        out.valid=out.position_error<.004&&out.rotation_error<.035&&out.minimum_margin>.0049;
++        if((out.valid&&!best.valid)||(out.valid&&best.valid&&out.minimum_margin>best.minimum_margin)
++            ||(!out.valid&&!best.valid&&merit<best_merit)){best=out;best_merit=merit;}
++        if(best.valid&&best.minimum_margin>.04)break;
+     }
+-    mj_kinematics(model_,d);mj_comPos(model_,d);
+-    M3 final_rotation=Eigen::Map<const Eigen::Matrix<double,3,3,Eigen::RowMajor>>(d->xmat+9*body);
+-    V3 final_point=Eigen::Map<const V3>(d->xpos+3*body)+final_rotation*V3(.035,0,-.035);
+-    out.position_error=(target-final_point).norm();out.rotation_error=Eigen::AngleAxisd(desired*final_rotation.transpose()).angle();
+-    out.base_position=Eigen::Map<const V3>(d->qpos);
+-    out.pelvis=Eigen::Map<const Eigen::Matrix<double,3,3,Eigen::RowMajor>>(d->xmat+9*pelvis_);
+-    out.torso=Eigen::Map<const Eigen::Matrix<double,3,3,Eigen::RowMajor>>(d->xmat+9*torso_);
+-    out.joints=joint_positions();out.minimum_margin=1e20;
+-    for(int i:leg){out.joints[i]=d->qpos[qi_[i]];int joint=joints_[i];
+-        out.minimum_margin=std::min(out.minimum_margin,std::min(out.joints[i]-model_->jnt_range[2*joint],model_->jnt_range[2*joint+1]-out.joints[i]));}
+-    out.valid=out.position_error<.004&&out.rotation_error<.035&&out.minimum_margin>.0049;
+-    return out;
++    best.iterations=total_iterations;return best;
+ }
+ FootIkResult RigidModel::stance_ik(const V3& target_com,const Eigen::Matrix<double,2,3>& feet,
+                                   const std::vector<M3>& rotations,const M3& pelvis)const{

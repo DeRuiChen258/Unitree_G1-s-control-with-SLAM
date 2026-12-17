@@ -1,0 +1,36 @@
+{
+  "id": "newton_planar_zero_miss_v1",
+  "scope": "Ideal undistorted pinhole renderer only; not a hardware depth contract",
+  "depth": "distance_to_image_plane, optical z in metres",
+  "zero": "Ray miss within radial far clipping range; explicit opt-in only",
+  "invalid": "NaN, infinity, negative and undeclared zero remain unknown. Fault injection must preserve this distinction.",
+  "clipping_behavior": "none",
+  "backface_culling": false,
+  "radial_far_m": {
+    "head": 15.0,
+    "terrain": 6.0,
+    "policy": 6.0
+  },
+  "sources": [
+    {
+      "package": "isaaclab_newton",
+      "relative": "renderers/newton_warp_renderer_cfg.py",
+      "sha256": "c880c72096e1ddf279a3c85071a005f3b18fa5922568aaf4e30e4fa5c520d188"
+    },
+    {
+      "package": "isaaclab_newton",
+      "relative": "renderers/newton_warp_renderer.py",
+      "sha256": "3f089b2e91c7372845ee35ea191cbbfce3979294ea6b705d12881b08e156b4fd"
+    },
+    {
+      "package": "newton",
+      "relative": "_src/sensors/warp_raytrace/render.py",
+      "sha256": "74fea2316eef178981dfa4fe78c30a5a77bf1884598503b5e9a8d209476a26bd"
+    },
+    {
+      "package": "newton",
+      "relative": "_src/sensors/warp_raytrace/camera_utils.py",
+      "sha256": "b929e6e78070cf647a56a5e3fcfac098d93106320277b416ecf670d0ba963fe9"
+    }
+  ]
+}

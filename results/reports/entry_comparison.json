@@ -1,0 +1,230 @@
+[
+  {
+    "version": 59,
+    "errors_mm": [
+      [
+        -0.45610954437691476,
+        2.9804559790887613
+      ],
+      [
+        15.625902191928276,
+        -3.651950746470192
+      ]
+    ],
+    "distance_mm": [
+      3.015154019243074,
+      16.04697988926119
+    ],
+    "prefix_sha256": "4cc1a7d74832ef874bdc94a6ea37c9bf065a82379a0319721f86e02f86f66bc9",
+    "matches_v59": true,
+    "second_trim_s": null,
+    "repeated_references": 4,
+    "duration_s": 25.855,
+    "max_pen_mm": 16.804463433635455,
+    "checks": {
+      "source_function_completed": false,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "source_joint_limits": false,
+      "penetration_4mm": false,
+      "tilt_0_7rad": false,
+      "no_forbidden_contacts": false,
+      "no_external_forces": true
+    },
+    "strict_motion_pass": false,
+    "frames": 647,
+    "body": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v59/body.mp4",
+    "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v59_frames/process_frames.png",
+    "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v59_frames/terminal_frames.png"
+  },
+  {
+    "version": 60,
+    "errors_mm": [
+      [
+        -0.45610954437691476,
+        2.9804559790887613
+      ],
+      [
+        -9.299381952825314,
+        -11.76052637456508
+      ]
+    ],
+    "distance_mm": [
+      3.015154019243074,
+      14.99294785261971
+    ],
+    "prefix_sha256": "4cc1a7d74832ef874bdc94a6ea37c9bf065a82379a0319721f86e02f86f66bc9",
+    "matches_v59": true,
+    "second_trim_s": 20.945000000000118,
+    "repeated_references": 6,
+    "duration_s": 25.475,
+    "max_pen_mm": 26.78552327002454,
+    "checks": {
+      "source_function_completed": false,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "source_joint_limits": false,
+      "penetration_4mm": false,
+      "tilt_0_7rad": false,
+      "no_forbidden_contacts": false,
+      "no_external_forces": true
+    },
+    "strict_motion_pass": false,
+    "frames": 637,
+    "body": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v60/body.mp4",
+    "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v60_frames/process_frames.png",
+    "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v60_frames/terminal_frames.png"
+  },
+  {
+    "version": 61,
+    "errors_mm": [
+      [
+        -0.45610954437691476,
+        2.9804559790887613
+      ],
+      [
+        6.166720653661528,
+        25.327780842067646
+      ]
+    ],
+    "distance_mm": [
+      3.015154019243074,
+      26.067698901209223
+    ],
+    "prefix_sha256": "4cc1a7d74832ef874bdc94a6ea37c9bf065a82379a0319721f86e02f86f66bc9",
+    "matches_v59": true,
+    "second_trim_s": 20.945000000000118,
+    "repeated_references": 5,
+    "duration_s": 25.39,
+    "max_pen_mm": 15.844337646346355,
+    "checks": {
+      "source_function_completed": false,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "source_joint_limits": false,
+      "penetration_4mm": false,
+      "tilt_0_7rad": false,
+      "no_forbidden_contacts": false,
+      "no_external_forces": true
+    },
+    "strict_motion_pass": false,
+    "frames": 635,
+    "body": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v61/body.mp4",
+    "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v61_frames/process_frames.png",
+    "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v61_frames/terminal_frames.png"
+  },
+  {
+    "version": 62,
+    "errors_mm": [
+      [
+        -0.45610954437691476,
+        2.9804559790887613
+      ],
+      [
+        0.5666894568054914,
+        -6.789923240609147
+      ]
+    ],
+    "distance_mm": [
+      3.015154019243074,
+      6.813530256322248
+    ],
+    "prefix_sha256": "4cc1a7d74832ef874bdc94a6ea37c9bf065a82379a0319721f86e02f86f66bc9",
+    "matches_v59": true,
+    "second_trim_s": 20.945000000000118,
+    "repeated_references": 4,
+    "duration_s": 24.095,
+    "max_pen_mm": 12.576223110802813,
+    "checks": {
+      "source_function_completed": false,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "source_joint_limits": false,
+      "penetration_4mm": false,
+      "tilt_0_7rad": false,
+      "no_forbidden_contacts": false,
+      "no_external_forces": true
+    },
+    "strict_motion_pass": false,
+    "frames": 603,
+    "body": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v62/body.mp4",
+    "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v62_frames/process_frames.png",
+    "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v62_frames/terminal_frames.png"
+  },
+  {
+    "version": 63,
+    "errors_mm": [
+      [
+        -0.45610954437691476,
+        2.9804559790887613
+      ],
+      [
+        -5.881024314975392,
+        -5.2159805939386015
+      ]
+    ],
+    "distance_mm": [
+      3.015154019243074,
+      7.860846045412406
+    ],
+    "prefix_sha256": "4cc1a7d74832ef874bdc94a6ea37c9bf065a82379a0319721f86e02f86f66bc9",
+    "matches_v59": true,
+    "second_trim_s": 20.945000000000118,
+    "repeated_references": 5,
+    "duration_s": 25.64,
+    "max_pen_mm": 22.845370742912355,
+    "checks": {
+      "source_function_completed": false,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "source_joint_limits": false,
+      "penetration_4mm": false,
+      "tilt_0_7rad": false,
+      "no_forbidden_contacts": false,
+      "no_external_forces": true
+    },
+    "strict_motion_pass": false,
+    "frames": 641,
+    "body": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v63/body.mp4",
+    "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v63_frames/process_frames.png",
+    "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v63_frames/terminal_frames.png"
+  },
+  {
+    "version": 64,
+    "errors_mm": [
+      [
+        -0.45610954437691476,
+        2.9804559790887613
+      ],
+      [
+        -14.362897438735978,
+        10.825359528366164
+      ]
+    ],
+    "distance_mm": [
+      3.015154019243074,
+      17.985583998136857
+    ],
+    "prefix_sha256": "4cc1a7d74832ef874bdc94a6ea37c9bf065a82379a0319721f86e02f86f66bc9",
+    "matches_v59": true,
+    "second_trim_s": 20.945000000000118,
+    "repeated_references": 4,
+    "duration_s": 25.625,
+    "max_pen_mm": 24.518311516808335,
+    "checks": {
+      "source_function_completed": false,
+      "ten_up_surfaces_loaded": true,
+      "nine_down_surfaces_loaded": false,
+      "source_joint_limits": false,
+      "penetration_4mm": false,
+      "tilt_0_7rad": false,
+      "no_forbidden_contacts": false,
+      "no_external_forces": true
+    },
+    "strict_motion_pass": false,
+    "frames": 641,
+    "body": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/runs/entry_pair_source_course_seed702_v64/body.mp4",
+    "process": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v64_frames/process_frames.png",
+    "terminal": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/figures/wbc_stairs/entry_pair_source_course_seed702_v64_frames/terminal_frames.png"
+  }
+]

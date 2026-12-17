@@ -1,0 +1,1600 @@
+[
+  {
+    "timestamp": 0.0,
+    "camera": "head",
+    "position_error_m": 8.462986974108425e-08,
+    "orientation_error_rad": 1.7471055933325516e-07,
+    "actual_camera_position": [
+      0.11695444583892822,
+      0.1272730529308319,
+      1.1322022676467896
+    ],
+    "clear_floor_roi_samples": 106,
+    "clear_floor_roi_rmse_m": 0.04099816828966141,
+    "clear_floor_roi_p95_abs_error_m": 0.07133770734071732
+  },
+  {
+    "timestamp": 0.0,
+    "camera": "terrain",
+    "position_error_m": 1.8265955972347136e-08,
+    "orientation_error_rad": 1.440213095686248e-07,
+    "actual_camera_position": [
+      0.14087839424610138,
+      0.1258973330259323,
+      0.8082021474838257
+    ],
+    "clear_floor_roi_samples": 693,
+    "clear_floor_roi_rmse_m": 0.0180563535541296,
+    "clear_floor_roi_p95_abs_error_m": 0.05584045872092247
+  },
+  {
+    "timestamp": 0.0,
+    "camera": "policy",
+    "position_error_m": 5.2241885126758486e-08,
+    "orientation_error_rad": 9.772571506241922e-08,
+    "actual_camera_position": [
+      0.117528535425663,
+      0.13725657761096954,
+      1.270005226135254
+    ],
+    "clear_floor_roi_samples": 10,
+    "clear_floor_roi_rmse_m": 0.025573605671525,
+    "clear_floor_roi_p95_abs_error_m": 0.048827871680259705
+  },
+  {
+    "timestamp": 0.08,
+    "camera": "head",
+    "position_error_m": 1.5388779423832027e-07,
+    "orientation_error_rad": 1.5007480775540504e-07,
+    "actual_camera_position": [
+      0.12415917962789536,
+      0.12762463092803955,
+      1.1263315677642822
+    ],
+    "clear_floor_roi_samples": 125,
+    "clear_floor_roi_rmse_m": 0.040400441735982895,
+    "clear_floor_roi_p95_abs_error_m": 0.0713375061750412
+  },
+  {
+    "timestamp": 0.08,
+    "camera": "terrain",
+    "position_error_m": 1.8678436802812342e-08,
+    "orientation_error_rad": 7.896848296844236e-08,
+    "actual_camera_position": [
+      0.13630028069019318,
+      0.12318015098571777,
+      0.7962669730186462
+    ],
+    "clear_floor_roi_samples": 691,
+    "clear_floor_roi_rmse_m": 0.015086689963936806,
+    "clear_floor_roi_p95_abs_error_m": 0.04272874444723129
+  },
+  {
+    "timestamp": 0.08,
+    "camera": "policy",
+    "position_error_m": 1.7257040855580342e-07,
+    "orientation_error_rad": 1.3299787651232958e-07,
+    "actual_camera_position": [
+      0.12958912551403046,
+      0.13949038088321686,
+      1.2638792991638184
+    ],
+    "clear_floor_roi_samples": 9,
+    "clear_floor_roi_rmse_m": 0.016452020034193993,
+    "clear_floor_roi_p95_abs_error_m": 0.029047448188066483
+  },
+  {
+    "timestamp": 0.16,
+    "camera": "head",
+    "position_error_m": 3.669384689984019e-08,
+    "orientation_error_rad": 1.1045600842086381e-07,
+    "actual_camera_position": [
+      0.12608946859836578,
+      0.12601792812347412,
+      1.1267677545547485
+    ],
+    "clear_floor_roi_samples": 121,
+    "clear_floor_roi_rmse_m": 0.0387285090982914,
+    "clear_floor_roi_p95_abs_error_m": 0.07133783400058746
+  },
+  {
+    "timestamp": 0.16,
+    "camera": "terrain",
+    "position_error_m": 2.0540323039982143e-08,
+    "orientation_error_rad": 1.378170972393545e-07,
+    "actual_camera_position": [
+      0.1400189846754074,
+      0.12040501087903976,
+      0.7946547865867615
+    ],
+    "clear_floor_roi_samples": 682,
+    "clear_floor_roi_rmse_m": 0.014952825382351875,
+    "clear_floor_roi_p95_abs_error_m": 0.04273296520113945
+  },
+  {
+    "timestamp": 0.16,
+    "camera": "policy",
+    "position_error_m": 5.3357888396899804e-08,
+    "orientation_error_rad": 8.273632363830786e-08,
+    "actual_camera_position": [
+      0.13074137270450592,
+      0.13873536884784698,
+      1.264267921447754
+    ],
+    "clear_floor_roi_samples": 9,
+    "clear_floor_roi_rmse_m": 0.020925216376781464,
+    "clear_floor_roi_p95_abs_error_m": 0.040235694497823715
+  },
+  {
+    "timestamp": 0.24,
+    "camera": "head",
+    "position_error_m": 1.7034905168457493e-07,
+    "orientation_error_rad": 5.497886428560198e-08,
+    "actual_camera_position": [
+      0.13078945875167847,
+      0.11424389481544495,
+      1.121528148651123
+    ],
+    "clear_floor_roi_samples": 114,
+    "clear_floor_roi_rmse_m": 0.04038715362548828,
+    "clear_floor_roi_p95_abs_error_m": 0.07133784890174866
+  },
+  {
+    "timestamp": 0.24,
+    "camera": "terrain",
+    "position_error_m": 2.112167012699179e-08,
+    "orientation_error_rad": 1.4481354082792255e-07,
+    "actual_camera_position": [
+      0.14758507907390594,
+      0.11265065521001816,
+      0.7892361879348755
+    ],
+    "clear_floor_roi_samples": 676,
+    "clear_floor_roi_rmse_m": 0.014755133539438248,
+    "clear_floor_roi_p95_abs_error_m": 0.04507507011294365
+  },
+  {
+    "timestamp": 0.24,
+    "camera": "policy",
+    "position_error_m": 1.8700484385647444e-07,
+    "orientation_error_rad": 1.5084121590108316e-07,
+    "actual_camera_position": [
+      0.13406221568584442,
+      0.12454064190387726,
+      1.259270429611206
+    ],
+    "clear_floor_roi_samples": 9,
+    "clear_floor_roi_rmse_m": 0.019572345539927483,
+    "clear_floor_roi_p95_abs_error_m": 0.039360444992780685
+  },
+  {
+    "timestamp": 0.32,
+    "camera": "head",
+    "position_error_m": 5.8036523112412187e-08,
+    "orientation_error_rad": 1.6332923215243265e-07,
+    "actual_camera_position": [
+      0.14577935636043549,
+      0.09933169931173325,
+      1.1165435314178467
+    ],
+    "clear_floor_roi_samples": 123,
+    "clear_floor_roi_rmse_m": 0.03915496915578842,
+    "clear_floor_roi_p95_abs_error_m": 0.07133786380290985
+  },
+  {
+    "timestamp": 0.32,
+    "camera": "terrain",
+    "position_error_m": 6.472114845674251e-08,
+    "orientation_error_rad": 1.0494689084519932e-07,
+    "actual_camera_position": [
+      0.1591096967458725,
+      0.10563110560178757,
+      0.7847062349319458
+    ],
+    "clear_floor_roi_samples": 683,
+    "clear_floor_roi_rmse_m": 0.015066737309098244,
+    "clear_floor_roi_p95_abs_error_m": 0.0491134338080883
+  },
+  {
+    "timestamp": 0.32,
+    "camera": "policy",
+    "position_error_m": 1.2539632116466997e-07,
+    "orientation_error_rad": 1.3420264501820336e-07,
+    "actual_camera_position": [
+      0.15026257932186127,
+      0.10531897097826004,
+      1.2545063495635986
+    ],
+    "clear_floor_roi_samples": 10,
+    "clear_floor_roi_rmse_m": 0.013479438610374928,
+    "clear_floor_roi_p95_abs_error_m": 0.028343651443719864
+  },
+  {
+    "timestamp": 0.4,
+    "camera": "head",
+    "position_error_m": 4.16114658420656e-08,
+    "orientation_error_rad": 1.1732401080861035e-07,
+    "actual_camera_position": [
+      0.16656044125556946,
+      0.0923461765050888,
+      1.109082579612732
+    ],
+    "clear_floor_roi_samples": 134,
+    "clear_floor_roi_rmse_m": 0.03980057314038277,
+    "clear_floor_roi_p95_abs_error_m": 0.07133781164884567
+  },
+  {
+    "timestamp": 0.4,
+    "camera": "terrain",
+    "position_error_m": 1.4996107631327645e-08,
+    "orientation_error_rad": 7.805357540541699e-08,
+    "actual_camera_position": [
+      0.17414894700050354,
+      0.10352008044719696,
+      0.7787320613861084
+    ],
+    "clear_floor_roi_samples": 680,
+    "clear_floor_roi_rmse_m": 0.015089018270373344,
+    "clear_floor_roi_p95_abs_error_m": 0.04914097115397453
+  },
+  {
+    "timestamp": 0.4,
+    "camera": "policy",
+    "position_error_m": 8.304054938708978e-08,
+    "orientation_error_rad": 8.974356861387021e-08,
+    "actual_camera_position": [
+      0.1733807474374771,
+      0.09641532599925995,
+      1.2470195293426514
+    ],
+    "clear_floor_roi_samples": 10,
+    "clear_floor_roi_rmse_m": 0.026619646698236465,
+    "clear_floor_roi_p95_abs_error_m": 0.04630162939429283
+  },
+  {
+    "timestamp": 0.48,
+    "camera": "head",
+    "position_error_m": 4.014090595758198e-08,
+    "orientation_error_rad": 7.712015842784981e-08,
+    "actual_camera_position": [
+      0.1879536509513855,
+      0.09444177895784378,
+      1.1001784801483154
+    ],
+    "clear_floor_roi_samples": 137,
+    "clear_floor_roi_rmse_m": 0.041106484830379486,
+    "clear_floor_roi_p95_abs_error_m": 0.07133785635232925
+  },
+  {
+    "timestamp": 0.48,
+    "camera": "terrain",
+    "position_error_m": 3.29100912743737e-08,
+    "orientation_error_rad": 9.915926175602171e-08,
+    "actual_camera_position": [
+      0.19425448775291443,
+      0.10761380195617676,
+      0.7718938589096069
+    ],
+    "clear_floor_roi_samples": 679,
+    "clear_floor_roi_rmse_m": 0.016252653673291206,
+    "clear_floor_roi_p95_abs_error_m": 0.04914112389087677
+  },
+  {
+    "timestamp": 0.48,
+    "camera": "policy",
+    "position_error_m": 2.5918893441978712e-08,
+    "orientation_error_rad": 1.3590416210643155e-07,
+    "actual_camera_position": [
+      0.1954171359539032,
+      0.098392553627491,
+      1.2380855083465576
+    ],
+    "clear_floor_roi_samples": 10,
+    "clear_floor_roi_rmse_m": 0.026619834825396538,
+    "clear_floor_roi_p95_abs_error_m": 0.04630197957158089
+  },
+  {
+    "timestamp": 0.56,
+    "camera": "head",
+    "position_error_m": 4.102790820928391e-08,
+    "orientation_error_rad": 1.266043211905638e-07,
+    "actual_camera_position": [
+      0.20986519753932953,
+      0.09706704318523407,
+      1.0973334312438965
+    ],
+    "clear_floor_roi_samples": 126,
+    "clear_floor_roi_rmse_m": 0.04082720726728439,
+    "clear_floor_roi_p95_abs_error_m": 0.07133778184652328
+  },
+  {
+    "timestamp": 0.56,
+    "camera": "terrain",
+    "position_error_m": 1.877211309530204e-08,
+    "orientation_error_rad": 1.1183051133263368e-07,
+    "actual_camera_position": [
+      0.22054791450500488,
+      0.10505050420761108,
+      0.7699674963951111
+    ],
+    "clear_floor_roi_samples": 689,
+    "clear_floor_roi_rmse_m": 0.016923708841204643,
+    "clear_floor_roi_p95_abs_error_m": 0.049141280353069305
+  },
+  {
+    "timestamp": 0.56,
+    "camera": "policy",
+    "position_error_m": 3.3412591795739486e-08,
+    "orientation_error_rad": 1.4484408210389537e-07,
+    "actual_camera_position": [
+      0.21542604267597198,
+      0.10250208526849747,
+      1.2352797985076904
+    ],
+    "clear_floor_roi_samples": 9,
+    "clear_floor_roi_rmse_m": 0.01996949315071106,
+    "clear_floor_roi_p95_abs_error_m": 0.04319116845726967
+  },
+  {
+    "timestamp": 0.64,
+    "camera": "head",
+    "position_error_m": 5.863042816821001e-08,
+    "orientation_error_rad": 1.6914455987823567e-07,
+    "actual_camera_position": [
+      0.23348455131053925,
+      0.09083620458841324,
+      1.105728268623352
+    ],
+    "clear_floor_roi_samples": 111,
+    "clear_floor_roi_rmse_m": 0.04142113775014877,
+    "clear_floor_roi_p95_abs_error_m": 0.07133792340755463
+  },
+  {
+    "timestamp": 0.64,
+    "camera": "terrain",
+    "position_error_m": 1.7820875274552086e-08,
+    "orientation_error_rad": 1.2430852616767976e-07,
+    "actual_camera_position": [
+      0.24691241979599,
+      0.0945708155632019,
+      0.7767167091369629
+    ],
+    "clear_floor_roi_samples": 660,
+    "clear_floor_roi_rmse_m": 0.01829732023179531,
+    "clear_floor_roi_p95_abs_error_m": 0.05584057420492172
+  },
+  {
+    "timestamp": 0.64,
+    "camera": "policy",
+    "position_error_m": 1.6416408539337637e-07,
+    "orientation_error_rad": 9.458746129285648e-08,
+    "actual_camera_position": [
+      0.23758891224861145,
+      0.0973905473947525,
+      1.2436771392822266
+    ],
+    "clear_floor_roi_samples": 9,
+    "clear_floor_roi_rmse_m": 0.02495253086090088,
+    "clear_floor_roi_p95_abs_error_m": 0.0431915745139122
+  },
+  {
+    "timestamp": 0.72,
+    "camera": "head",
+    "position_error_m": 6.969422331590265e-08,
+    "orientation_error_rad": 1.3813710207800884e-07,
+    "actual_camera_position": [
+      0.2601630687713623,
+      0.07828609645366669,
+      1.1051080226898193
+    ],
+    "clear_floor_roi_samples": 104,
+    "clear_floor_roi_rmse_m": 0.03936019167304039,
+    "clear_floor_roi_p95_abs_error_m": 0.07133771479129791
+  },
+  {
+    "timestamp": 0.72,
+    "camera": "terrain",
+    "position_error_m": 1.7977896654223305e-08,
+    "orientation_error_rad": 1.08031610575099e-07,
+    "actual_camera_position": [
+      0.2749860882759094,
+      0.08234624564647675,
+      0.7779616117477417
+    ],
+    "clear_floor_roi_samples": 654,
+    "clear_floor_roi_rmse_m": 0.020790984854102135,
+    "clear_floor_roi_p95_abs_error_m": 0.05584064871072769
+  },
+  {
+    "timestamp": 0.72,
+    "camera": "policy",
+    "position_error_m": 6.390447882094273e-08,
+    "orientation_error_rad": 1.617087472392882e-07,
+    "actual_camera_position": [
+      0.26381728053092957,
+      0.08560878038406372,
+      1.2430307865142822
+    ],
+    "clear_floor_roi_samples": 10,
+    "clear_floor_roi_rmse_m": 0.031859464943408966,
+    "clear_floor_roi_p95_abs_error_m": 0.059199489653110504
+  },
+  {
+    "timestamp": 0.8,
+    "camera": "head",
+    "position_error_m": 3.695984956322734e-08,
+    "orientation_error_rad": 1.6792719213640237e-07,
+    "actual_camera_position": [
+      0.283359557390213,
+      0.06702428311109543,
+      1.1032794713974
+    ],
+    "clear_floor_roi_samples": 85,
+    "clear_floor_roi_rmse_m": 0.0387464240193367,
+    "clear_floor_roi_p95_abs_error_m": 0.07133793085813522
+  },
+  {
+    "timestamp": 0.8,
+    "camera": "terrain",
+    "position_error_m": 4.619285111821097e-08,
+    "orientation_error_rad": 2.07981526767528e-07,
+    "actual_camera_position": [
+      0.30483460426330566,
+      0.06780080497264862,
+      0.7821742296218872
+    ],
+    "clear_floor_roi_samples": 655,
+    "clear_floor_roi_rmse_m": 0.024012546986341476,
+    "clear_floor_roi_p95_abs_error_m": 0.05584072321653366
+  },
+  {
+    "timestamp": 0.8,
+    "camera": "policy",
+    "position_error_m": 1.0178179717826363e-07,
+    "orientation_error_rad": 1.463697577529393e-07,
+    "actual_camera_position": [
+      0.28457167744636536,
+      0.07516723871231079,
+      1.241199254989624
+    ],
+    "clear_floor_roi_samples": 10,
+    "clear_floor_roi_rmse_m": 0.027812780812382698,
+    "clear_floor_roi_p95_abs_error_m": 0.05250631272792816
+  },
+  {
+    "timestamp": 0.88,
+    "camera": "head",
+    "position_error_m": 5.63824032908139e-08,
+    "orientation_error_rad": 1.0308983501089314e-07,
+    "actual_camera_position": [
+      0.306811660528183,
+      0.06289580464363098,
+      1.1121106147766113
+    ],
+    "clear_floor_roi_samples": 80,
+    "clear_floor_roi_rmse_m": 0.038053836673498154,
+    "clear_floor_roi_p95_abs_error_m": 0.07133759558200836
+  },
+  {
+    "timestamp": 0.88,
+    "camera": "terrain",
+    "position_error_m": 2.4565273847042483e-08,
+    "orientation_error_rad": 1.1059651403291069e-07,
+    "actual_camera_position": [
+      0.32778021693229675,
+      0.06337981671094894,
+      0.7865247130393982
+    ],
+    "clear_floor_roi_samples": 625,
+    "clear_floor_roi_rmse_m": 0.024446172639727592,
+    "clear_floor_roi_p95_abs_error_m": 0.05584079399704933
+  },
+  {
+    "timestamp": 0.88,
+    "camera": "policy",
+    "position_error_m": 1.5614787930419784e-07,
+    "orientation_error_rad": 8.354410990594236e-08,
+    "actual_camera_position": [
+      0.3078714609146118,
+      0.0709700658917427,
+      1.2500358819961548
+    ],
+    "clear_floor_roi_samples": 9,
+    "clear_floor_roi_rmse_m": 0.027000663802027702,
+    "clear_floor_roi_p95_abs_error_m": 0.05355426296591759
+  },
+  {
+    "timestamp": 0.96,
+    "camera": "head",
+    "position_error_m": 2.0554857551055226e-08,
+    "orientation_error_rad": 1.7893989886793847e-07,
+    "actual_camera_position": [
+      0.3278360366821289,
+      0.06160588935017586,
+      1.1150764226913452
+    ],
+    "clear_floor_roi_samples": 64,
+    "clear_floor_roi_rmse_m": 0.03717992827296257,
+    "clear_floor_roi_p95_abs_error_m": 0.07133740186691284
+  },
+  {
+    "timestamp": 0.96,
+    "camera": "terrain",
+    "position_error_m": 2.631545929973482e-08,
+    "orientation_error_rad": 7.264454395229098e-08,
+    "actual_camera_position": [
+      0.35042497515678406,
+      0.06617800891399384,
+      0.7879089117050171
+    ],
+    "clear_floor_roi_samples": 614,
+    "clear_floor_roi_rmse_m": 0.0246847216039896,
+    "clear_floor_roi_p95_abs_error_m": 0.05584071949124336
+  },
+  {
+    "timestamp": 0.96,
+    "camera": "policy",
+    "position_error_m": 1.0883429693565622e-08,
+    "orientation_error_rad": 1.1217303055191352e-07,
+    "actual_camera_position": [
+      0.328030526638031,
+      0.07011230289936066,
+      1.2529795169830322
+    ],
+    "clear_floor_roi_samples": 7,
+    "clear_floor_roi_rmse_m": 0.03125497326254845,
+    "clear_floor_roi_p95_abs_error_m": 0.06005045026540756
+  },
+  {
+    "timestamp": 1.04,
+    "camera": "head",
+    "position_error_m": 4.997132226380346e-08,
+    "orientation_error_rad": 6.855917935248457e-08,
+    "actual_camera_position": [
+      0.3502257764339447,
+      0.06490541994571686,
+      1.1137739419937134
+    ],
+    "clear_floor_roi_samples": 57,
+    "clear_floor_roi_rmse_m": 0.031962789595127106,
+    "clear_floor_roi_p95_abs_error_m": 0.06470665335655212
+  },
+  {
+    "timestamp": 1.04,
+    "camera": "terrain",
+    "position_error_m": 2.5166196698714303e-08,
+    "orientation_error_rad": 8.634490473599834e-08,
+    "actual_camera_position": [
+      0.3762171268463135,
+      0.06909888982772827,
+      0.7875313758850098
+    ],
+    "clear_floor_roi_samples": 628,
+    "clear_floor_roi_rmse_m": 0.02592366375029087,
+    "clear_floor_roi_p95_abs_error_m": 0.05584067851305008
+  },
+  {
+    "timestamp": 1.04,
+    "camera": "policy",
+    "position_error_m": 1.4152177517584136e-07,
+    "orientation_error_rad": 1.4683359309591304e-07,
+    "actual_camera_position": [
+      0.34897464513778687,
+      0.07394908368587494,
+      1.2516372203826904
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.02809883840382099,
+    "clear_floor_roi_p95_abs_error_m": 0.041124824434518814
+  },
+  {
+    "timestamp": 1.12,
+    "camera": "head",
+    "position_error_m": 1.8663174524346644e-07,
+    "orientation_error_rad": 4.0890277047494246e-08,
+    "actual_camera_position": [
+      0.3747447729110718,
+      0.07151726633310318,
+      1.1101619005203247
+    ],
+    "clear_floor_roi_samples": 42,
+    "clear_floor_roi_rmse_m": 0.03657935932278633,
+    "clear_floor_roi_p95_abs_error_m": 0.06742969900369644
+  },
+  {
+    "timestamp": 1.12,
+    "camera": "terrain",
+    "position_error_m": 3.0894569488980346e-08,
+    "orientation_error_rad": 4.769844512286731e-08,
+    "actual_camera_position": [
+      0.40552735328674316,
+      0.07424851506948471,
+      0.7854398488998413
+    ],
+    "clear_floor_roi_samples": 654,
+    "clear_floor_roi_rmse_m": 0.026139939203858376,
+    "clear_floor_roi_p95_abs_error_m": 0.055840782821178436
+  },
+  {
+    "timestamp": 1.12,
+    "camera": "policy",
+    "position_error_m": 2.608496650205321e-07,
+    "orientation_error_rad": 8.870171351362735e-08,
+    "actual_camera_position": [
+      0.3715375065803528,
+      0.08116084337234497,
+      1.2479530572891235
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.029202401638031006,
+    "clear_floor_roi_p95_abs_error_m": 0.04112502187490463
+  },
+  {
+    "timestamp": 1.2,
+    "camera": "head",
+    "position_error_m": 3.243813826723617e-08,
+    "orientation_error_rad": 4.411809275701755e-08,
+    "actual_camera_position": [
+      0.4001360535621643,
+      0.07197101414203644,
+      1.1106750965118408
+    ],
+    "clear_floor_roi_samples": 32,
+    "clear_floor_roi_rmse_m": 0.03966852277517319,
+    "clear_floor_roi_p95_abs_error_m": 0.0674297958612442
+  },
+  {
+    "timestamp": 1.2,
+    "camera": "terrain",
+    "position_error_m": 4.0288333055276285e-08,
+    "orientation_error_rad": 1.9550310537450533e-07,
+    "actual_camera_position": [
+      0.4315282106399536,
+      0.07561797648668289,
+      0.7819781303405762
+    ],
+    "clear_floor_roi_samples": 660,
+    "clear_floor_roi_rmse_m": 0.027014300227165222,
+    "clear_floor_roi_p95_abs_error_m": 0.07133762538433075
+  },
+  {
+    "timestamp": 1.2,
+    "camera": "policy",
+    "position_error_m": 2.5462886240332037e-08,
+    "orientation_error_rad": 2.154751844477692e-07,
+    "actual_camera_position": [
+      0.39639711380004883,
+      0.08196549117565155,
+      1.2484277486801147
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.029202328994870186,
+    "clear_floor_roi_p95_abs_error_m": 0.04112483561038971
+  },
+  {
+    "timestamp": 1.28,
+    "camera": "head",
+    "position_error_m": 5.083816955676808e-08,
+    "orientation_error_rad": 1.9475547172492718e-07,
+    "actual_camera_position": [
+      0.4251368045806885,
+      0.06815110146999359,
+      1.1068377494812012
+    ],
+    "clear_floor_roi_samples": 25,
+    "clear_floor_roi_rmse_m": 0.0411628894507885,
+    "clear_floor_roi_p95_abs_error_m": 0.06742928177118301
+  },
+  {
+    "timestamp": 1.28,
+    "camera": "terrain",
+    "position_error_m": 1.3911237246739267e-08,
+    "orientation_error_rad": 7.249075710907773e-08,
+    "actual_camera_position": [
+      0.4546218514442444,
+      0.0718194916844368,
+      0.7755560278892517
+    ],
+    "clear_floor_roi_samples": 649,
+    "clear_floor_roi_rmse_m": 0.027287336066365242,
+    "clear_floor_roi_p95_abs_error_m": 0.07133777439594269
+  },
+  {
+    "timestamp": 1.28,
+    "camera": "policy",
+    "position_error_m": 2.5936047466243016e-08,
+    "orientation_error_rad": 9.128090411769198e-08,
+    "actual_camera_position": [
+      0.4220179319381714,
+      0.07806765288114548,
+      1.2446115016937256
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.029202327132225037,
+    "clear_floor_roi_p95_abs_error_m": 0.041124872863292694
+  },
+  {
+    "timestamp": 1.36,
+    "camera": "head",
+    "position_error_m": 2.007984316462179e-08,
+    "orientation_error_rad": 1.9374627142675746e-07,
+    "actual_camera_position": [
+      0.45328572392463684,
+      0.06908182054758072,
+      1.107924461364746
+    ],
+    "clear_floor_roi_samples": 18,
+    "clear_floor_roi_rmse_m": 0.041212018579244614,
+    "clear_floor_roi_p95_abs_error_m": 0.06742945313453674
+  },
+  {
+    "timestamp": 1.36,
+    "camera": "terrain",
+    "position_error_m": 4.6143265379689134e-09,
+    "orientation_error_rad": 1.3328384744618272e-07,
+    "actual_camera_position": [
+      0.482994019985199,
+      0.07262270152568817,
+      0.7739154100418091
+    ],
+    "clear_floor_roi_samples": 661,
+    "clear_floor_roi_rmse_m": 0.0274245236068964,
+    "clear_floor_roi_p95_abs_error_m": 0.07133764028549194
+  },
+  {
+    "timestamp": 1.36,
+    "camera": "policy",
+    "position_error_m": 7.81081813488143e-08,
+    "orientation_error_rad": 1.276049811785268e-07,
+    "actual_camera_position": [
+      0.44989338517189026,
+      0.07833883166313171,
+      1.2457376718521118
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.029202301055192947,
+    "clear_floor_roi_p95_abs_error_m": 0.041124843060970306
+  },
+  {
+    "timestamp": 1.44,
+    "camera": "head",
+    "position_error_m": 2.8543441848304914e-08,
+    "orientation_error_rad": 2.2210769676970122e-07,
+    "actual_camera_position": [
+      0.4841936230659485,
+      0.07820018380880356,
+      1.1034300327301025
+    ],
+    "clear_floor_roi_samples": 13,
+    "clear_floor_roi_rmse_m": 0.045082975178956985,
+    "clear_floor_roi_p95_abs_error_m": 0.06742949038743973
+  },
+  {
+    "timestamp": 1.44,
+    "camera": "terrain",
+    "position_error_m": 2.5584568246220108e-08,
+    "orientation_error_rad": 1.2361445990847313e-07,
+    "actual_camera_position": [
+      0.5130723714828491,
+      0.0827811136841774,
+      0.7717882990837097
+    ],
+    "clear_floor_roi_samples": 673,
+    "clear_floor_roi_rmse_m": 0.028407510370016098,
+    "clear_floor_roi_p95_abs_error_m": 0.07133777439594269
+  },
+  {
+    "timestamp": 1.44,
+    "camera": "policy",
+    "position_error_m": 4.887774792829186e-08,
+    "orientation_error_rad": 1.1217589695671047e-07,
+    "actual_camera_position": [
+      0.48137637972831726,
+      0.08663704246282578,
+      1.2413088083267212
+    ],
+    "clear_floor_roi_samples": 7,
+    "clear_floor_roi_rmse_m": 0.026776092126965523,
+    "clear_floor_roi_p95_abs_error_m": 0.04078371822834015
+  },
+  {
+    "timestamp": 1.52,
+    "camera": "head",
+    "position_error_m": 1.0616538914720396e-07,
+    "orientation_error_rad": 1.6634380214065646e-07,
+    "actual_camera_position": [
+      0.5115909576416016,
+      0.0918748676776886,
+      1.081290364265442
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 1.52,
+    "camera": "terrain",
+    "position_error_m": 6.016535685674747e-08,
+    "orientation_error_rad": 3.682393786840797e-08,
+    "actual_camera_position": [
+      0.5476189851760864,
+      0.09377369284629822,
+      0.751578152179718
+    ],
+    "clear_floor_roi_samples": 683,
+    "clear_floor_roi_rmse_m": 0.03021235764026642,
+    "clear_floor_roi_p95_abs_error_m": 0.0713377594947815
+  },
+  {
+    "timestamp": 1.52,
+    "camera": "policy",
+    "position_error_m": 1.7272264282332302e-07,
+    "orientation_error_rad": 1.645752272307138e-07,
+    "actual_camera_position": [
+      0.5059139132499695,
+      0.10087888687849045,
+      1.2190451622009277
+    ],
+    "clear_floor_roi_samples": 7,
+    "clear_floor_roi_rmse_m": 0.026776013895869255,
+    "clear_floor_roi_p95_abs_error_m": 0.04078364372253418
+  },
+  {
+    "timestamp": 1.6,
+    "camera": "head",
+    "position_error_m": 6.303774932700935e-08,
+    "orientation_error_rad": 2.0061874277058356e-07,
+    "actual_camera_position": [
+      0.536972165107727,
+      0.09054914861917496,
+      1.094632625579834
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 1.6,
+    "camera": "terrain",
+    "position_error_m": 2.04683276229205e-08,
+    "orientation_error_rad": 8.898061435308732e-08,
+    "actual_camera_position": [
+      0.5766875743865967,
+      0.08649957925081253,
+      0.7652603387832642
+    ],
+    "clear_floor_roi_samples": 655,
+    "clear_floor_roi_rmse_m": 0.030905351042747498,
+    "clear_floor_roi_p95_abs_error_m": 0.07133761793375015
+  },
+  {
+    "timestamp": 1.6,
+    "camera": "policy",
+    "position_error_m": 3.065930538924372e-08,
+    "orientation_error_rad": 2.543772842422763e-07,
+    "actual_camera_position": [
+      0.5298888683319092,
+      0.10147321224212646,
+      1.2321832180023193
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.0140078105032444,
+    "clear_floor_roi_p95_abs_error_m": 0.026139874011278152
+  },
+  {
+    "timestamp": 1.68,
+    "camera": "head",
+    "position_error_m": 6.699000394658926e-08,
+    "orientation_error_rad": 1.4164724325502225e-07,
+    "actual_camera_position": [
+      0.5671347379684448,
+      0.0856206938624382,
+      1.1153241395950317
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 1.68,
+    "camera": "terrain",
+    "position_error_m": 9.365549310722755e-09,
+    "orientation_error_rad": 9.664644923491121e-08,
+    "actual_camera_position": [
+      0.6044220924377441,
+      0.08456642180681229,
+      0.7809946537017822
+    ],
+    "clear_floor_roi_samples": 621,
+    "clear_floor_roi_rmse_m": 0.03244796022772789,
+    "clear_floor_roi_p95_abs_error_m": 0.07133767008781433
+  },
+  {
+    "timestamp": 1.68,
+    "camera": "policy",
+    "position_error_m": 1.2286242918978424e-07,
+    "orientation_error_rad": 1.5580798020842095e-07,
+    "actual_camera_position": [
+      0.5607061386108398,
+      0.09597887098789215,
+      1.252950668334961
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.029898444190621376,
+    "clear_floor_roi_p95_abs_error_m": 0.051587872207164764
+  },
+  {
+    "timestamp": 1.76,
+    "camera": "head",
+    "position_error_m": 3.032209754489164e-08,
+    "orientation_error_rad": 9.299689502405067e-08,
+    "actual_camera_position": [
+      0.5981590151786804,
+      0.07897058874368668,
+      1.1197589635849
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 1.76,
+    "camera": "terrain",
+    "position_error_m": 2.6999782044390403e-08,
+    "orientation_error_rad": 5.653360566041937e-08,
+    "actual_camera_position": [
+      0.6322628855705261,
+      0.07742014527320862,
+      0.7884020805358887
+    ],
+    "clear_floor_roi_samples": 618,
+    "clear_floor_roi_rmse_m": 0.0326249860227108,
+    "clear_floor_roi_p95_abs_error_m": 0.07133768498897552
+  },
+  {
+    "timestamp": 1.76,
+    "camera": "policy",
+    "position_error_m": 7.313291335040073e-08,
+    "orientation_error_rad": 1.758647254150125e-07,
+    "actual_camera_position": [
+      0.5932864546775818,
+      0.08960969001054764,
+      1.2574279308319092
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.03416000306606293,
+    "clear_floor_roi_p95_abs_error_m": 0.05116836354136467
+  },
+  {
+    "timestamp": 1.84,
+    "camera": "head",
+    "position_error_m": 9.71075711441064e-08,
+    "orientation_error_rad": 1.5282910716477678e-07,
+    "actual_camera_position": [
+      0.6281970739364624,
+      0.06906867772340775,
+      1.110251545906067
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 1.84,
+    "camera": "terrain",
+    "position_error_m": 4.982864317967007e-08,
+    "orientation_error_rad": 6.411115682475756e-08,
+    "actual_camera_position": [
+      0.6655698418617249,
+      0.06483838707208633,
+      0.7871301174163818
+    ],
+    "clear_floor_roi_samples": 579,
+    "clear_floor_roi_rmse_m": 0.03339855372905731,
+    "clear_floor_roi_p95_abs_error_m": 0.07133772224187851
+  },
+  {
+    "timestamp": 1.84,
+    "camera": "policy",
+    "position_error_m": 1.6717127751280154e-07,
+    "orientation_error_rad": 2.012408042841151e-07,
+    "actual_camera_position": [
+      0.6224632859230042,
+      0.07975837588310242,
+      1.2478834390640259
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.03857141733169556,
+    "clear_floor_roi_p95_abs_error_m": 0.06250433623790741
+  },
+  {
+    "timestamp": 1.92,
+    "camera": "head",
+    "position_error_m": 8.556795681902891e-08,
+    "orientation_error_rad": 1.1106657910069871e-07,
+    "actual_camera_position": [
+      0.6579821705818176,
+      0.06912551075220108,
+      1.1128267049789429
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 1.92,
+    "camera": "terrain",
+    "position_error_m": 4.893768881891313e-08,
+    "orientation_error_rad": 7.35438408891184e-08,
+    "actual_camera_position": [
+      0.693057656288147,
+      0.061144884675741196,
+      0.7879118919372559
+    ],
+    "clear_floor_roi_samples": 551,
+    "clear_floor_roi_rmse_m": 0.03521444648504257,
+    "clear_floor_roi_p95_abs_error_m": 0.07133771479129791
+  },
+  {
+    "timestamp": 1.92,
+    "camera": "policy",
+    "position_error_m": 1.1335492121365011e-07,
+    "orientation_error_rad": 1.1357715642632605e-07,
+    "actual_camera_position": [
+      0.6530147194862366,
+      0.07955648750066757,
+      1.250508189201355
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.04125083237886429,
+    "clear_floor_roi_p95_abs_error_m": 0.0630021020770073
+  },
+  {
+    "timestamp": 2.0,
+    "camera": "head",
+    "position_error_m": 9.767011777487576e-08,
+    "orientation_error_rad": 1.486820931453731e-07,
+    "actual_camera_position": [
+      0.6828782558441162,
+      0.0734768956899643,
+      1.1092116832733154
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.0,
+    "camera": "terrain",
+    "position_error_m": 4.911825317950801e-08,
+    "orientation_error_rad": 1.6639825350479352e-07,
+    "actual_camera_position": [
+      0.7144224643707275,
+      0.07010870426893234,
+      0.7874622344970703
+    ],
+    "clear_floor_roi_samples": 513,
+    "clear_floor_roi_rmse_m": 0.035185348242521286,
+    "clear_floor_roi_p95_abs_error_m": 0.07133767008781433
+  },
+  {
+    "timestamp": 2.0,
+    "camera": "policy",
+    "position_error_m": 7.195903425884851e-08,
+    "orientation_error_rad": 1.4107382818783275e-07,
+    "actual_camera_position": [
+      0.6796227693557739,
+      0.0834326297044754,
+      1.2469794750213623
+    ],
+    "clear_floor_roi_samples": 7,
+    "clear_floor_roi_rmse_m": 0.04670240357518196,
+    "clear_floor_roi_p95_abs_error_m": 0.07016521692276001
+  },
+  {
+    "timestamp": 2.08,
+    "camera": "head",
+    "position_error_m": 9.908230322051106e-09,
+    "orientation_error_rad": 2.0711473798321164e-07,
+    "actual_camera_position": [
+      0.7033955454826355,
+      0.08526597172021866,
+      1.085660457611084
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.08,
+    "camera": "terrain",
+    "position_error_m": 2.7693474358842035e-08,
+    "orientation_error_rad": 1.1571457697724275e-07,
+    "actual_camera_position": [
+      0.7364925146102905,
+      0.0871133878827095,
+      0.7674655914306641
+    ],
+    "clear_floor_roi_samples": 475,
+    "clear_floor_roi_rmse_m": 0.03513384237885475,
+    "clear_floor_roi_p95_abs_error_m": 0.07133778184652328
+  },
+  {
+    "timestamp": 2.08,
+    "camera": "policy",
+    "position_error_m": 4.1168273355837e-08,
+    "orientation_error_rad": 9.117704571149764e-08,
+    "actual_camera_position": [
+      0.6994764804840088,
+      0.09333960711956024,
+      1.2235339879989624
+    ],
+    "clear_floor_roi_samples": 7,
+    "clear_floor_roi_rmse_m": 0.0360688753426075,
+    "clear_floor_roi_p95_abs_error_m": 0.06046498194336891
+  },
+  {
+    "timestamp": 2.16,
+    "camera": "head",
+    "position_error_m": 6.030100106658281e-08,
+    "orientation_error_rad": 9.065978020584032e-08,
+    "actual_camera_position": [
+      0.7261847257614136,
+      0.10427573323249817,
+      1.054893136024475
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.16,
+    "camera": "terrain",
+    "position_error_m": 3.904807959976497e-08,
+    "orientation_error_rad": 7.3405658926677e-08,
+    "actual_camera_position": [
+      0.7667458057403564,
+      0.10575132817029953,
+      0.733127236366272
+    ],
+    "clear_floor_roi_samples": 518,
+    "clear_floor_roi_rmse_m": 0.03703226149082184,
+    "clear_floor_roi_p95_abs_error_m": 0.07133781164884567
+  },
+  {
+    "timestamp": 2.16,
+    "camera": "policy",
+    "position_error_m": 1.1887306969345606e-07,
+    "orientation_error_rad": 1.4281339911726257e-07,
+    "actual_camera_position": [
+      0.7187737226486206,
+      0.11197830736637115,
+      1.192644476890564
+    ],
+    "clear_floor_roi_samples": 6,
+    "clear_floor_roi_rmse_m": 0.035155389457941055,
+    "clear_floor_roi_p95_abs_error_m": 0.060548607259988785
+  },
+  {
+    "timestamp": 2.24,
+    "camera": "head",
+    "position_error_m": 1.4672375367464372e-08,
+    "orientation_error_rad": 1.4828616914871806e-07,
+    "actual_camera_position": [
+      0.7539317011833191,
+      0.1073654443025589,
+      1.0545982122421265
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.24,
+    "camera": "terrain",
+    "position_error_m": 3.2156768800164464e-08,
+    "orientation_error_rad": 1.4716653806501545e-07,
+    "actual_camera_position": [
+      0.7974323034286499,
+      0.09583375602960587,
+      0.7329519391059875
+    ],
+    "clear_floor_roi_samples": 519,
+    "clear_floor_roi_rmse_m": 0.036771491169929504,
+    "clear_floor_roi_p95_abs_error_m": 0.07133784890174866
+  },
+  {
+    "timestamp": 2.24,
+    "camera": "policy",
+    "position_error_m": 4.94328613408107e-08,
+    "orientation_error_rad": 1.4513904799951394e-07,
+    "actual_camera_position": [
+      0.745286226272583,
+      0.11655999720096588,
+      1.192185878753662
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.028509927913546562,
+    "clear_floor_roi_p95_abs_error_m": 0.04298323020339012
+  },
+  {
+    "timestamp": 2.32,
+    "camera": "head",
+    "position_error_m": 1.3567909824208026e-07,
+    "orientation_error_rad": 1.341852564970354e-07,
+    "actual_camera_position": [
+      0.7949991822242737,
+      0.1037447527050972,
+      1.0990502834320068
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.32,
+    "camera": "terrain",
+    "position_error_m": 4.612187430324146e-08,
+    "orientation_error_rad": 1.6034930481744224e-07,
+    "actual_camera_position": [
+      0.838516116142273,
+      0.09525784105062485,
+      0.7675288915634155
+    ],
+    "clear_floor_roi_samples": 526,
+    "clear_floor_roi_rmse_m": 0.03771819546818733,
+    "clear_floor_roi_p95_abs_error_m": 0.07133778929710388
+  },
+  {
+    "timestamp": 2.32,
+    "camera": "policy",
+    "position_error_m": 1.531703291332901e-07,
+    "orientation_error_rad": 2.1885200703245428e-07,
+    "actual_camera_position": [
+      0.786018967628479,
+      0.1126379743218422,
+      1.2366364002227783
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.03007267788052559,
+    "clear_floor_roi_p95_abs_error_m": 0.04298313707113266
+  },
+  {
+    "timestamp": 2.4,
+    "camera": "head",
+    "position_error_m": 1.7279569866128325e-07,
+    "orientation_error_rad": 1.1135141527163476e-07,
+    "actual_camera_position": [
+      0.8438552021980286,
+      0.10219531506299973,
+      1.1227645874023438
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.4,
+    "camera": "terrain",
+    "position_error_m": 2.6582923553466904e-08,
+    "orientation_error_rad": 1.1243291954872004e-07,
+    "actual_camera_position": [
+      0.8744475841522217,
+      0.1007460281252861,
+      0.7849240899085999
+    ],
+    "clear_floor_roi_samples": 542,
+    "clear_floor_roi_rmse_m": 0.0376988984644413,
+    "clear_floor_roi_p95_abs_error_m": 0.07133780419826508
+  },
+  {
+    "timestamp": 2.4,
+    "camera": "policy",
+    "position_error_m": 8.838982193821763e-08,
+    "orientation_error_rad": 1.3248050796499403e-07,
+    "actual_camera_position": [
+      0.8399951457977295,
+      0.11170875281095505,
+      1.2605478763580322
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.03007277473807335,
+    "clear_floor_roi_p95_abs_error_m": 0.042983319610357285
+  },
+  {
+    "timestamp": 2.48,
+    "camera": "head",
+    "position_error_m": 6.731748154128921e-08,
+    "orientation_error_rad": 1.7974352961741283e-07,
+    "actual_camera_position": [
+      0.8843939900398254,
+      0.09683560580015182,
+      1.1128790378570557
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.48,
+    "camera": "terrain",
+    "position_error_m": 5.7249965901739515e-08,
+    "orientation_error_rad": 7.970932256691348e-08,
+    "actual_camera_position": [
+      0.9090913534164429,
+      0.09901871532201767,
+      0.7850708365440369
+    ],
+    "clear_floor_roi_samples": 524,
+    "clear_floor_roi_rmse_m": 0.03835762292146683,
+    "clear_floor_roi_p95_abs_error_m": 0.07133772224187851
+  },
+  {
+    "timestamp": 2.48,
+    "camera": "policy",
+    "position_error_m": 1.4530478124297155e-07,
+    "orientation_error_rad": 1.1875225598064345e-07,
+    "actual_camera_position": [
+      0.8839430212974548,
+      0.10684206336736679,
+      1.250680923461914
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.046654317528009415,
+    "clear_floor_roi_p95_abs_error_m": 0.0672692134976387
+  },
+  {
+    "timestamp": 2.56,
+    "camera": "head",
+    "position_error_m": 8.309050497166739e-08,
+    "orientation_error_rad": 1.4658023905715942e-07,
+    "actual_camera_position": [
+      0.9119853973388672,
+      0.09296528995037079,
+      1.108949899673462
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.56,
+    "camera": "terrain",
+    "position_error_m": 3.744292331874861e-08,
+    "orientation_error_rad": 1.2243104146178263e-07,
+    "actual_camera_position": [
+      0.9349560737609863,
+      0.09582452476024628,
+      0.790205717086792
+    ],
+    "clear_floor_roi_samples": 458,
+    "clear_floor_roi_rmse_m": 0.03873613476753235,
+    "clear_floor_roi_p95_abs_error_m": 0.07133770734071732
+  },
+  {
+    "timestamp": 2.56,
+    "camera": "policy",
+    "position_error_m": 8.088528707242283e-08,
+    "orientation_error_rad": 1.2331470394130194e-07,
+    "actual_camera_position": [
+      0.9129929542541504,
+      0.10246720910072327,
+      1.2467844486236572
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.04196426272392273,
+    "clear_floor_roi_p95_abs_error_m": 0.06726925075054169
+  },
+  {
+    "timestamp": 2.64,
+    "camera": "head",
+    "position_error_m": 1.01632867088614e-07,
+    "orientation_error_rad": 1.4076206339308564e-07,
+    "actual_camera_position": [
+      0.9340348243713379,
+      0.0950973704457283,
+      1.1144181489944458
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.64,
+    "camera": "terrain",
+    "position_error_m": 5.653411568373807e-08,
+    "orientation_error_rad": 8.527610589910618e-08,
+    "actual_camera_position": [
+      0.9528738260269165,
+      0.10198686271905899,
+      0.789033830165863
+    ],
+    "clear_floor_roi_samples": 452,
+    "clear_floor_roi_rmse_m": 0.0383453406393528,
+    "clear_floor_roi_p95_abs_error_m": 0.07133781909942627
+  },
+  {
+    "timestamp": 2.64,
+    "camera": "policy",
+    "position_error_m": 1.325383457252186e-07,
+    "orientation_error_rad": 1.0373242498730301e-07,
+    "actual_camera_position": [
+      0.936688244342804,
+      0.1053667888045311,
+      1.2521758079528809
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.022107386961579323,
+    "clear_floor_roi_p95_abs_error_m": 0.03758259862661362
+  },
+  {
+    "timestamp": 2.72,
+    "camera": "head",
+    "position_error_m": 8.436224210825759e-08,
+    "orientation_error_rad": 2.3591101860763892e-07,
+    "actual_camera_position": [
+      0.9493299722671509,
+      0.10723105818033218,
+      1.1169848442077637
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.72,
+    "camera": "terrain",
+    "position_error_m": 8.02222044851918e-08,
+    "orientation_error_rad": 1.3122118414736972e-07,
+    "actual_camera_position": [
+      0.9619944095611572,
+      0.12197386473417282,
+      0.7844332456588745
+    ],
+    "clear_floor_roi_samples": 483,
+    "clear_floor_roi_rmse_m": 0.03778385370969772,
+    "clear_floor_roi_p95_abs_error_m": 0.07133778929710388
+  },
+  {
+    "timestamp": 2.72,
+    "camera": "policy",
+    "position_error_m": 9.893280567242843e-08,
+    "orientation_error_rad": 1.288583986707445e-07,
+    "actual_camera_position": [
+      0.9538031816482544,
+      0.11618662625551224,
+      1.2547870874404907
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.022107336670160294,
+    "clear_floor_roi_p95_abs_error_m": 0.03758249059319496
+  },
+  {
+    "timestamp": 2.8000000000000003,
+    "camera": "head",
+    "position_error_m": 7.043289688053781e-08,
+    "orientation_error_rad": 1.7639252268754228e-07,
+    "actual_camera_position": [
+      0.9548130035400391,
+      0.1278073787689209,
+      1.1166797876358032
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.8000000000000003,
+    "camera": "terrain",
+    "position_error_m": 2.2839049623199712e-08,
+    "orientation_error_rad": 9.977133950483995e-08,
+    "actual_camera_position": [
+      0.9611904621124268,
+      0.1492759883403778,
+      0.7798845767974854
+    ],
+    "clear_floor_roi_samples": 519,
+    "clear_floor_roi_rmse_m": 0.03766794130206108,
+    "clear_floor_roi_p95_abs_error_m": 0.07133776694536209
+  },
+  {
+    "timestamp": 2.8000000000000003,
+    "camera": "policy",
+    "position_error_m": 1.4400106500895895e-07,
+    "orientation_error_rad": 8.314701349547737e-08,
+    "actual_camera_position": [
+      0.9609465599060059,
+      0.13557514548301697,
+      1.2544902563095093
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.022107291966676712,
+    "clear_floor_roi_p95_abs_error_m": 0.037582430988550186
+  },
+  {
+    "timestamp": 2.88,
+    "camera": "head",
+    "position_error_m": 8.15460730525888e-08,
+    "orientation_error_rad": 1.2529510721109774e-07,
+    "actual_camera_position": [
+      0.9543611407279968,
+      0.15752369165420532,
+      1.1023261547088623
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.88,
+    "camera": "terrain",
+    "position_error_m": 1.9445940828400785e-08,
+    "orientation_error_rad": 1.2298921902470302e-07,
+    "actual_camera_position": [
+      0.9579982757568359,
+      0.18477961421012878,
+      0.762557327747345
+    ],
+    "clear_floor_roi_samples": 540,
+    "clear_floor_roi_rmse_m": 0.03895224258303642,
+    "clear_floor_roi_p95_abs_error_m": 0.07133777439594269
+  },
+  {
+    "timestamp": 2.88,
+    "camera": "policy",
+    "position_error_m": 7.589478294874666e-08,
+    "orientation_error_rad": 8.761547242670968e-08,
+    "actual_camera_position": [
+      0.960393488407135,
+      0.16405454277992249,
+      1.24020516872406
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.04269029572606087,
+    "clear_floor_roi_p95_abs_error_m": 0.0670619010925293
+  },
+  {
+    "timestamp": 2.96,
+    "camera": "head",
+    "position_error_m": 7.077549009292035e-09,
+    "orientation_error_rad": 1.5613191086161094e-07,
+    "actual_camera_position": [
+      0.9573652148246765,
+      0.18300652503967285,
+      1.0823750495910645
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 2.96,
+    "camera": "terrain",
+    "position_error_m": 3.874553522276805e-08,
+    "orientation_error_rad": 1.1931347741792049e-07,
+    "actual_camera_position": [
+      0.9696428179740906,
+      0.19478701055049896,
+      0.7435305118560791
+    ],
+    "clear_floor_roi_samples": 536,
+    "clear_floor_roi_rmse_m": 0.04031098261475563,
+    "clear_floor_roi_p95_abs_error_m": 0.0713377445936203
+  },
+  {
+    "timestamp": 2.96,
+    "camera": "policy",
+    "position_error_m": 3.080241769236944e-08,
+    "orientation_error_rad": 2.0903641112971865e-07,
+    "actual_camera_position": [
+      0.960344135761261,
+      0.19167055189609528,
+      1.2202363014221191
+    ],
+    "clear_floor_roi_samples": 4,
+    "clear_floor_roi_rmse_m": 0.03566873073577881,
+    "clear_floor_roi_p95_abs_error_m": 0.06063685566186905
+  },
+  {
+    "timestamp": 3.04,
+    "camera": "head",
+    "position_error_m": 1.5891423398571137e-07,
+    "orientation_error_rad": 2.2202036554125024e-07,
+    "actual_camera_position": [
+      0.9695640802383423,
+      0.20426581799983978,
+      1.0637105703353882
+    ],
+    "clear_floor_roi_samples": 0
+  },
+  {
+    "timestamp": 3.04,
+    "camera": "terrain",
+    "position_error_m": 2.114036231627973e-08,
+    "orientation_error_rad": 1.2070446678422587e-07,
+    "actual_camera_position": [
+      0.9934883713722229,
+      0.22194331884384155,
+      0.7136338353157043
+    ],
+    "clear_floor_roi_samples": 503,
+    "clear_floor_roi_rmse_m": 0.04027388617396355,
+    "clear_floor_roi_p95_abs_error_m": 0.07133780419826508
+  },
+  {
+    "timestamp": 3.04,
+    "camera": "policy",
+    "position_error_m": 1.9703277919886558e-07,
+    "orientation_error_rad": 9.720385198325657e-08,
+    "actual_camera_position": [
+      0.9662694931030273,
+      0.20952367782592773,
+      1.201736569404602
+    ],
+    "clear_floor_roi_samples": 3,
+    "clear_floor_roi_rmse_m": 0.027760494500398636,
+    "clear_floor_roi_p95_abs_error_m": 0.03253716230392456
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "scope": "Coordinated full-task centroidal force/moment tracking priorities; physical validation pending",
+  "findings": [
+    {
+      "severity": "Major",
+      "location": "WholeBodyController::solve optional momentum objective",
+      "reason": "v81 moment coefficient1e6 against COM quadratic900 sacrificed COM tracking and failed start; v82 current-rank gate still failed firstSETTLE. These remain failed physical runs.",
+      "patch": "Expose explicit positive finite com_task_weight default30; cautious terrain sets1000 (quadratic1e6) with moment coefficient1e6 across current support modes. All physical constraints unchanged, default paths preserved."
+    }
+  ],
+  "replay": "balanced_centroidal_replay_v3.json:5 allowed-sensor/reference states, baseline torque max2.135e-9Nm. v1/v2 last-state parity failures retained; cause omitted actuatorcap intersection, resolved using hardware-only schema metadata; no GT trajectory input.",
+  "tests_note": "Initial arbitrary six-dimensional target could be kinematically incompatible, and exact soft-task0.01 expectations were invalid. Preserved initial failed logs. Replacement constructs an attainable wrench using another valid solve with identical hard constraints, and checks>90% reduction of combined acceleration-unit error, torque bounds and floating dynamics for point/edge/fullpatch. This does not alter any physical acceptance tolerance.",
+  "source_review": [
+    "COM weight is a positive finite scalar entering existing task quadratic; default30 bit-for-bit objective preserved. Optional moment remains actual CAD force moment per mass; no independent free moment.",
+    "Moment and COM objective units differ and are explicit; this configuration is a development priority choice, not a universal stability guarantee.",
+    "No new private buffer access; all21 access line SHA unchanged, source qualification version9.",
+    "MPC cached force origins retained; complete foot/torso reference and actual appliedmoment/COM weights logged for reproducible next replay.",
+    "All floating dynamics, force/friction, joint/torque/reserve/barrier/self constraints unchanged."
+  ],
+  "validation": {
+    "full_tests": "146 PASS logs/test_balanced_centroidal_verified_all_v83.log",
+    "sanitizer": "86 PASS logs/test_sanitize_balanced_centroidal_verified_v83.log",
+    "default_compatibility": "24solves/max1.9394e-15 native_material_wrench_default_compatibility_v10.json",
+    "privilege": "qualifiedPASS/raw21/unreviewed0 privilege_balanced_centroidal_v19.json",
+    "physical": "Pending v83"
+  },
+  "sha256": {
+    "src/control.cpp": "0560c512463ad59cd252f44dfa97fe872e96c8945ff2424ced73a2df1f94552c",
+    "include/visual/control.hpp": "617775f07e5431760abc73f69660415ec3ab25911eb3ba3fbc8646ceaf6e09cf",
+    "bindings/control_module.cpp": "f8143757fe41539d54c3f77c917b946fb635b365ad8bb93deccfd0e6db857da2",
+    "python/visual_runtime/fusion.py": "e4314d8657d84d4bbbd80b8cd3064825446c87f2ab3413dacd370fc82ae29573",
+    "tests/test_material_kinematics.py": "fb231737a4849c0ed85013413bcde6166c0d9a07cc57486a33c5e56a453e7547"
+  }
+}

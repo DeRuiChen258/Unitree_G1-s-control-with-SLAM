@@ -1,0 +1,185 @@
+[
+  {
+    "run": "pick_v156_702",
+    "phases": {
+      "OBSERVE": 0.0,
+      "PLAN_PATH": 0.005,
+      "APPROACH_TARGET": 1.03,
+      "TURN": 13.05
+    },
+    "detected_frames": 188,
+    "frames": 188,
+    "synchronized_samples": 187,
+    "object_audit": {
+      "scope": "Object-only development diagnostic; does not certify mission or physics",
+      "run": "pick_v156_702",
+      "steps": 6000,
+      "observed_table_support": true,
+      "peak_bottom_clearance_m": 0.00995404720306392,
+      "bilateral_loaded_steps": 0,
+      "longest_continuous_hold_s": 0.0,
+      "physical_lift_observed": false,
+      "mission_acceptance": false
+    },
+    "median_base_relative_error_m": [
+      -0.03429322570953053,
+      -0.00257436759093347,
+      0.01504320197279721
+    ],
+    "median_norm_m": 0.03777171486894106
+  },
+  {
+    "run": "pick_v157_702",
+    "phases": {
+      "OBSERVE": 0.0,
+      "PLAN_PATH": 0.005,
+      "APPROACH_TARGET": 1.03,
+      "TURN": 6.86,
+      "PLACE": 14.15
+    },
+    "detected_frames": 875,
+    "frames": 875,
+    "synchronized_samples": 874,
+    "object_audit": {
+      "scope": "Object-only development diagnostic; does not certify mission or physics",
+      "run": "pick_v157_702",
+      "steps": 28000,
+      "observed_table_support": true,
+      "peak_bottom_clearance_m": 0.00995404720306392,
+      "bilateral_loaded_steps": 0,
+      "longest_continuous_hold_s": 0.0,
+      "physical_lift_observed": false,
+      "mission_acceptance": false
+    },
+    "median_base_relative_error_m": [
+      -0.031686854448705004,
+      0.0008363296141716547,
+      0.020503504730729927
+    ],
+    "median_norm_m": 0.0377815953670632
+  },
+  {
+    "run": "pick_v158b_702",
+    "phases": {
+      "OBSERVE": 0.0,
+      "PLAN_PATH": 0.005,
+      "APPROACH_TARGET": 1.03,
+      "TURN": 13.125,
+      "GRASP": 28.48,
+      "OPEN": 31.105,
+      "ALIGN": 33.605000000000004,
+      "CLOSE": 34.605000000000004,
+      "REACH_LIMIT": 36.105000000000004
+    },
+    "detected_frames": 600,
+    "frames": 600,
+    "synchronized_samples": 599,
+    "object_audit": {
+      "scope": "Object-only development diagnostic; does not certify mission or physics",
+      "run": "pick_v158b_702",
+      "steps": 19200,
+      "observed_table_support": true,
+      "peak_bottom_clearance_m": 0.00995404720306392,
+      "bilateral_loaded_steps": 0,
+      "longest_continuous_hold_s": 0.0,
+      "physical_lift_observed": false,
+      "mission_acceptance": false
+    },
+    "median_base_relative_error_m": [
+      -0.029712921107085566,
+      -0.0011326268715654779,
+      0.02001597394871657
+    ],
+    "median_norm_m": 0.0375761852331047
+  },
+  {
+    "run": "pick_v159_702",
+    "phases": {
+      "OBSERVE": 0.0,
+      "PLAN_PATH": 0.005,
+      "TURN": 1.03
+    },
+    "detected_frames": 625,
+    "frames": 625,
+    "synchronized_samples": 624,
+    "object_audit": {
+      "scope": "Object-only development diagnostic; does not certify mission or physics",
+      "run": "pick_v159_702",
+      "steps": 20000,
+      "observed_table_support": true,
+      "peak_bottom_clearance_m": 0.00995404720306392,
+      "bilateral_loaded_steps": 0,
+      "longest_continuous_hold_s": 0.0,
+      "physical_lift_observed": false,
+      "mission_acceptance": false
+    },
+    "median_base_relative_error_m": [
+      -0.03588190320313278,
+      0.0001381578185005103,
+      0.01668992552826465
+    ],
+    "median_norm_m": 0.039569959997896656
+  },
+  {
+    "run": "pick_v160_702",
+    "phases": {
+      "OBSERVE": 0.0,
+      "PLAN_PATH": 0.005,
+      "APPROACH_TARGET": 1.03,
+      "TURN": 13.040000000000001
+    },
+    "detected_frames": 613,
+    "frames": 613,
+    "synchronized_samples": 612,
+    "object_audit": {
+      "scope": "Object-only development diagnostic; does not certify mission or physics",
+      "run": "pick_v160_702",
+      "steps": 19600,
+      "observed_table_support": true,
+      "peak_bottom_clearance_m": 0.00995404720306392,
+      "bilateral_loaded_steps": 0,
+      "longest_continuous_hold_s": 0.0,
+      "physical_lift_observed": false,
+      "mission_acceptance": false
+    },
+    "median_base_relative_error_m": [
+      -0.02976851002335501,
+      -0.0018587373157633522,
+      0.020189566771618164
+    ],
+    "median_norm_m": 0.03805728634050037
+  },
+  {
+    "run": "pick_v161_702",
+    "phases": {
+      "OBSERVE": 0.0,
+      "PLAN_PATH": 0.005,
+      "APPROACH_TARGET": 1.03,
+      "GRASP": 34.515,
+      "OPEN": 37.160000000000004,
+      "ALIGN": 39.660000000000004,
+      "CLOSE": 40.660000000000004,
+      "REACH_LIMIT": 42.160000000000004
+    },
+    "detected_frames": 538,
+    "frames": 538,
+    "synchronized_samples": 537,
+    "object_audit": {
+      "scope": "Object-only development diagnostic; does not certify mission or physics",
+      "run": "pick_v161_702",
+      "steps": 17200,
+      "observed_table_support": true,
+      "peak_bottom_clearance_m": 0.00995404720306392,
+      "bilateral_loaded_steps": 0,
+      "longest_continuous_hold_s": 0.0,
+      "physical_lift_observed": false,
+      "mission_acceptance": false
+    },
+    "median_base_relative_error_m": [
+      -0.030916154359698522,
+      -0.0008112625857005853,
+      0.02001160095705684
+    ],
+    "median_norm_m": 0.03748330474026385
+  }
+]

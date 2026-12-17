@@ -1,0 +1,21 @@
+{
+  "scope": "Reproduce the rejected optional orientation-weight offline experiment, not a physical or qualified actor run",
+  "source_and_binary_archive": "results/repro/snapshots/c0ac571916d4fd9492706f5f05737be6e81288e4b3dcf44313e1520562e48092.zip",
+  "archive_sha256": "4dce4a1eb16579910194824d3e743f7185e08471071a2899b52e2152bbc353c9",
+  "driver": "results/repro/swing_tracking/diagnose_orientation_v86_frozen.py",
+  "driver_sha256": "030b5b0251b83d2dd5e93471e45fdd56af20575d92f37e7aa2cca77f1a5b3f09",
+  "arguments": [
+    "--output",
+    "NEW_PATH.json",
+    "--force-weights",
+    "10",
+    "--swing-weights",
+    "1.5",
+    "3",
+    "6",
+    "12",
+    "25",
+    "--original-only"
+  ],
+  "note": "Extract archived build/visual_control*.so into an isolated module directory and put it first on PYTHONPATH. Current source removed this rejected optional weight. Preserve original reports."
+}

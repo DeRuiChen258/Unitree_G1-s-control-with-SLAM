@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "native_motion_files_unchanged": 7,
+  "original_action_function_asts_unchanged": 4,
+  "original_execution_function_asts_unchanged": 6,
+  "original_control_configuration_preserved": true,
+  "joint_limit_constraint_enabled": false,
+  "original_sources": {
+    "whole_body_control_source": {
+      "root": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/WBC/Whole_body_control",
+      "verified_files": 120
+    },
+    "mpc_source_control": {
+      "root": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/MPC/Low_Level_balance",
+      "verified_files": 121
+    },
+    "g1_run_source": {
+      "root": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/Action/G1_run",
+      "verified_files": 5
+    },
+    "g1_turning_walk_source": {
+      "root": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Action_research/Action/G1_Turning",
+      "verified_files": 5
+    }
+  },
+  "scope": "Source/math/config equivalence; not a physical success claim"
+}

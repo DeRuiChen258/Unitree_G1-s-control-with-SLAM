@@ -1,0 +1,5 @@
+{
+  "source": "Original camera max clipping followed by actual original crop/Gaussian/depth-normalization functions; controlled sensor inputs, not episode evidence",
+  "sha256": "9ad42a1584a90fdcd0f1676a0ae8f58f222ee7288ee08089cfe0212927923931",
+  "upstream_noise_sha256": "6259ddac964be5f70d2420bbb17aeca808d57f76a284341cdf9aac6ba843ba09"
+}

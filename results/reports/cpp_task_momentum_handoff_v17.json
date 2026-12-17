@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "scope": "Optional full-task WBC angular-momentum handoff from actual centroidal MPC, not physical acceptance",
+  "issue": {
+    "severity": "Major",
+    "location": "src/control.cpp WholeBodyController::solve and fusion.py terrain_task_reference",
+    "reason": "The full-task WBC previously omitted the MPC momentum-rate target. On v80 single-edge support, COM braking requested by the MPC was reversed by the posture objectives. Model force error grew from1.83 to7.63m/s2 before MPC infeasibility.",
+    "patch": "Add opt-in net physical contact moment per mass objective, preserve zero-weight defaults, pass the cached MPC first-segment wrench about current estimatedCoM. Record model achieved acceleration and momentum rate."
+  },
+  "source_review": [
+    "Moment objective acts only on the same force variables in floating dynamics, at actual CAD points; no independent fictitious moment variables.",
+    "state.mass positive from owned model; const vector lifetime owned for call; Eigen matrices/vectors materialized and objective additions use noalias safely.",
+    "All force/friction/joint/barrier/torque/self constraints remain hard. Optional objective finite nonnegative; target finite. Empty contacts yield no invented forces.",
+    "Default0 skips objective and matches24 frozen native solves. New Python cache stores force origins from MPC solve; gauge corrections invalidate existing MPC through original path.",
+    "21 private own-model accesses checked lineSHA identical to v80; only source qualification hash updated.",
+    "Weight1e6 chosen using explicitly approximate sensor-only replay on5 lateSETTLE states. This reduces model handoff errors but physical closure is unvalidated. Later MPC linearization approximation remains."
+  ],
+  "validation": {
+    "related_tests": "23 PASS logs/test_task_momentum_v81.log",
+    "full_tests": "145 PASS logs/test_task_momentum_all_v81.log",
+    "sanitizer": "85 PASS logs/test_sanitize_task_momentum_v81.log",
+    "default_compatibility": "native_material_wrench_default_compatibility_v8.json:24valid/max1.9394e-15",
+    "privilege": "privilege_task_momentum_v17.json qualifiedPASS/raw21/unreviewed0",
+    "physical": "Pending v81"
+  },
+  "sha256": {
+    "src/control.cpp": "6eb5af9f3717afecbdc1855ba8bfcf85e985d6250418c270d73a20a1671d5609",
+    "include/visual/control.hpp": "9ebe6ad5b178fb238fdc3eeb383459460abddb328e45a94f3e2f5f2a0f65f8d1",
+    "bindings/control_module.cpp": "b56b257a5347e444334c804267dd65a42caae2b1a976c6beb0d401c0fc75f9f0",
+    "python/visual_runtime/fusion.py": "157d39bcbadffa4438f2bff68bedc33a893fdc996674b9c2db5735ba1066e013",
+    "tests/test_material_kinematics.py": "fe8eb9ba89294a1e2045b969521b22a600d2c0ff13704d56dc6b0b2744a5e6f8"
+  }
+}

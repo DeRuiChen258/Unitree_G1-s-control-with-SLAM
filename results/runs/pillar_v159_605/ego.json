@@ -1,0 +1,17 @@
+{
+  "task": "task02",
+  "seed": 605,
+  "run_id": "pillar_v159_605",
+  "started_utc": "2026-12-17T04:06:25.127818+00:00",
+  "ended_utc": "2026-12-17T04:07:02.304312+00:00",
+  "summary": "summary.json",
+  "config": "episode_config.json",
+  "provenance": "launch_provenance.json",
+  "source": "Actual Isaac Lab NewtonWarpRenderer egocentric RGB, never a generated video",
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Fast WBC projection failed: Premature homotopy termination because QP is infeasible; residual=78.14359246545885",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 416, in main\n    try:command,row=controller.update(packet)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fusion.py\", line 537, in update\n    command,extra=FastWbcAdapter.filter_reference(self,position,desired,q,dq,state,raw,loads,now)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fast_policy.py\", line 214, in filter_reference\n    raise RuntimeError(f\"Fast WBC projection failed: {output.qp.status}; residual={output.qp.violation}\")\nRuntimeError: Fast WBC projection failed: Premature homotopy termination because QP is infeasible; residual=78.14359246545885\n"
+  },
+  "task_acceptance": "PENDING_INDEPENDENT_EVALUATION"
+}

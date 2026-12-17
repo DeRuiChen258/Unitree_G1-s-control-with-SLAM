@@ -1,0 +1,55 @@
+{
+  "scope": "Single developer visual goal approach/stop only; not full SLAM Task01, stairs, grasp or seven-task acceptance",
+  "run_id": "pillar_v159_602",
+  "seed": 602,
+  "checks": {
+    "no_runtime_failure": false,
+    "controller_complete": false,
+    "independent_goal_distance_below_080m": false,
+    "final_025s_actual_speed_below_008mps": true,
+    "actual_joint_limits": true,
+    "no_forbidden_contact": true,
+    "penetration_below_frozen_limit": true,
+    "tilt_below_frozen_limit": true,
+    "swept_covered": true,
+    "no_forbidden_sweep": true,
+    "swept_penetration_below_frozen_limit": true,
+    "actual_mpc_active": true,
+    "all_constrained_wbc_valid": true,
+    "command_sequence_continuous": true,
+    "raw_archive_video_integrity": true
+  },
+  "failed_checks": [
+    "no_runtime_failure",
+    "controller_complete",
+    "independent_goal_distance_below_080m"
+  ],
+  "development_goal_physics_pass": false,
+  "completed_native_steps": 11,
+  "phase_transitions": [
+    {
+      "timestamp": 0.0,
+      "phase": null,
+      "completed_steps": 0
+    }
+  ],
+  "simulated_seconds": 40.0,
+  "independent_goal_distance_m": 4.372939480963902,
+  "last_025s_actual_speed_mps": 0.00036883042580934845,
+  "max_tilt_rad": 0.10642102360725403,
+  "maximum_penetration_m": 0.0010062395595014095,
+  "mpc_active_fraction": 0.999875,
+  "source_tree_sha256": "997457c53419e3a4ccc8861bd6b858c256eee4fa7843f811b9c2bec020f472e4",
+  "launch_physics_thresholds": {
+    "status": "NOT_TESTED",
+    "penetration_m": 0.004,
+    "penetration_duration_s": 0.0,
+    "fall_tilt_rad": 0.7,
+    "joint_position_tolerance_rad": 0.001,
+    "grasp_lift_m": null,
+    "grasp_hold_s": null,
+    "reason": "Flat standing/slow/fast development baselines at dt=0.005 had peak support penetration 0.00043\u20130.00260m. The 0.004m instantaneous limit is below the 0.005m sole sphere radius and frozen before held-out missions. Grasp tolerances remain uncalibrated and prevent grasp mission PASS."
+  },
+  "full_task01_slam_pass": false,
+  "full_system_acceptance": false
+}

@@ -1,0 +1,52 @@
+{
+  "inspire": false,
+  "ftp_elliptic": false,
+  "seed": 702,
+  "seconds": 40.0,
+  "physics_dt_s": 0.0025,
+  "control_dt_s": 0.005,
+  "foot_load_source": "Positive gravity-axis component of measured foot normal force; horizontal riser contact is not a vertical support",
+  "randomized_reset": true,
+  "reset_pose_ranges": {
+    "x": [
+      -0.05,
+      0.05
+    ],
+    "y": [
+      -0.15,
+      0.15
+    ],
+    "yaw": [
+      -0.08,
+      0.08
+    ]
+  },
+  "reset_joint_position_factor_range": [
+    0.98,
+    1.02
+  ],
+  "map_route": false,
+  "memory_seconds": 5.0,
+  "terrain_profile": "low_obstacles",
+  "interrupt_head_rgb": false,
+  "free_arena": false,
+  "joint_stop_model": "newton_imported",
+  "ablations": {
+    "disable_terrain_reference": false,
+    "disable_mapped_contact": false,
+    "experimental_braking": false,
+    "observe_terrain": false,
+    "observation_probe": false,
+    "observation_task_space": false,
+    "cautious_terrain": false
+  },
+  "requested_speed_mps": 1.1,
+  "fusion_hiking_speed_mps": 0.25,
+  "navigation_cruise_limit_mps": null,
+  "moe_deployment_profile": null,
+  "whole_body_stair_source": false,
+  "original_case_execution": false,
+  "whole_body_stair_profile": null,
+  "control_owner": "visual_action_fusion_single_mpc_wbc",
+  "privilege_boundary": "This simulator-only configuration is never passed to controller or perception"
+}

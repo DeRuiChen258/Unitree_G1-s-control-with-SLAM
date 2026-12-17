@@ -1,0 +1,30 @@
+{
+  "scope": "Focused C++ API/logic review of consistent exploration/planning body radius",
+  "changed": [
+    "include/visual/navigation.hpp",
+    "src/navigation.cpp",
+    "bindings/navigation_module.cpp"
+  ],
+  "findings": [
+    {
+      "severity": "Major",
+      "issue": "Exploration used fixed .27/.25m while G1 execution requested the current .341m body radius; frontier could be unreachable",
+      "resolution": "Use one validated caller radius for start search, reachable BFS, endpoint and final path; default .27m. Endpoint default becomes conservatively .27 rather than .25."
+    }
+  ],
+  "checks": {
+    "const_method_and_value_return": true,
+    "no_new_ownership_or_lifetime": true,
+    "GIL_serialized_map_access_unchanged": true,
+    "radius_finite_bounded": true,
+    "original_failed_map_regression_pass": true,
+    "all_163_tests_pass": true,
+    "asan_ubsan_12_navigation_checks_pass": true
+  },
+  "source_sha256": {
+    "include/visual/navigation.hpp": "38c786ba178ff212a9dd13dd4124225274a10301ac17b4b2c662776f0bf39156",
+    "src/navigation.cpp": "cf1b2c13f89eeb37d62e0d4150e9dfd0fa5b5ef3d6b56bf0bf6e550f22f7dcfa",
+    "bindings/navigation_module.cpp": "0c08d94df45dd9265e0eaa3223ba04e298e7ca0bba1bf9ccea84d94818eb94c1"
+  },
+  "asan_note": "Clang build failed because installed compiler-rt is missing; retained log. Existing GCC ASan/UBSan build succeeded; no shared environment changes."
+}

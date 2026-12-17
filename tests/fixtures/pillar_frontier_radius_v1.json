@@ -1,0 +1,6 @@
+{
+  "source_run": "results/runs/g1_run_pillars_seed702_v1",
+  "source": "Actual rendered RGB-D observed_map and recorded proprioceptive estimate; no scene layout",
+  "sha256": "c60da0aa1f26c5d0a00b60a908d1fa5ac7e400d069e1cf10c7a79e0652f1a4b1",
+  "radius_m": 0.34147260721475226
+}

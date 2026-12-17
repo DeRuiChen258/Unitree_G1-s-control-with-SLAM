@@ -1,0 +1,14 @@
+{
+  "scope": "Vision foothold validation at exact supplied XY; no gait or controller changes",
+  "file": "src/navigation.cpp",
+  "sha256": "d2babdc18b9d61ebfcf756450fe1021c72eff36882aa6f77b84e2bd748ead82e",
+  "review": [
+    "Zero search radius now validates and returns the supplied position instead of snapping XY to a cell centre",
+    "Rectangle validation includes intersecting grid cells using actual centre and projected cell half-width; extra bounding-cell padding remains within prechecked grid bounds",
+    "Known-surface count, maximum age, roughness, height spread and reachable halfspaces remain unchanged",
+    "Positive-radius search retains original cell-centre candidates and numerical operations",
+    "No owning pointers, borrowed references, thread changes or simulator access introduced",
+    "All frozen native motion files match original_case_gait_lock hashes"
+  ],
+  "verification": "Normal/sanitized builds exit0; original RED preserved; full181 tests PASS and exact-position ASan2 PASS. Logs test_case_exact_visual_xy_all_v14.log and test_case_exact_visual_xy_asan_v14.log."
+}

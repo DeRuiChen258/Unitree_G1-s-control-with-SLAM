@@ -1,0 +1,39 @@
+{
+  "scope": "Unloaded pre-landing lateral aiming diagnostic only; not a qualified touchdown residual and not simulator-truth calibration. Uses same-frame RGB-D lateral section and own CAD foot encoder/FK.",
+  "run": "descent_progressive_v106",
+  "event": 21,
+  "descending_ordinal": 9,
+  "timestamp_s": 33.19999999999853,
+  "sequence": 416,
+  "side": 1,
+  "foot_case_y_m": -0.06747945987803108,
+  "foot_up_dot": 0.9935154571752143,
+  "foot_load_N": 0.0,
+  "lateral_section": {
+    "timestamp_s": 33.19999999999853,
+    "reference_case_x_m": 6.769444014029943,
+    "measured_x_interval_m": [
+      6.661853784435366,
+      6.910517532609349
+    ],
+    "height_case_m": 0.18969335407018664,
+    "left_case_y_m": 0.9115863039575378,
+    "right_case_y_m": -0.8910070984041779,
+    "centre_case_y_m": 0.010289602776679951,
+    "width_m": 1.8025934023617158,
+    "uncertainty_m": 0.007996539586210688,
+    "camera_id": 1,
+    "support_pixels": 69
+  },
+  "source_lane_y_m": -0.085,
+  "measured_target_y_m": -0.07471039722332005,
+  "visual_encoder_aiming_delta_m": -0.007230937345288971,
+  "eligibility": "UNLOADED: cannot replace post-touchdown calibration; retain as a low-gain aiming diagnostic only.",
+  "sha256": {
+    "planning.json": "572d9926c8f353ea28201f04656b029f5e951f3f42ec56ae286d67d1abfa1263",
+    "control.json": "df69da110d805e776c62612fe9dda858e42923092ac9a35524b645478ce4d335",
+    "vision/trace.json": "28d0e8be721179165cccbb0f70e89177bad2b560cb53f1bb0183204d82d37487",
+    "head_rgb.bin": "6b0f788bb0414b7b649437a9b07dbb50f7660602dac6d3de390ba0a5194cfcda",
+    "head_depth.bin": "4ab51e4c433556b9b6f56fe63075a7411cc90b36fa6ecd4e7b93cca4af66043d"
+  }
+}

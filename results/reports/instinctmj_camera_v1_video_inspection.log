@@ -1,0 +1,24 @@
+{
+  "scope": "Original MP4 full decode and real frame extraction; no generated/synthesized motion",
+  "source_mp4": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/instinctmj_official_moe_seed702_camera_v1/videos/Instinct-Parkour-Target-Amp-G1-Play-v0-step-0.mp4",
+  "sha256": "a9b550cd467f9bc98e59821a5416df886e10f4785888a8106478efc7318de070",
+  "video_stream": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "50/1",
+    "duration": "2.000000",
+    "nb_read_frames": "100"
+  },
+  "full_decode_pass": true,
+  "frame_timestamps_s": [
+    0.1,
+    0.45999999999999996,
+    0.82,
+    1.1800000000000002,
+    1.54,
+    1.9000000000000001
+  ],
+  "process_image": "process_frames.png",
+  "body_visibility_review": "PENDING: inspect actual frames for head/hands/feet/terrain and occlusion",
+  "physics_or_task_acceptance": false
+}

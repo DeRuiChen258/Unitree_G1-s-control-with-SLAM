@@ -1,0 +1,162 @@
+{
+  "scope": "Independent post-run loaded-sole contacts, union by physics step and actual surface; not goal/root position proxy",
+  "run": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/fine_terrain_continuous_top_source_course_seed702_v27",
+  "simulated_seconds": 49.44500000000684,
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Next stair was not observed before the original case event time",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/scripts/run_original_case_visual.py\", line 169, in main\n    torque,row=controller.update(packet);trace.append(row)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_controller.py\", line 42, in update\n    ref,diagnostic=self.terrain_task.update(state,self.model,raw,loads,self.navigation_map,now,\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_sequence.py\", line 182, in update\n    if new:self._publish(new,now,state)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/python/visual_runtime/original_case_sequence.py\", line 139, in _publish\n    raise RuntimeError('Next stair was not observed before the original case event time')\nRuntimeError: Next stair was not observed before the original case event time\n"
+  },
+  "controller_declared_complete": false,
+  "loaded_support_duration_s": {
+    "stairs_0": 2.009999999999957,
+    "stairs_1": 1.9950000000000498,
+    "stairs_2": 1.9950000000002959,
+    "stairs_3": 2.0000000000003126,
+    "stairs_4": 2.0000000000003126,
+    "stairs_5": 1.9850000000003103,
+    "stairs_6": 1.970000000000308,
+    "stairs_7": 1.9599999999999813,
+    "stairs_8": 1.999999999999602,
+    "stairs_9": 31.675000000006094,
+    "stairs_10": 30.210000000006385
+  },
+  "first_last_loaded_s": {
+    "stairs_0": [
+      5.104999999999913,
+      7.12499999999987
+    ],
+    "stairs_1": [
+      6.499999999999884,
+      8.524999999999933
+    ],
+    "stairs_2": [
+      7.894999999999854,
+      9.920000000000151
+    ],
+    "stairs_3": [
+      9.295000000000053,
+      11.32000000000037
+    ],
+    "stairs_4": [
+      10.695000000000272,
+      12.72500000000059
+    ],
+    "stairs_5": [
+      12.100000000000492,
+      14.120000000000807
+    ],
+    "stairs_6": [
+      13.505000000000711,
+      15.520000000001026
+    ],
+    "stairs_7": [
+      14.90500000000093,
+      16.92000000000092
+    ],
+    "stairs_8": [
+      16.31000000000104,
+      18.330000000000638
+    ],
+    "stairs_9": [
+      17.71500000000076,
+      49.44500000000684
+    ],
+    "stairs_10": [
+      19.240000000000457,
+      49.44500000000684
+    ]
+  },
+  "physics": {
+    "physics_steps": 9889,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 9889,
+      "pass_limits": false,
+      "peak_excess": {
+        "position_rad": 0.021140293717400838,
+        "velocity_radps": 0.0,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 89,
+        "velocity": 0,
+        "torque": 0
+      },
+      "first_violation": {
+        "timestamp": 1.589999999999988,
+        "violations": [
+          {
+            "quantity": "position_rad",
+            "joint": "right_ankle_roll_joint",
+            "excess": 0.007310039417745551
+          }
+        ]
+      }
+    },
+    "maximum_penetration_m": 0.008523769643002669,
+    "max_tilt_rad": 0.17788661319288473,
+    "forbidden_contact_steps": 4603,
+    "self_contact_steps": 0,
+    "unreviewed_sole_contact_steps": 0,
+    "external_force_peak": 0.0,
+    "observer_state_command_unchanged": true,
+    "swept_audit": false
+  },
+  "vision": {
+    "frames": 619,
+    "tracking": 90,
+    "dropped_frames": 0,
+    "failure": null
+  },
+  "raw_recording_integrity": {
+    "pass_integrity": true,
+    "scope": "Raw recording integrity and camera acquisition pairing only",
+    "policy_depth_required": false,
+    "streams": {
+      "head_rgb": {
+        "frames": 619,
+        "first_timestamp": 0.0,
+        "last_timestamp": 49.44000000000684,
+        "sha256": "4be2d56a7a6b9b67b677ecbf137ac25b2e0d4017065a7c4eb40980c21fefd1d0"
+      },
+      "head_depth": {
+        "frames": 619,
+        "first_timestamp": 0.0,
+        "last_timestamp": 49.44000000000684,
+        "sha256": "c4ec20582847f7339d6cfefbfcd29d3b84de84b2cbcdd6c999d270c13191587a"
+      },
+      "terrain_depth": {
+        "frames": 619,
+        "first_timestamp": 0.0,
+        "last_timestamp": 49.44000000000684,
+        "sha256": "8e8e75dc8a9816fb4a8c3e631b4fb779a9cffe59955f675557c1cb84785b43cf"
+      }
+    }
+  },
+  "source_archive_integrity": {
+    "pass_integrity": true,
+    "source_tree_sha256": "24a5df31a637e309b26b4387b4a4758b1ff13e9802dfaed2e6e5e1f08611876f",
+    "archive_sha256": "cae26fbb5c934f4e5c75bc8bf8eb30fe1d343d24fc729ee45d20412ea89815a5",
+    "members": 217
+  },
+  "ego_video_integrity": {
+    "pass_integrity": true,
+    "sha256": "f8c608000bd3d13516aa72335eb07aadfb9b5096b5b88540fe6fd4fc17a3e76a",
+    "stream": {
+      "width": 320,
+      "height": 240,
+      "avg_frame_rate": "25/2",
+      "duration": "49.520000",
+      "nb_read_frames": "619"
+    },
+    "simulated_seconds": 49.44500000000684,
+    "frame_period_s": 0.08,
+    "scope": "Complete file decoded; integrity is separate from motion success"
+  },
+  "body_video": {
+    "path": "/home/violet/WorkSpace/Code/Project/Embodied_AI/Unitree/Visual/results/runs/fine_terrain_continuous_top_source_course_seed702_v27/body.mp4",
+    "sha256": "cb052b5bfd600226ad1778bcdfcb6ca4f1503c2b79487c5d5bb1bdb216d98698"
+  },
+  "full_system_acceptance": false
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Development only. Physical route and loaded surface evidence, no rejection credit.",
+  "profile": "narrow",
+  "seed": 702,
+  "goal_distance_m": 0.5275220876461229,
+  "start_x": 0.7182573334939153,
+  "end_x": 2.9050819810855133,
+  "final_x": 3.326965570449829,
+  "measured_support_samples": {},
+  "crossed_bounds": true,
+  "missing_support_groups": [],
+  "clearance_review_required": false,
+  "through": true,
+  "goal_and_physics": false,
+  "failed_checks": [
+    "no_runtime_failure",
+    "controller_complete",
+    "final_025s_actual_speed_below_008mps"
+  ],
+  "completed_section": false
+}

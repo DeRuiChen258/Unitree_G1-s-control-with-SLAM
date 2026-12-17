@@ -1,0 +1,149 @@
+[
+  {
+    "time": 3.8,
+    "trials": [
+      {
+        "weight": 0.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 2.9978764915720246,
+        "force_error": 133.87124800857538,
+        "torque_record_error": 0.0,
+        "moment": [
+          -0.061168494492862366,
+          -0.10946779837270156,
+          0.25293495365177565
+        ]
+      },
+      {
+        "weight": 1000.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 2.9540128441553692,
+        "force_error": 131.70612776353926,
+        "torque_record_error": 1.4510616882427334,
+        "moment": [
+          -0.03927189319306136,
+          -0.06816564796128526,
+          0.25292360404231873
+        ]
+      },
+      {
+        "weight": 10000.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 2.7760782566707976,
+        "force_error": 123.35521275658351,
+        "torque_record_error": 9.312078547902274,
+        "moment": [
+          0.11619830323663687,
+          0.03036910366118707,
+          0.21570424353236625
+        ]
+      }
+    ],
+    "target": [
+      2.1497870563254815,
+      1.90539795952043,
+      0.45106367114492596
+    ]
+  },
+  {
+    "time": 4.0,
+    "trials": [
+      {
+        "weight": 0.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 4.086661848891464,
+        "force_error": 189.32259905117738,
+        "torque_record_error": 25.48211920934573,
+        "moment": [
+          -0.10874055463977912,
+          0.5055150441566929,
+          -0.3173742075936529
+        ]
+      },
+      {
+        "weight": 1000.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 4.04678972750454,
+        "force_error": 187.52132125777837,
+        "torque_record_error": 24.55615578964452,
+        "moment": [
+          -0.10265378103311801,
+          0.5469280804135803,
+          -0.32308870259526573
+        ]
+      },
+      {
+        "weight": 10000.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 3.7993470361910093,
+        "force_error": 176.29447241431612,
+        "torque_record_error": 21.792781050641857,
+        "moment": [
+          -0.030214571862794606,
+          0.7856147040600463,
+          -0.36127391196861935
+        ]
+      }
+    ],
+    "target": [
+      1.774370201137152,
+      4.085020693577149,
+      -0.9020435623825559
+    ]
+  },
+  {
+    "time": 4.2,
+    "trials": [
+      {
+        "weight": 0.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 7.412385973037317,
+        "force_error": 369.05213285177985,
+        "torque_record_error": 50.24547210568539,
+        "moment": [
+          -0.4115983149515742,
+          1.465730299042017,
+          0.401865158495284
+        ]
+      },
+      {
+        "weight": 1000.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 7.382620137082523,
+        "force_error": 367.7585308637571,
+        "torque_record_error": 49.40877176173321,
+        "moment": [
+          -0.4170019509094801,
+          1.5087472663444716,
+          0.39620728125078547
+        ]
+      },
+      {
+        "weight": 10000.0,
+        "valid": true,
+        "status": "Successful return",
+        "moment_error": 7.141751389557847,
+        "force_error": 357.2277161091479,
+        "torque_record_error": 44.86782731905233,
+        "moment": [
+          -0.42093742851271093,
+          1.8251525976797973,
+          0.34042327103653747
+        ]
+      }
+    ],
+    "target": [
+      4.304240992022434,
+      7.0199407854150895,
+      -0.9601448697874281
+    ]
+  }
+]

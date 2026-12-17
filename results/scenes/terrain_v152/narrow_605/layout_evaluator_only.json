@@ -1,0 +1,67 @@
+{
+  "task": "task04",
+  "seed": 605,
+  "usd": "/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/results/scenes/terrain_v152/narrow_605/mission_flattened.usda",
+  "objects": [
+    {
+      "name": "PassageWall0",
+      "center": [
+        1.6725078086278025,
+        -0.6331497978818637,
+        0.801
+      ],
+      "size": [
+        1.911941815110663,
+        0.12,
+        1.6
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "PassageWall1",
+      "center": [
+        1.6725078086278025,
+        0.6331497978818637,
+        0.801
+      ],
+      "size": [
+        1.911941815110663,
+        0.12,
+        1.6
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    },
+    {
+      "name": "VisualGoalMarker",
+      "center": [
+        3.478478716183134,
+        -0.06400749716498577,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.38,
+        0.38
+      ],
+      "yaw": 0.0,
+      "dynamic": false,
+      "mass_kg": null
+    }
+  ],
+  "stairs": [],
+  "stairs_profile": null,
+  "arena_back_wall_x_m": 10.0,
+  "terrain_profile": "narrow",
+  "target_initial_position": null,
+  "goal_marker_position": [
+    3.478478716183134,
+    -0.06400749716498577,
+    0.8
+  ],
+  "boundary": "Evaluator/simulator only; no online component may open this file",
+  "instruction": "reach the green visual marker"
+}

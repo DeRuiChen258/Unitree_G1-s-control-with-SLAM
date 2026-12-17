@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "scope": "Simulation sensor contract and load acquisition wiring; not task proof",
+  "finding": "Bridge raw contact is vertical_load>5N, while foot_load records actual positive normal force below5N. v71 WBC excluded measured2N contact during load acquisition and could not press that foot into support.",
+  "change": "Only in native LOAD_SUPPORT after confirmed touchdown, allow actual measured>1N light contact if current own-CAD lowest patch has>=3 points and XYspan>.04m. All other phases retain5N/raw; full load gate still requires>5%mg+flat patch+low velocity sustained120ms. No raw flag, map, estimator or acceptance threshold changed.",
+  "negative_checks": [
+    "Zero force rejected despite kinematic retention",
+    "Sub1N signal rejected",
+    "Tilted/degenerate patch rejected",
+    "2N does not acquire support outside LOAD_SUPPORT"
+  ],
+  "validation": {
+    "full_tests": "136 PASS logs/test_light_contact_acquisition_v72.log",
+    "relevant_after_predicate_and_noise_checks": "11 PASS logs/test_light_contact_noise_geometry_v72.log",
+    "sanitizer": "11 PASS logs/test_sanitize_light_contact_v72.log",
+    "privilege": "Qualified PASS/raw21 retained/unreviewed0",
+    "physical": "Pending v72"
+  },
+  "source_sha256": {
+    "python/visual_runtime/terrain_task.py": "08df46cd096e8595302913f97104080167efa130bf97db32d2bfceb9fc0f78ee",
+    "tests/test_terrain_task.py": "429b1dd97f7a0be9baa4e11692b14ec768607dbffb40e0ad23406a3d352eb333",
+    "scripts/run_closed_loop.py": "500bd08b685a3790b1f394741cde3da1c1c1e9f9de2eb7b3b20c6d7458dd9ac5"
+  }
+}

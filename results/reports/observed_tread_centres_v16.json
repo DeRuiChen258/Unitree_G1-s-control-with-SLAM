@@ -1,0 +1,32 @@
+{
+  "scope": "Vision-only goal placement; original gait/controller equations and settings unchanged",
+  "source_offset_m": -0.004,
+  "source_offset_origin": "Literal original constructor z = surface.sample(x,y)[0] - .004; extracted from unchanged source AST",
+  "changed_files": [
+    "python/visual_runtime/observed_treads.py",
+    "python/visual_runtime/terrain_task.py",
+    "python/visual_runtime/wbc_source_reference.py",
+    "tests/test_observed_treads.py"
+  ],
+  "behavior": "After original .28/.50 startup goals, detect both fresh visible tread height transitions in fixed case frame and use original (front+back)/2 formula, preserve original +/- .085 lane, exact rectangle validation; unknown/stale edges wait.",
+  "checks": {
+    "normal_tests": 186,
+    "asan_tests": 5,
+    "native_and_source_gait_hashes": "PASS",
+    "static_privilege_review": "PASS"
+  },
+  "physical_motion_acceptance": "FAIL seed702: actual exit1,12.48s,2 preparation steps; tilt.728435rad, joint position excess.045611rad, speed excess1.426369rad/s,28 forbidden-contact steps, no ten-level traversal.",
+  "seed702_visual_measurements": {
+    "first_tread_centre_x_error_m": -0.0018360318985211066,
+    "first_tread_observed_height_error_m": 9.896831955727436e-05,
+    "source_surface_offset_m": -0.004
+  },
+  "other_seeds": "701-705 completed actual exit1; all same frozen source6ef85b2218bfc533e560f919ff64e8e1f158e4eed7187a211c16050b9d222ecb; see original_case_visual_position_five_seeds_v16.json",
+  "scope_limit": "Only first observed stair target tested physically in each seed, not all ten up/down levels",
+  "five_seed_metrics": {
+    "maximum_first_tread_centre_error_m": 0.013730936379133474,
+    "maximum_first_tread_height_error_m": 0.00024277197925090532,
+    "motion_successes": 0,
+    "episodes": 5
+  }
+}

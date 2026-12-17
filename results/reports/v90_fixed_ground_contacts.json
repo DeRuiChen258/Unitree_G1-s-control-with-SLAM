@@ -1,0 +1,26 @@
+{
+  "140": {
+    "final_time_s": 39.205000000001604,
+    "final_continuous_both_soles_floor_20N_samples": 482,
+    "span_s": 2.4050000000000002,
+    "loads_N": [
+      165.3757576735662,
+      179.0743269348635
+    ],
+    "tilt_rad": 0.03595711662035091,
+    "physics_sha256": "af277c183caf466e7116d190d4b898ca2606501ffd6f62756731ff4f332c7a6a",
+    "strict_motion_pass": false
+  },
+  "141": {
+    "final_time_s": 39.205000000001604,
+    "final_continuous_both_soles_floor_20N_samples": 482,
+    "span_s": 2.4050000000000002,
+    "loads_N": [
+      165.3757576735662,
+      179.0743269348635
+    ],
+    "tilt_rad": 0.03595711662035091,
+    "physics_sha256": "af277c183caf466e7116d190d4b898ca2606501ffd6f62756731ff4f332c7a6a",
+    "strict_motion_pass": false
+  }
+}

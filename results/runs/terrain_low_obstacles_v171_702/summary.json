@@ -1,0 +1,153 @@
+{
+  "scope": "visual_action_fusion_centroidal_mpc_wbc_closed_loop",
+  "started_utc": "2026-12-17T06:52:53.881428+00:00",
+  "ended_utc": "2026-12-17T06:53:13.203885+00:00",
+  "seed": 702,
+  "run_id": "terrain_low_obstacles_v171_702",
+  "observation_probe": false,
+  "control_steps": 520,
+  "failure": {
+    "type": "RuntimeError",
+    "message": "Fast WBC projection failed: Premature homotopy termination because QP is infeasible; residual=585.710467871889",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/scripts/run_closed_loop.py\", line 416, in main\n    try:command,row=controller.update(packet)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fusion.py\", line 539, in update\n    command,extra=FastWbcAdapter.filter_reference(self,position,desired,q,dq,state,raw,loads,now)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/violet/WorkSpace/Code/Embedded_AI/Unitree/Visual_experiment/Visual/python/visual_runtime/fast_policy.py\", line 214, in filter_reference\n    raise RuntimeError(f\"Fast WBC projection failed: {output.qp.status}; residual={output.qp.violation}\")\nRuntimeError: Fast WBC projection failed: Premature homotopy termination because QP is infeasible; residual=585.710467871889\n"
+  },
+  "evaluation": {
+    "samples": 1040,
+    "max_tilt_rad": 0.10440318286418915,
+    "minimum_base_height": 0.7259164452552795,
+    "joint_limits": {
+      "source": "Every completed physics step; actual joint encoders and integrator actuator force",
+      "samples": 1040,
+      "pass_limits": false,
+      "peak_excess": {
+        "position_rad": 0.014783501625061035,
+        "velocity_radps": 0.0,
+        "actuator_torque_Nm": 0.0
+      },
+      "violating_steps": {
+        "position": 6,
+        "velocity": 0,
+        "torque": 0
+      },
+      "first_violation": {
+        "timestamp": 2.5875,
+        "violations": [
+          {
+            "quantity": "position_rad",
+            "joint": "right_ankle_pitch_joint",
+            "excess": 0.001764535903930664
+          }
+        ]
+      }
+    }
+  },
+  "vision_frames": 33,
+  "vision_updates": 33,
+  "completed_steps": 8,
+  "mission": "task04",
+  "controller_declared_complete": false,
+  "launch_provenance_sha256": "9f51cddd1749d9f32b4f7c98b32ced07dc80d9cd0a6e1506538090d9ba42779e",
+  "performance": {
+    "scope": "Observed wall time in the instrumented simulation loop; no hard realtime claim. Includes audit/recording overhead; excludes startup and teardown.",
+    "completed_physics_steps": 1040,
+    "simulated_seconds": 2.6,
+    "loop_wall_seconds": 10.35413986399999,
+    "real_time_factor": 0.25110728985223246,
+    "configured_physics_hz": 400.0,
+    "configured_control_hz": 200.0,
+    "sample_capacity_per_stage": 16000,
+    "stages": {
+      "control_sensor_input": {
+        "samples": 521,
+        "p50_ms": 0.24936299996625166,
+        "p95_ms": 1.3485869999385613,
+        "p99_ms": 1.8564820001301985,
+        "maximum_ms": 498.62298200014266,
+        "total_ms": 739.585328999965,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "control_work": {
+        "samples": 521,
+        "p50_ms": 4.686686000241025,
+        "p95_ms": 18.31343599997126,
+        "p99_ms": 29.878626799836557,
+        "maximum_ms": 45.663204999982554,
+        "total_ms": 3516.652735000662,
+        "deadline_ms": 5.0,
+        "deadline_exceedances": 240
+      },
+      "vision_capture_submit": {
+        "samples": 65,
+        "p50_ms": 3.050243999950908,
+        "p95_ms": 4.926022400195506,
+        "p99_ms": 189.81840939986768,
+        "maximum_ms": 516.5742109998064,
+        "total_ms": 663.0282499982059,
+        "deadline_ms": 80.0,
+        "deadline_exceedances": 1
+      },
+      "actuator_bridge": {
+        "samples": 1040,
+        "p50_ms": 0.21028349988228,
+        "p95_ms": 0.9497057502358072,
+        "p99_ms": 1.3835536901433432,
+        "maximum_ms": 1.8846630000552977,
+        "total_ms": 336.9488089888364,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "physics_and_render": {
+        "samples": 1040,
+        "p50_ms": 0.239839499727168,
+        "p95_ms": 0.48726164989147935,
+        "p99_ms": 0.9431111398907838,
+        "maximum_ms": 881.134638000276,
+        "total_ms": 1175.2660709998963,
+        "deadline_ms": 2.5,
+        "deadline_exceedances": 1
+      },
+      "independent_evaluation": {
+        "samples": 1040,
+        "p50_ms": 2.549999999928332,
+        "p95_ms": 3.9229056496651538,
+        "p99_ms": 4.641878599936716,
+        "maximum_ms": 5.806430000120599,
+        "total_ms": 2864.812865998829,
+        "deadline_ms": null,
+        "deadline_exceedances": null
+      },
+      "video_acquisition_encode": {
+        "samples": 65,
+        "p50_ms": 3.75718399982361,
+        "p95_ms": 5.17582959973879,
+        "p99_ms": 281.7892296797795,
+        "maximum_ms": 772.2681499999453,
+        "total_ms": 1019.8433310015389,
+        "deadline_ms": 40.0,
+        "deadline_exceedances": 1
+      },
+      "physics_loop_total": {
+        "samples": 1040,
+        "p50_ms": 5.727910499899735,
+        "p95_ms": 19.91411149977011,
+        "p99_ms": 33.42070976999359,
+        "maximum_ms": 2678.7418000003527,
+        "total_ms": 10331.645549000314,
+        "deadline_ms": 2.5,
+        "deadline_exceedances": 1022
+      },
+      "control_start_interval": {
+        "samples": 520,
+        "p50_ms": 12.359991500261458,
+        "p95_ms": 29.694102299845316,
+        "p99_ms": 42.66680820978302,
+        "maximum_ms": 2685.337477000303,
+        "total_ms": 10341.478114999973,
+        "deadline_ms": 5.0,
+        "deadline_exceedances": 520
+      }
+    }
+  },
+  "mission_tasks_01_07_pass": false
+}

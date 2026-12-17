@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": 0.0,
+    "from": null,
+    "to": "OBSERVE",
+    "reason": "waiting for first valid visual localization"
+  },
+  {
+    "timestamp": 0.005,
+    "from": "OBSERVE",
+    "to": "PLAN_PATH",
+    "reason": "observed goal requires a new collision-checked path"
+  },
+  {
+    "timestamp": 1.03,
+    "from": "PLAN_PATH",
+    "to": "APPROACH_TARGET",
+    "reason": "follow current observed path"
+  },
+  {
+    "timestamp": 31.525000000000002,
+    "from": "APPROACH_TARGET",
+    "to": "GRASP",
+    "reason": "target reachable; require real hand contact and observed lift"
+  },
+  {
+    "timestamp": 43.04,
+    "from": "GRASP",
+    "to": "VERIFY_GRASP",
+    "reason": "hold and verify observed object follows measured hands"
+  },
+  {
+    "timestamp": 44.410000000000004,
+    "from": "VERIFY_GRASP",
+    "to": "TASK_COMPLETE",
+    "reason": "physical grasp feedback verified"
+  }
+]

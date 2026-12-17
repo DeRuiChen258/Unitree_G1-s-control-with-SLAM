@@ -1,0 +1,60 @@
+{
+  "source_run": "results/runs/instinctmj_stairs15_seed702_v3",
+  "timestamp": 2.865,
+  "gpu_worst": {
+    "geoms": [
+      0,
+      24
+    ],
+    "penetration_m": 0.14959490299224854,
+    "force_world_N": [
+      536.5084838867188,
+      -275.9040222167969,
+      1354.020751953125
+    ],
+    "position_world": [
+      1.938848614692688,
+      0.08825530111789703,
+      0.37520256638526917
+    ],
+    "normal_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "self_contact": false,
+    "sole_geometry_classification": "PENDING"
+  },
+  "cpu_same_completed_pose_contacts": [
+    {
+      "distance_m": -0.0007824256076561318,
+      "position": [
+        1.7990954607440797,
+        0.12941444940291813,
+        0.41021650511520247
+      ],
+      "normal": [
+        0.9480853400175749,
+        0.0,
+        0.31801601853327977
+      ]
+    }
+  ],
+  "cpu_max_penetration_m": 0.003748434949744919,
+  "geometry_names": [
+    "terrain_0",
+    "robot/left_foot2_collision"
+  ],
+  "root_position": [
+    2.0321578979492188,
+    0.014812801964581013,
+    1.1344724893569946
+  ],
+  "scope": "CPU independent collision replay of completed integrator pose; GPU contacts are from the preceding constraint solve, at most one physical tick earlier.",
+  "cpu_preceding_pose": {
+    "timestamp": 2.86,
+    "contacts_same_geoms": [],
+    "maximum_penetration_m": 0.004624329069272896
+  },
+  "interpretation": "Large CPU/GPU contact discrepancy retained for diagnosis; exact runtime GPU model fields are not yet crosschecked, so no attribution to a specific upstream issue and no physics PASS."
+}

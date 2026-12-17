@@ -1,0 +1,177 @@
+{
+  "version": 10,
+  "reviewer": "Codex source inspection",
+  "review_date": "2026-12-04",
+  "method": "Inspected mj_loadXML/mj_makeData ownership, mj_copyData(work,model_,data_) IK allocation and binding inputs. Source edits invalidate this qualification. Re-inspected v53-to-current full-task WBC CAD contact-only diff; all 21 original access line hashes unchanged, no simulator API added. Review evidence: results/reports/cpp_observation_contact_review_v2.json. Reviewed v61-to-current shared sole geometry factory and finite-wrench QP diff; all 21 access lines remain byte-identical; details results/reports/cpp_material_wrench_review_v3.json. Reviewed optional task-WBC internal reserve and acceleration-barrier diff; all original raw access lines byte-identical. See results/reports/cpp_task_joint_barrier_v6.json. Reviewed opt-in material contact kinematics QR rank and task diff; all21 original raw access lines unchanged. See results/reports/cpp_material_contact_kinematics_v13.json. Re-reviewed hybrid full-patch legacy pose stabilization and degenerate material pivot branch; original21 raw lines unchanged. See results/reports/cpp_rank_aware_sole_v14.json. Reviewed optional full-task contact-force angular momentum-rate objective; original21 private access lines byte-identical, no simulator data/API access. See results/reports/cpp_task_momentum_handoff_v17.json. Reviewed actual CAD rank gate on optional moment task; no new private model access, original21 line hashes unchanged. See cpp_rank_gated_momentum_v18.json. Reviewed optional positive finite CoM task weight, default30 remains exact; original21 private access lines unchanged. See cpp_balanced_centroidal_v19.json. Reviewed optional current-contact foot resultant tracking and MPC preload bound; all21 private access line hashes unchanged. See cpp_support_preload_v20.json.",
+  "evidence": [
+    "src/control.cpp:60",
+    "src/kinematics.cpp:9",
+    "src/kinematics.cpp:51",
+    "bindings/control_module.cpp",
+    "python/visual_runtime/controller.py",
+    "tests/test_observations.py",
+    "tests/test_privilege_review.py",
+    "results/reports/cpp_observation_contact_review_v2.json",
+    "results/reports/cpp_material_wrench_review_v3.json",
+    "results/reports/cpp_task_joint_barrier_v6.json",
+    "results/reports/cpp_material_contact_kinematics_v13.json",
+    "results/reports/cpp_rank_aware_sole_v14.json",
+    "results/reports/cpp_task_momentum_handoff_v17.json",
+    "results/reports/cpp_rank_gated_momentum_v18.json",
+    "results/reports/cpp_balanced_centroidal_v19.json",
+    "results/reports/cpp_support_preload_v20.json"
+  ],
+  "reviewed_source_sha256": {
+    "src/control.cpp": "e5433bbeb4ef3143bfb42e92b7c6e10ab48dfce875546549d1d3bc45759bd064",
+    "src/kinematics.cpp": "5fadb161d07187f4f308f11f84598fcc9a937c78954a9845662131f1ce7829fb"
+  },
+  "accesses": [
+    {
+      "file": "src/control.cpp",
+      "line": 96,
+      "symbol": "qpos",
+      "line_sha256": "cc8e874501561030f25cfb244cfb8bd196da98ac0d80f9b765d6c2914f16126c",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 97,
+      "symbol": "qpos",
+      "line_sha256": "97b7dfe4eee71aa028a9b0a84f7347d5291e258f79f4f00a8f1c5c7e570dff9a",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 98,
+      "symbol": "qpos",
+      "line_sha256": "d1df51714787cdb4ba6e8b9022b260634e936fe0a280a34ed9d9ebb9d2d5c2ca",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 109,
+      "symbol": "xpos",
+      "line_sha256": "7d0ca505d535f827a44af82eb2c0657c40a9c90424e0ed0332a78a14e27f3e54",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/control.cpp",
+      "line": 182,
+      "symbol": "qpos",
+      "line_sha256": "db5a88aa37c4768c3fc0ec427f15e083bab79a6e3cc19f555c423a383f2c89cd",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 19,
+      "symbol": "xpos",
+      "line_sha256": "f0678533f1463b99261f6f9767288d5bae82debe6635ea9fbefdc5cec9c5c498",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 30,
+      "symbol": "qpos",
+      "line_sha256": "5e9814b8306721f346e307160afbdf6dcefab4dfaa61b073bb17a0b709f69015",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 34,
+      "symbol": "xpos",
+      "line_sha256": "f3689bfed308b6f6bfefbe4980719139955d6e70c9699a2bbdaaa88bc61acdc6",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 36,
+      "symbol": "qpos",
+      "line_sha256": "6130a45506fa8a735e48c2dc4800dd39c9457f645c79bd692a61725146e37257",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 40,
+      "symbol": "qpos",
+      "line_sha256": "23418ede3108316b93a796b1d41f65141122a2021d6a67793cea6d74de5672f3",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 68,
+      "symbol": "xpos",
+      "line_sha256": "b9fd8085703ab985514014ab004257ab7dfbecc3ec040004b12991d809945ae8",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 79,
+      "symbol": "xpos",
+      "line_sha256": "e04487fcdf9fad23ea7993a199b9563849c66ed327f70991643cfda0b352c2c8",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 82,
+      "symbol": "xpos",
+      "line_sha256": "234ed32ac396f89d8f403c92ca692e620db0dc4229b562235e6dd1a70fda2868",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 93,
+      "symbol": "qpos",
+      "line_sha256": "b0806abc2e21cef398b6800da14a20c98c779ce9bf610487d3efe9bd4813663f",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 104,
+      "symbol": "qpos",
+      "line_sha256": "758df8fe24315dd655843a2928a8c4942edfff7ba119731f1133c40be2e5a961",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 106,
+      "symbol": "qpos",
+      "line_sha256": "9d8c18a783e253ab992ab6e36dd3022940c01b93a1dd93dce9460794bf1302d5",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 107,
+      "symbol": "qpos",
+      "line_sha256": "628967d73aa08f21ec424153c539e0d9f3d764875af8426f3ea6988eabb7dd5e",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 108,
+      "symbol": "qpos",
+      "line_sha256": "c9338c49dfe59ffda8676580028189e2c176690ccde2bf645de902ecb30c23a9",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 111,
+      "symbol": "qpos",
+      "line_sha256": "985713f2b40f60e72d8ab0578f4795c05e1d087bbd30c521cfb589cf1d4a7215",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 116,
+      "symbol": "qpos",
+      "line_sha256": "6130a45506fa8a735e48c2dc4800dd39c9457f645c79bd692a61725146e37257",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    },
+    {
+      "file": "src/kinematics.cpp",
+      "line": 118,
+      "symbol": "qpos",
+      "line_sha256": "ed99cfed156cb1f2440aa747ea28c1bdc0e56e3f49158ff041c8c5b8542090f8",
+      "reason": "Private own-robot mjData allocated by RigidModel or its IK work copy; filled from estimated pose/encoder inputs. No Newton scene state, simulator pointer or physical state writer is available through this API."
+    }
+  ]
+}

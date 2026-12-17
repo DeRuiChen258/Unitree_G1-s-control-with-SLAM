@@ -1,0 +1,37 @@
+{
+  "scope": "Same-frame measured target-tread lateral geometry for ordinal-9 planning; geometric lane offset only, no touchdown residual or scene truth.",
+  "run": "descent_progressive_v106",
+  "source_event_index": 21,
+  "descending_ordinal": 9,
+  "timestamp_s": 32.31999999999808,
+  "sequence": 405,
+  "target_reference_x_case_m": 6.7052536828894995,
+  "lateral_section": {
+    "timestamp_s": 32.31999999999808,
+    "reference_case_x_m": 6.7052536828894995,
+    "measured_x_interval_m": [
+      6.660556408880542,
+      6.909316737282162
+    ],
+    "height_case_m": 0.17140727117657664,
+    "left_case_y_m": 0.9140087493435077,
+    "right_case_y_m": -0.8913894216005191,
+    "centre_case_y_m": 0.011309663871494291,
+    "width_m": 1.8053981709440268,
+    "uncertainty_m": 0.00786981594333528,
+    "camera_id": 1,
+    "support_pixels": 62
+  },
+  "original_signed_lane_y_m": -0.085,
+  "measured_target_lane_y_m": -0.07369033612850572,
+  "required_lateral_geometry_offset_m": 0.011309663871494291,
+  "prior_v106_lateral_offset_m": 0.019013479189736587,
+  "eligibility": "Measured same-frame terrain cross-section covers the target x; used only to set target lane for the isolated ordinal-9 visual trial. No own-foot residual is claimed.",
+  "sha256": {
+    "planning.json": "572d9926c8f353ea28201f04656b029f5e951f3f42ec56ae286d67d1abfa1263",
+    "control.json": "df69da110d805e776c62612fe9dda858e42923092ac9a35524b645478ce4d335",
+    "vision/trace.json": "28d0e8be721179165cccbb0f70e89177bad2b560cb53f1bb0183204d82d37487",
+    "head_rgb.bin": "6b0f788bb0414b7b649437a9b07dbb50f7660602dac6d3de390ba0a5194cfcda",
+    "head_depth.bin": "4ab51e4c433556b9b6f56fe63075a7411cc90b36fa6ecd4e7b93cca4af66043d"
+  }
+}

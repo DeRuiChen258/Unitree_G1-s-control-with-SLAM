@@ -1,0 +1,31 @@
+{
+  "run": "rgb_loss_v144_702",
+  "scope": "Head RGB only. Raw MP4 and depth unchanged. Recovery of tracking does not prove loop closure.",
+  "start_s": 16.0,
+  "end_s": 16.64,
+  "injected": 8,
+  "seen": 8,
+  "all_injected_zero_features": true,
+  "invalid_during_fault": 8,
+  "valid_before": 200,
+  "valid_after": 150,
+  "map_before": 0,
+  "map_after": 0,
+  "same_map": true,
+  "first_valid_after_end_delay_s": 0.0,
+  "control_loss_s": 16.01,
+  "control_restore_s": 16.66,
+  "control_modes_during_loss": [
+    "HIKING",
+    "HOLD"
+  ],
+  "phases_during_loss": [
+    "ADVANCE",
+    "LIFT"
+  ],
+  "steps_completed_during_loss": 0,
+  "additional_steps_after_restore": 2,
+  "tracking_returned": true,
+  "development_arrival_and_physics": true,
+  "failed_checks": []
+}

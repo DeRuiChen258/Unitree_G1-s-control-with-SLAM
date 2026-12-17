@@ -1,0 +1,27 @@
+{
+  "scope": "Post-exit camera/encoder eligibility; no scene truth used for calibration.",
+  "run": "results/runs/descent_progressive_v122",
+  "event": 21,
+  "descending_ordinal": 9,
+  "landing_window_s": [
+    33.540000000000006,
+    33.690000000000005
+  ],
+  "paired_measurement_status": "No flat loaded-sole sample in the ordinal-9 window.",
+  "samples": [],
+  "decision": "The visual return-ground target moved backward by 30mm in config; its commanded source reference moved back 17.12mm. The ninth tread had no flat loaded sample and the source tilt guard stopped at33.88s. Preserve this failure. The backward target shift also perturbed the WBC preview trajectory, so the next isolated trial tests the opposite +30mm offset on the same measured return plane.",
+  "return_ground_reference": {
+    "baseline_first_collect_x_m": 7.089722367491623,
+    "backward_trial_x_m": 7.072602787199609,
+    "observed_config_offset_m": -0.03
+  },
+  "sha256": {
+    "planning.json": "2c6c6823ffe9fb826e562833184dc0cf10c9258ee65e7fde030f3f5dab5879d0",
+    "control.json": "0464a8735d71baa951bf0dc92ef153b22030ef7b1a6cf4fec443996b2104fd9c",
+    "vision/trace.json": "1da1153f8b686e143dbce3920a9bfe962816472d1723b5c9dcb5cd2b352e0179",
+    "head_rgb.bin": "f57cf7d5d26a2e2e83c4c499e0c3c5730ed5d604a4c251ad7c7c12a1192ce8c4",
+    "head_depth.bin": "f7763e08b1eed3b3519f441e92852be60f8de16fa5b81e6051aa520b2a5126ac"
+  },
+  "simulated_seconds": 33.87999999999888,
+  "controller_declared_complete": false
+}
